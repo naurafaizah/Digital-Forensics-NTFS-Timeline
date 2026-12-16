@@ -1,0 +1,29 @@
+MFT Entry Header Values:
+Entry: 16        Sequence: 1
+$LogFile Sequence Number: 0
+Allocated Directory
+Links: 1
+
+$STANDARD_INFORMATION Attribute Values:
+Flags: 
+Owner ID: 0
+Security ID: 0  ()
+Created:	2026-08-11 07:00:00.000000000 (UTC)
+File Modified:	2026-08-11 07:00:00.000000000 (UTC)
+MFT Modified:	2026-08-11 07:00:00.000000000 (UTC)
+Accessed:	2026-08-11 07:00:00.000000000 (UTC)
+
+$FILE_NAME Attribute Values:
+Flags: 
+Name: CaseData
+Parent MFT Entry: 5 	Sequence: 1
+Allocated Size: 0   	Actual Size: 0
+Created:	2026-08-11 07:00:00.000000000 (UTC)
+File Modified:	2026-08-11 07:00:00.000000000 (UTC)
+MFT Modified:	2026-08-11 07:00:00.000000000 (UTC)
+Accessed:	2026-08-11 07:00:00.000000000 (UTC)
+
+Attributes: 
+Type: ? (16-0)   Name: N/A   Resident   size: 72
+Type: ? (48-1)   Name: N/A   Resident   size: 82
+Type: ? (144-2)   Name: N/A   Resident   size: 336

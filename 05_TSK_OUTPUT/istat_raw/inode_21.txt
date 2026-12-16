@@ -1,0 +1,30 @@
+MFT Entry Header Values:
+Entry: 21        Sequence: 1
+$LogFile Sequence Number: 0
+Not Allocated File
+Links: 0
+
+$STANDARD_INFORMATION Attribute Values:
+Flags: Archive
+Owner ID: 0
+Security ID: 0  ()
+Last User Journal Update Sequence Number: 21
+Created:	2026-08-12 07:02:00.000000000 (UTC)
+File Modified:	2026-08-12 07:08:00.000000000 (UTC)
+MFT Modified:	2026-08-12 07:32:00.000000000 (UTC)
+Accessed:	2026-08-12 07:26:00.000000000 (UTC)
+
+$FILE_NAME Attribute Values:
+Flags: Archive
+Name: case02.txt
+Parent MFT Entry: 18 	Sequence: 1
+Allocated Size: 136   	Actual Size: 134
+Created:	2026-08-12 07:02:00.000000000 (UTC)
+File Modified:	2026-08-12 07:08:00.000000000 (UTC)
+MFT Modified:	2026-08-12 07:26:00.000000000 (UTC)
+Accessed:	2026-08-12 07:14:00.000000000 (UTC)
+
+Attributes: 
+Type: ? (16-0)   Name: N/A   Resident   size: 72
+Type: ? (48-1)   Name: N/A   Resident   size: 86
+Type: ? (128-2)   Name: N/A   Resident   size: 134
