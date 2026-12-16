@@ -1,0 +1,41 @@
+WP3 CONTROLLED EVENT GENERATION LOG
+Dataset type: synthetic educational NTFS 3.1 raw partition image
+Timezone ground truth: UTC (convert to Asia/Jakarta = UTC+07:00)
+Total controlled events: 36 (6 each CREATE/MODIFY/RENAME/COPY/MOVE/DELETE)
+
+2026-08-12T07:01:00Z | EVT-001 | CREATE | OBJ-01 | - -> /CaseData/Inbox/note01.txt | Create initial text evidence
+2026-08-12T07:02:00Z | EVT-002 | CREATE | OBJ-02 | - -> /CaseData/Inbox/note02.txt | Create initial text evidence
+2026-08-12T07:03:00Z | EVT-003 | CREATE | OBJ-03 | - -> /CaseData/Inbox/note03.txt | Create initial text evidence
+2026-08-12T07:04:00Z | EVT-004 | CREATE | OBJ-04 | - -> /CaseData/Inbox/note04.txt | Create initial text evidence
+2026-08-12T07:05:00Z | EVT-005 | CREATE | OBJ-05 | - -> /CaseData/Inbox/note05.txt | Create initial text evidence
+2026-08-12T07:06:00Z | EVT-006 | CREATE | OBJ-06 | - -> /CaseData/Inbox/note06.txt | Create initial text evidence
+2026-08-12T07:07:00Z | EVT-007 | MODIFY | OBJ-01 | /CaseData/Inbox/note01.txt -> /CaseData/Inbox/note01.txt | Append controlled modification marker
+2026-08-12T07:08:00Z | EVT-008 | MODIFY | OBJ-02 | /CaseData/Inbox/note02.txt -> /CaseData/Inbox/note02.txt | Append controlled modification marker
+2026-08-12T07:09:00Z | EVT-009 | MODIFY | OBJ-03 | /CaseData/Inbox/note03.txt -> /CaseData/Inbox/note03.txt | Append controlled modification marker
+2026-08-12T07:10:00Z | EVT-010 | MODIFY | OBJ-04 | /CaseData/Inbox/note04.txt -> /CaseData/Inbox/note04.txt | Append controlled modification marker
+2026-08-12T07:11:00Z | EVT-011 | MODIFY | OBJ-05 | /CaseData/Inbox/note05.txt -> /CaseData/Inbox/note05.txt | Append controlled modification marker
+2026-08-12T07:12:00Z | EVT-012 | MODIFY | OBJ-06 | /CaseData/Inbox/note06.txt -> /CaseData/Inbox/note06.txt | Append controlled modification marker
+2026-08-12T07:13:00Z | EVT-013 | RENAME | OBJ-01 | /CaseData/Inbox/note01.txt -> /CaseData/Inbox/case01.txt | Rename within Inbox directory
+2026-08-12T07:14:00Z | EVT-014 | RENAME | OBJ-02 | /CaseData/Inbox/note02.txt -> /CaseData/Inbox/case02.txt | Rename within Inbox directory
+2026-08-12T07:15:00Z | EVT-015 | RENAME | OBJ-03 | /CaseData/Inbox/note03.txt -> /CaseData/Inbox/case03.txt | Rename within Inbox directory
+2026-08-12T07:16:00Z | EVT-016 | RENAME | OBJ-04 | /CaseData/Inbox/note04.txt -> /CaseData/Inbox/case04.txt | Rename within Inbox directory
+2026-08-12T07:17:00Z | EVT-017 | RENAME | OBJ-05 | /CaseData/Inbox/note05.txt -> /CaseData/Inbox/case05.txt | Rename within Inbox directory
+2026-08-12T07:18:00Z | EVT-018 | RENAME | OBJ-06 | /CaseData/Inbox/note06.txt -> /CaseData/Inbox/case06.txt | Rename within Inbox directory
+2026-08-12T07:19:00Z | EVT-019 | COPY   | OBJ-01 | /CaseData/Inbox/case01.txt -> /CaseData/Archive/case01_copy.txt | Copy modified object to Archive
+2026-08-12T07:20:00Z | EVT-020 | COPY   | OBJ-02 | /CaseData/Inbox/case02.txt -> /CaseData/Archive/case02_copy.txt | Copy modified object to Archive
+2026-08-12T07:21:00Z | EVT-021 | COPY   | OBJ-03 | /CaseData/Inbox/case03.txt -> /CaseData/Archive/case03_copy.txt | Copy modified object to Archive
+2026-08-12T07:22:00Z | EVT-022 | COPY   | OBJ-04 | /CaseData/Inbox/case04.txt -> /CaseData/Archive/case04_copy.txt | Copy modified object to Archive
+2026-08-12T07:23:00Z | EVT-023 | COPY   | OBJ-05 | /CaseData/Inbox/case05.txt -> /CaseData/Archive/case05_copy.txt | Copy modified object to Archive
+2026-08-12T07:24:00Z | EVT-024 | COPY   | OBJ-06 | /CaseData/Inbox/case06.txt -> /CaseData/Archive/case06_copy.txt | Copy modified object to Archive
+2026-08-12T07:25:00Z | EVT-025 | MOVE   | OBJ-01 | /CaseData/Inbox/case01.txt -> /CaseData/Work/case01.txt | Move original from Inbox to Work
+2026-08-12T07:26:00Z | EVT-026 | MOVE   | OBJ-02 | /CaseData/Inbox/case02.txt -> /CaseData/Work/case02.txt | Move original from Inbox to Work
+2026-08-12T07:27:00Z | EVT-027 | MOVE   | OBJ-03 | /CaseData/Inbox/case03.txt -> /CaseData/Work/case03.txt | Move original from Inbox to Work
+2026-08-12T07:28:00Z | EVT-028 | MOVE   | OBJ-04 | /CaseData/Inbox/case04.txt -> /CaseData/Work/case04.txt | Move original from Inbox to Work
+2026-08-12T07:29:00Z | EVT-029 | MOVE   | OBJ-05 | /CaseData/Inbox/case05.txt -> /CaseData/Work/case05.txt | Move original from Inbox to Work
+2026-08-12T07:30:00Z | EVT-030 | MOVE   | OBJ-06 | /CaseData/Inbox/case06.txt -> /CaseData/Work/case06.txt | Move original from Inbox to Work
+2026-08-12T07:31:00Z | EVT-031 | DELETE | OBJ-01 | /CaseData/Work/case01.txt -> - | Delete original from Work; archive copy remains allocated
+2026-08-12T07:32:00Z | EVT-032 | DELETE | OBJ-02 | /CaseData/Work/case02.txt -> - | Delete original from Work; archive copy remains allocated
+2026-08-12T07:33:00Z | EVT-033 | DELETE | OBJ-03 | /CaseData/Work/case03.txt -> - | Delete original from Work; archive copy remains allocated
+2026-08-12T07:34:00Z | EVT-034 | DELETE | OBJ-04 | /CaseData/Work/case04.txt -> - | Delete original from Work; archive copy remains allocated
+2026-08-12T07:35:00Z | EVT-035 | DELETE | OBJ-05 | /CaseData/Work/case05.txt -> - | Delete original from Work; archive copy remains allocated
+2026-08-12T07:36:00Z | EVT-036 | DELETE | OBJ-06 | /CaseData/Work/case06.txt -> - | Delete original from Work; archive copy remains allocated

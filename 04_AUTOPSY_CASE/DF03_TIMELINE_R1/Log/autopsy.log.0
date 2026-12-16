@@ -1,0 +1,30 @@
+2026-11-26 13:31:44.278 org.sleuthkit.autopsy.centralrepository.datamodel.RdbmsCentralRepo upgradeSchema
+INFO: Central Repository is up to date
+2026-11-26 13:31:44.316 org.sleuthkit.autopsy.keywordsearch.Server startLocalSolr
+INFO: Starting local Solr SOLR8 server
+2026-11-26 13:31:44.322 org.sleuthkit.autopsy.keywordsearch.Server isLocalSolrRunning
+INFO: Solr server is running
+2026-11-26 13:31:44.323 org.sleuthkit.autopsy.keywordsearch.Server startLocalSolr
+INFO: Local Solr SOLR8 server is already running
+2026-11-26 13:31:44.326 org.sleuthkit.autopsy.keywordsearch.Server isLocalSolrRunning
+INFO: Solr server is running
+2026-11-26 13:31:44.531 org.sleuthkit.autopsy.keywordsearch.Server$Collection <init>
+INFO: Using Solr document queue size = 30
+2026-11-26 13:31:44.595 org.sleuthkit.autopsy.imagegallery.datamodel.DrawableDB setPragmas
+INFO: sqlite-jdbc version 3.49.1.0 loaded in native mode
+2026-11-26 13:31:44.613 org.sleuthkit.autopsy.progress.LoggingProgressIndicator progress
+INFO: Retrieving images for case: autopsy.db...
+2026-11-26 13:31:44.613 org.sleuthkit.autopsy.casemodule.Case openAsCurrentCase
+INFO: Opened DF03_TIMELINE_R1 (df03_timeline_r1_20261126_125321) in C:\Users\Advan\Documents\DF03_NFTs\04_AUTOPSY_CASE\DF03_TIMELINE_R1 as the current case
+2026-11-26 13:31:44.613 org.sleuthkit.autopsy.progress.LoggingProgressIndicator progress
+INFO: Opening all filesystems for image: DF03_working.dd...
+2026-11-26 13:31:44.758 org.sleuthkit.autopsy.ingest.IngestMonitor$MonitorTimerAction logMonitoredRootDirectory
+INFO: Monitoring disk space of C:\
+2026-11-26 15:36:55.775 org.sleuthkit.autopsy.casemodule.Case closeCurrentCase
+INFO: Closing current case DF03_TIMELINE_R1 (df03_timeline_r1_20261126_125321) in C:\Users\Advan\Documents\DF03_NFTs\04_AUTOPSY_CASE\DF03_TIMELINE_R1
+2026-11-26 15:36:59.276 org.sleuthkit.autopsy.imagegallery.ImageGalleryController shutDown
+INFO: Shutting down image gallery controller for case DF03_TIMELINE_R1 (df03_timeline_r1_20261126_125321)
+2026-11-26 15:36:59.277 org.sleuthkit.autopsy.imagegallery.datamodel.DrawableDB close
+INFO: Closing the drawable.db
+2026-11-26 15:36:59.278 org.sleuthkit.autopsy.imagegallery.ImageGalleryController shutDown
+INFO: Completed shut down of image gallery controller for case DF03_TIMELINE_R1 (df03_timeline_r1_20261126_125321)

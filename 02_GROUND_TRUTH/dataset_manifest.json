@@ -1,0 +1,18 @@
+{
+  "filename": "WP3_NTFS_Timeline_Training.img",
+  "bytes": 16777216,
+  "sha256": "1690aa3a359b04cd0416e26894491204c04e0abfa84fe32b1f10616d8b4d2c4c",
+  "filesystem": "NTFS 3.1 synthetic educational",
+  "mft_lcn": 4,
+  "cluster_size": 4096,
+  "mft_record_size": 1024,
+  "events": 36,
+  "event_counts": {
+    "CREATE": 6,
+    "MODIFY": 6,
+    "RENAME": 6,
+    "COPY": 6,
+    "MOVE": 6,
+    "DELETE": 6
+  }
+}
