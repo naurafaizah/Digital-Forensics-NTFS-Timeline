@@ -1,0 +1,5 @@
+Wed Oct 28 17:42:48 WIB 2026
+The Sleuth Kit ver 4.12.1
+The Sleuth Kit ver 4.12.1
+The Sleuth Kit ver 4.12.1
+Python 3.14.4

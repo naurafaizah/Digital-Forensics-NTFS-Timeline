@@ -1,0 +1,8 @@
+{
+  "CREATE": ["b"],
+  "MODIFY": ["m"],
+  "RENAME": ["c"],
+  "COPY":   ["b"],
+  "MOVE":   ["c"],
+  "DELETE": ["c"]
+}

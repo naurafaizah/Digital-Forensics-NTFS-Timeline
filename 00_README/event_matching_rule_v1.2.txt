@@ -1,0 +1,106 @@
+Event Matching Rule - DF03 (VERSI 1.1)
+======================================
+Versi 1.0 : ditetapkan 2026-10-28 (arsipkan apa adanya sebagai event_matching_rule_v1.0.txt; JANGAN diedit)
+Versi 1.1 : 2026-11-11  (amandemen; dibuat SETELAH event_match.csv v1.0 dihitung)
+
+CATATAN AMANDEMEN (wajib ikut ke README dan bagian Method paper)
+- Butir 4 (pemetaan Aturan B) dan butir 7 (definisi FP) pada v1.0 belum lengkap ketika
+  event_match.csv pertama dihitung. Pemetaan B yang dipakai saat itu tidak tercatat di dokumen.
+  Hasil event_match.csv konsisten dengan: CREATE=b, MODIFY=m, RENAME=c, MOVE=c, DELETE=c
+  (disimpulkan dari output; cocokkan dengan match_and_metrics.py). v1.1 mencatatnya secara resmi.
+- Butir 1 dan 5 diperbaiki setelah pemeriksaan ils/istat/fls per inode menunjukkan salinan COPY
+  ADA di image (inode 26-31) tetapi tidak muncul pada fls -r (entri direktori bertipe r/d).
+- Butir 6 disamakan dengan implementasi skrip.
+- Semua perubahan di atas dilakukan setelah hasil v1.0 terlihat. Hasil v1.0 tetap disimpan
+  (event_match_v1.0.csv) dan dilaporkan berdampingan dengan hasil v1.1.
+- Transparansi dari v1.0 tetap berlaku: timestamp inode 20 (OBJ-01) dilihat eksploratif sebelum
+  aturan ditulis; kolom notes "kandidat EVT-xxx" di autopsy_timeline.csv TIDAK dipakai.
+
+1. Identitas objek
+   OBJ-0N dihubungkan ke inode lewat nama file pada ground truth dan nama di record MFT
+   (ils/istat), bukan lewat timestamp:
+   - role=original : case0N.txt        -> inode 20-25 (folder diabaikan; file terhapus di $OrphanFiles)
+   - role=copy     : case0N_copy.txt   -> inode 26-31 (parent MFT entry 19 = Archive)
+   Pemetaan disimpan di 07_ANALYSIS/object_inode_map.csv (kolom: object_id, role, inode, name_source).
+   Event COPY dicocokkan ke inode role=copy; event lain ke inode role=original.
+
+2. Toleransi waktu: +/- 2 detik.
+
+3. Aturan A (utama, tidak membedakan jenis timestamp)
+   Expected event cocok jika ada timestamp apa pun (b/m/a/c; $SI atau $FN) pada inode yang
+   sesuai dengan |t_tool - t_expected| <= toleransi. Jenis timestamp yang cocok dicatat sebagai
+   hasil, bukan syarat.
+   Interpretasi: Aturan A mengukur EVENT COVERAGE berbasis waktu, bukan pengenalan jenis aksi.
+   (Mis. MOVE dan RENAME pada Aturan A cocok lewat timestamp 'a'.)
+
+4. Aturan B (ketat, analisis sensitivitas) - pemetaan aksi -> jenis timestamp
+   CREATE = b
+   MODIFY = m
+   RENAME = c
+   MOVE   = c
+   DELETE = c
+   COPY   = b pada inode role=copy
+   Alasan: rename/move/delete adalah operasi metadata sehingga dicerminkan oleh perubahan
+   MFT (c); timestamp 'a' tidak dipakai karena tidak andal sebagai penanda aksi.
+   [VERIFIKASI SEBELUM FINAL: kutip referensi NTFS / konfirmasi dosen. Pemetaan ini tidak
+   diubah lagi setelah v1.1 ditetapkan.]
+
+5. COPY dan keterjangkauan ekstraksi
+   - Run utama: Autopsy Timeline dan TSK fls -r + mactime dipakai apa adanya.
+   - Jika inode salinan ada di image (ils -e) tetapi tidak muncul pada output suatu tool,
+     hasilnya FN untuk tool itu, dengan penjelasan "tidak terjangkau metode ekstraksi" -
+     BUKAN "tidak ada di image".
+   - "Tidak ada di image" hanya dipakai bila ils -e tidak memuat inode tersebut.
+   - Run diagnostik (TSK fls per-inode, label terpisah) dijalankan setelah hasil utama terlihat,
+     dilaporkan terpisah dan tidak menggantikan angka run utama.
+
+6. Kandidat ganda
+   Pilih |error| terkecil; seri -> urutan jenis b < m < c < a (sesuai implementasi); semua kandidat
+   disimpan di raw (unmatched_candidates.csv). Aturan ini hanya mempengaruhi atribut timestamp
+   yang dikreditkan, bukan hitungan TP/FN.
+
+7. TP, FN, FP
+   TP = expected event ter-match (per aturan A atau B).
+   FN = expected event tanpa match.
+   FP = kandidat UNIK (inode, timestamp_utc) bertipe b/m/c pada inode objek target
+        (role original dan copy) yang tidak berada dalam +/- 2 detik dari expected event
+        objek itu dan tidak dipakai oleh TP mana pun.
+   - Duplikasi $SI dan $FN pada waktu yang sama dihitung satu kali.
+   - Tipe 'a' dilaporkan terpisah sebagai access-only candidates (tidak masuk FP).
+   - Inode non-target (file sistem NTFS, dll.) di luar scope perhitungan.
+   - Definisi sama untuk Aturan A dan B.
+   Catatan: pada dataset sintetis ini FP = 0 sangat mungkin (setiap timestamp pada inode target
+   sudah dijelaskan oleh event). Precision = 1,0 harus ditulis sebagai konsekuensi desain dataset,
+   bukan bukti tool tanpa kesalahan.
+
+8. Failed/excluded run tidak dihapus; alasan dicatat di log.
+
+9. Scope tool
+   Dua metode ekstraksi utama: Autopsy Timeline dan TSK fls+mactime (masing-masing minimal 3 run).
+   istat dan fls per-inode adalah pelengkap/diagnostik dan tidak dihitung sebagai metode ketiga.
+======================================
+AMANDEMEN v1.2 : 2026-11-26 (dibuat SETELAH event_match v1.1 dihitung)
+- Butir 4: verifikasi pemetaan selesai 2026-11-26. Pemetaan adalah asumsi desain yang
+  didukung sebagian literatur NTFS; pemetaan tidak diubah.
+- Order consistency dihitung eksploratif sebelum butir 10 ditulis (metrics.csv 2026-11-10).
+- Butir 10 dan 11 ditambahkan.
+
+10. Order consistency
+   - Himpunan: expected event yang TP pada tool dan aturan yang sama.
+   - Pasangan: semua pasangan (i,j) dengan expected_time_i < expected_time_j.
+   - Pasangan benar jika matched_time_i < matched_time_j.
+   - Matched_time sama (seri) dicatat terpisah sebagai "tie", tidak dihitung benar atau salah.
+   - Metrik = pasangan benar / (pasangan benar + pasangan salah).
+   - Dilaporkan per tool dan per aturan (A dan B).
+
+11. Replikasi dan failed run
+   - Tiap tool minimal 3 run: R1, R2, R3, dari working copy dengan hash terverifikasi sebelum tiap run.
+   - Autopsy: case baru per run, setting ingest sama. TSK: perintah fls/mactime sama, dibungkus `time`.
+   - Run identik = SHA-256 CSV ekstraksi (tanpa kolom runtime) sama dengan R1.
+   - Runtime dicatat per run, dilaporkan median dan rentang.
+   - Failed/excluded run tetap disimpan beserta alasan (selaras butir 8).
+
+ERRATA v1.2 (2026-11-28)
+- Butir 3 (v1.1): pada hasil v1.1, MOVE pada Aturan A cocok lewat timestamp 'c'; hanya RENAME
+  yang cocok lewat 'a'. Pada hasil v1.0 MOVE dikreditkan ke 'a' karena tie-break berbeda.
+  TP/FN dan galat waktu tidak berubah.

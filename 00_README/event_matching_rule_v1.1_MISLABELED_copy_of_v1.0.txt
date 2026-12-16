@@ -1,0 +1,27 @@
+Event Matching Rule - DF03
+Ditetapkan: 10/28/2026 (sebelum event_match.csv dibuat)
+
+Transparansi: timestamp inode 20 (OBJ-01) sudah dilihat secara eksploratif
+sebelum aturan ini ditulis. Aturan disusun dari struktur ground truth dan
+semantik NTFS, bukan dari menyesuaikan angka. Kolom notes "kandidat EVT-xxx"
+di autopsy_timeline.csv TIDAK dipakai.
+
+1. Identitas objek: OBJ-0N dihubungkan ke inode lewat basename path TERAKHIR
+   objek di ground truth (case0N.txt). Folder diabaikan (file terhapus berada
+   di $OrphanFiles). Pemetaan disimpan di 07_ANALYSIS/object_inode_map.csv.
+2. Toleransi waktu: +/- ... detik (konfirmasi dosen; ground truth beresolusi menit).
+3. Aturan A (utama, tidak membedakan jenis timestamp): expected event cocok
+   jika ada timestamp apa pun (b/m/a/c; $SI atau $FN) pada inode objek dengan
+   |t_tool - t_expected| <= toleransi. Jenis timestamp yang cocok dicatat
+   sebagai hasil, bukan sebagai syarat.
+4. Aturan B (ketat, analisis sensitivitas), pemetaan aksi -> jenis timestamp:
+   CREATE=b, MODIFY=m, RENAME=..., MOVE=..., DELETE=..., COPY=b pada inode baru
+   (isi dari dokumentasi NTFS/dosen sebelum menghitung).
+5. COPY: expected event tetap dihitung; jika inode baru tidak ada di image,
+   hasilnya FN, dijelaskan sebagai keterbatasan metadata (lihat expected_recoverability).
+6. Kandidat ganda: pilih |error| terkecil; seri -> utamakan $SI; semua kandidat
+   disimpan di raw.
+7. TP = expected event ter-match; FN = tidak ter-match; FP = ... (diputuskan
+   bersama dosen, mis. timestamp b/m/c pada objek target yang tidak cocok
+   dengan event mana pun; jenis 'a' dilaporkan terpisah).
+8. Failed/excluded run tidak dihapus, dicatat alasannya.

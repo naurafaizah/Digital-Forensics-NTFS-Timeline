@@ -1,0 +1,32 @@
+Timezone Analysis Rule - DF03_NFTs
+
+Project: Rekonstruksi Timeline Aktivitas Pengguna dari NTFS/MFT
+
+Normalization timezone: UTC
+Local timezone: Asia/Jakarta (WIB, UTC+07:00)
+
+Rule:
+1. All timestamps used for comparison will be normalized to UTC.
+2. Original timestamps and their source timezone must be preserved.
+3. Source timezone must be determined from dataset documentation
+   or tool configuration; it must not be guessed.
+4. If the source timezone is unknown, record it as unknown until verified.
+5. Do not modify the original disk image or ground-truth files.
+
+Status:
+Normalization timezone selected.
+Source timezone verification: Pending.
+
+Update (isi tanggal):
+Source timezone verification: DONE.
+Ground truth (expected_event.csv, kolom event_time_utc): UTC.
+Autopsy: offset +07:00 tertulis eksplisit di tiap timestamp (WIB).
+TSK mactime 4.12.1: timestamp ISO dengan Z (UTC).
+Cross-check: epoch Autopsy dan mactime cocok 100% dengan bodyfile.txt.
+
+Update (isi tanggal):
+Source timezone verification: DONE.
+Ground truth: UTC (sumber: 02_GROUND_TRUTH/event-generation.log, juga kolom event_time_utc).
+Autopsy: offset +07:00 eksplisit di tiap timestamp (WIB).
+TSK mactime 4.12.1: timestamp ISO dengan Z (UTC).
+Cross-check: epoch Autopsy dan mactime cocok 100% dengan bodyfile.txt.
