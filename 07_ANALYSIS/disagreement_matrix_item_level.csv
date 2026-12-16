@@ -1,0 +1,73 @@
+expected_event_id,rule,action,expected_path,expected_time,category,aut_matched,aut_type,aut_time,tsk_matched,tsk_type,tsk_time,tsk_code,inode
+EVT-001,A,CREATE,/CaseData/Inbox/note01.txt,2026-08-12T07:01:00Z,Both,1,File Created,2026-08-12T07:01:00Z,1,Created,2026-08-12T07:01:00Z,b,20
+EVT-001,B,CREATE,/CaseData/Inbox/note01.txt,2026-08-12T07:01:00Z,Both,1,File Created,2026-08-12T07:01:00Z,1,Created,2026-08-12T07:01:00Z,b,20
+EVT-002,A,CREATE,/CaseData/Inbox/note02.txt,2026-08-12T07:02:00Z,Both,1,File Created,2026-08-12T07:02:00Z,1,Created,2026-08-12T07:02:00Z,b,21
+EVT-002,B,CREATE,/CaseData/Inbox/note02.txt,2026-08-12T07:02:00Z,Both,1,File Created,2026-08-12T07:02:00Z,1,Created,2026-08-12T07:02:00Z,b,21
+EVT-003,A,CREATE,/CaseData/Inbox/note03.txt,2026-08-12T07:03:00Z,Both,1,File Created,2026-08-12T07:03:00Z,1,Created,2026-08-12T07:03:00Z,b,22
+EVT-003,B,CREATE,/CaseData/Inbox/note03.txt,2026-08-12T07:03:00Z,Both,1,File Created,2026-08-12T07:03:00Z,1,Created,2026-08-12T07:03:00Z,b,22
+EVT-004,A,CREATE,/CaseData/Inbox/note04.txt,2026-08-12T07:04:00Z,Both,1,File Created,2026-08-12T07:04:00Z,1,Created,2026-08-12T07:04:00Z,b,23
+EVT-004,B,CREATE,/CaseData/Inbox/note04.txt,2026-08-12T07:04:00Z,Both,1,File Created,2026-08-12T07:04:00Z,1,Created,2026-08-12T07:04:00Z,b,23
+EVT-005,A,CREATE,/CaseData/Inbox/note05.txt,2026-08-12T07:05:00Z,Both,1,File Created,2026-08-12T07:05:00Z,1,Created,2026-08-12T07:05:00Z,b,24
+EVT-005,B,CREATE,/CaseData/Inbox/note05.txt,2026-08-12T07:05:00Z,Both,1,File Created,2026-08-12T07:05:00Z,1,Created,2026-08-12T07:05:00Z,b,24
+EVT-006,A,CREATE,/CaseData/Inbox/note06.txt,2026-08-12T07:06:00Z,Both,1,File Created,2026-08-12T07:06:00Z,1,Created,2026-08-12T07:06:00Z,b,25
+EVT-006,B,CREATE,/CaseData/Inbox/note06.txt,2026-08-12T07:06:00Z,Both,1,File Created,2026-08-12T07:06:00Z,1,Created,2026-08-12T07:06:00Z,b,25
+EVT-007,A,MODIFY,/CaseData/Inbox/note01.txt,2026-08-12T07:07:00Z,Both,1,File Modified,2026-08-12T07:07:00Z,1,Modified,2026-08-12T07:07:00Z,m,20
+EVT-007,B,MODIFY,/CaseData/Inbox/note01.txt,2026-08-12T07:07:00Z,Both,1,File Modified,2026-08-12T07:07:00Z,1,Modified,2026-08-12T07:07:00Z,m,20
+EVT-008,A,MODIFY,/CaseData/Inbox/note02.txt,2026-08-12T07:08:00Z,Both,1,File Modified,2026-08-12T07:08:00Z,1,Modified,2026-08-12T07:08:00Z,m,21
+EVT-008,B,MODIFY,/CaseData/Inbox/note02.txt,2026-08-12T07:08:00Z,Both,1,File Modified,2026-08-12T07:08:00Z,1,Modified,2026-08-12T07:08:00Z,m,21
+EVT-009,A,MODIFY,/CaseData/Inbox/note03.txt,2026-08-12T07:09:00Z,Both,1,File Modified,2026-08-12T07:09:00Z,1,Modified,2026-08-12T07:09:00Z,m,22
+EVT-009,B,MODIFY,/CaseData/Inbox/note03.txt,2026-08-12T07:09:00Z,Both,1,File Modified,2026-08-12T07:09:00Z,1,Modified,2026-08-12T07:09:00Z,m,22
+EVT-010,A,MODIFY,/CaseData/Inbox/note04.txt,2026-08-12T07:10:00Z,Both,1,File Modified,2026-08-12T07:10:00Z,1,Modified,2026-08-12T07:10:00Z,m,23
+EVT-010,B,MODIFY,/CaseData/Inbox/note04.txt,2026-08-12T07:10:00Z,Both,1,File Modified,2026-08-12T07:10:00Z,1,Modified,2026-08-12T07:10:00Z,m,23
+EVT-011,A,MODIFY,/CaseData/Inbox/note05.txt,2026-08-12T07:11:00Z,Both,1,File Modified,2026-08-12T07:11:00Z,1,Modified,2026-08-12T07:11:00Z,m,24
+EVT-011,B,MODIFY,/CaseData/Inbox/note05.txt,2026-08-12T07:11:00Z,Both,1,File Modified,2026-08-12T07:11:00Z,1,Modified,2026-08-12T07:11:00Z,m,24
+EVT-012,A,MODIFY,/CaseData/Inbox/note06.txt,2026-08-12T07:12:00Z,Both,1,File Modified,2026-08-12T07:12:00Z,1,Modified,2026-08-12T07:12:00Z,m,25
+EVT-012,B,MODIFY,/CaseData/Inbox/note06.txt,2026-08-12T07:12:00Z,Both,1,File Modified,2026-08-12T07:12:00Z,1,Modified,2026-08-12T07:12:00Z,m,25
+EVT-013,A,RENAME,/CaseData/Inbox/case01.txt,2026-08-12T07:13:00Z,TSK only,0,,,1,Accessed,2026-08-12T07:13:00Z,a,20
+EVT-013,B,RENAME,/CaseData/Inbox/case01.txt,2026-08-12T07:13:00Z,Neither,0,,,0,,,,20
+EVT-014,A,RENAME,/CaseData/Inbox/case02.txt,2026-08-12T07:14:00Z,TSK only,0,,,1,Accessed,2026-08-12T07:14:00Z,a,21
+EVT-014,B,RENAME,/CaseData/Inbox/case02.txt,2026-08-12T07:14:00Z,Neither,0,,,0,,,,21
+EVT-015,A,RENAME,/CaseData/Inbox/case03.txt,2026-08-12T07:15:00Z,TSK only,0,,,1,Accessed,2026-08-12T07:15:00Z,a,22
+EVT-015,B,RENAME,/CaseData/Inbox/case03.txt,2026-08-12T07:15:00Z,Neither,0,,,0,,,,22
+EVT-016,A,RENAME,/CaseData/Inbox/case04.txt,2026-08-12T07:16:00Z,TSK only,0,,,1,Accessed,2026-08-12T07:16:00Z,a,23
+EVT-016,B,RENAME,/CaseData/Inbox/case04.txt,2026-08-12T07:16:00Z,Neither,0,,,0,,,,23
+EVT-017,A,RENAME,/CaseData/Inbox/case05.txt,2026-08-12T07:17:00Z,TSK only,0,,,1,Accessed,2026-08-12T07:17:00Z,a,24
+EVT-017,B,RENAME,/CaseData/Inbox/case05.txt,2026-08-12T07:17:00Z,Neither,0,,,0,,,,24
+EVT-018,A,RENAME,/CaseData/Inbox/case06.txt,2026-08-12T07:18:00Z,TSK only,0,,,1,Accessed,2026-08-12T07:18:00Z,a,25
+EVT-018,B,RENAME,/CaseData/Inbox/case06.txt,2026-08-12T07:18:00Z,Neither,0,,,0,,,,25
+EVT-019,A,COPY,/CaseData/Archive/case01_copy.txt,2026-08-12T07:19:00Z,Neither,0,,,0,,,,0
+EVT-019,B,COPY,/CaseData/Archive/case01_copy.txt,2026-08-12T07:19:00Z,Neither,0,,,0,,,,0
+EVT-020,A,COPY,/CaseData/Archive/case02_copy.txt,2026-08-12T07:20:00Z,Neither,0,,,0,,,,0
+EVT-020,B,COPY,/CaseData/Archive/case02_copy.txt,2026-08-12T07:20:00Z,Neither,0,,,0,,,,0
+EVT-021,A,COPY,/CaseData/Archive/case03_copy.txt,2026-08-12T07:21:00Z,Neither,0,,,0,,,,0
+EVT-021,B,COPY,/CaseData/Archive/case03_copy.txt,2026-08-12T07:21:00Z,Neither,0,,,0,,,,0
+EVT-022,A,COPY,/CaseData/Archive/case04_copy.txt,2026-08-12T07:22:00Z,Neither,0,,,0,,,,0
+EVT-022,B,COPY,/CaseData/Archive/case04_copy.txt,2026-08-12T07:22:00Z,Neither,0,,,0,,,,0
+EVT-023,A,COPY,/CaseData/Archive/case05_copy.txt,2026-08-12T07:23:00Z,Neither,0,,,0,,,,0
+EVT-023,B,COPY,/CaseData/Archive/case05_copy.txt,2026-08-12T07:23:00Z,Neither,0,,,0,,,,0
+EVT-024,A,COPY,/CaseData/Archive/case06_copy.txt,2026-08-12T07:24:00Z,Neither,0,,,0,,,,0
+EVT-024,B,COPY,/CaseData/Archive/case06_copy.txt,2026-08-12T07:24:00Z,Neither,0,,,0,,,,0
+EVT-025,A,MOVE,/CaseData/Work/case01.txt,2026-08-12T07:25:00Z,Both,1,File Accessed,2026-08-12T07:25:00Z,1,Accessed,2026-08-12T07:25:00Z,a,20
+EVT-025,B,MOVE,/CaseData/Work/case01.txt,2026-08-12T07:25:00Z,TSK only,0,,,1,Changed,2026-08-12T07:25:00Z,c,20
+EVT-026,A,MOVE,/CaseData/Work/case02.txt,2026-08-12T07:26:00Z,Both,1,File Accessed,2026-08-12T07:26:00Z,1,Accessed,2026-08-12T07:26:00Z,a,21
+EVT-026,B,MOVE,/CaseData/Work/case02.txt,2026-08-12T07:26:00Z,TSK only,0,,,1,Changed,2026-08-12T07:26:00Z,c,21
+EVT-027,A,MOVE,/CaseData/Work/case03.txt,2026-08-12T07:27:00Z,Both,1,File Accessed,2026-08-12T07:27:00Z,1,Accessed,2026-08-12T07:27:00Z,a,22
+EVT-027,B,MOVE,/CaseData/Work/case03.txt,2026-08-12T07:27:00Z,TSK only,0,,,1,Changed,2026-08-12T07:27:00Z,c,22
+EVT-028,A,MOVE,/CaseData/Work/case04.txt,2026-08-12T07:28:00Z,Both,1,File Accessed,2026-08-12T07:28:00Z,1,Accessed,2026-08-12T07:28:00Z,a,23
+EVT-028,B,MOVE,/CaseData/Work/case04.txt,2026-08-12T07:28:00Z,TSK only,0,,,1,Changed,2026-08-12T07:28:00Z,c,23
+EVT-029,A,MOVE,/CaseData/Work/case05.txt,2026-08-12T07:29:00Z,Both,1,File Accessed,2026-08-12T07:29:00Z,1,Accessed,2026-08-12T07:29:00Z,a,24
+EVT-029,B,MOVE,/CaseData/Work/case05.txt,2026-08-12T07:29:00Z,TSK only,0,,,1,Changed,2026-08-12T07:29:00Z,c,24
+EVT-030,A,MOVE,/CaseData/Work/case06.txt,2026-08-12T07:30:00Z,Both,1,File Accessed,2026-08-12T07:30:00Z,1,Accessed,2026-08-12T07:30:00Z,a,25
+EVT-030,B,MOVE,/CaseData/Work/case06.txt,2026-08-12T07:30:00Z,TSK only,0,,,1,Changed,2026-08-12T07:30:00Z,c,25
+EVT-031,A,DELETE,/CaseData/Work/case01.txt,2026-08-12T07:31:00Z,Both,1,File Changed,2026-08-12T07:31:00Z,1,Changed,2026-08-12T07:31:00Z,c,20
+EVT-031,B,DELETE,/CaseData/Work/case01.txt,2026-08-12T07:31:00Z,Both,1,File Changed,2026-08-12T07:31:00Z,1,Changed,2026-08-12T07:31:00Z,c,20
+EVT-032,A,DELETE,/CaseData/Work/case02.txt,2026-08-12T07:32:00Z,Both,1,File Changed,2026-08-12T07:32:00Z,1,Changed,2026-08-12T07:32:00Z,c,21
+EVT-032,B,DELETE,/CaseData/Work/case02.txt,2026-08-12T07:32:00Z,Both,1,File Changed,2026-08-12T07:32:00Z,1,Changed,2026-08-12T07:32:00Z,c,21
+EVT-033,A,DELETE,/CaseData/Work/case03.txt,2026-08-12T07:33:00Z,Both,1,File Changed,2026-08-12T07:33:00Z,1,Changed,2026-08-12T07:33:00Z,c,22
+EVT-033,B,DELETE,/CaseData/Work/case03.txt,2026-08-12T07:33:00Z,Both,1,File Changed,2026-08-12T07:33:00Z,1,Changed,2026-08-12T07:33:00Z,c,22
+EVT-034,A,DELETE,/CaseData/Work/case04.txt,2026-08-12T07:34:00Z,Both,1,File Changed,2026-08-12T07:34:00Z,1,Changed,2026-08-12T07:34:00Z,c,23
+EVT-034,B,DELETE,/CaseData/Work/case04.txt,2026-08-12T07:34:00Z,Both,1,File Changed,2026-08-12T07:34:00Z,1,Changed,2026-08-12T07:34:00Z,c,23
+EVT-035,A,DELETE,/CaseData/Work/case05.txt,2026-08-12T07:35:00Z,Both,1,File Changed,2026-08-12T07:35:00Z,1,Changed,2026-08-12T07:35:00Z,c,24
+EVT-035,B,DELETE,/CaseData/Work/case05.txt,2026-08-12T07:35:00Z,Both,1,File Changed,2026-08-12T07:35:00Z,1,Changed,2026-08-12T07:35:00Z,c,24
+EVT-036,A,DELETE,/CaseData/Work/case06.txt,2026-08-12T07:36:00Z,Both,1,File Changed,2026-08-12T07:36:00Z,1,Changed,2026-08-12T07:36:00Z,c,25
+EVT-036,B,DELETE,/CaseData/Work/case06.txt,2026-08-12T07:36:00Z,Both,1,File Changed,2026-08-12T07:36:00Z,1,Changed,2026-08-12T07:36:00Z,c,25

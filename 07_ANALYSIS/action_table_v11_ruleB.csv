@@ -1,0 +1,19 @@
+tool,action,expected,TP,FN,recall,median_err_sec
+Autopsy,CREATE,6,6,0,1.0,0.0
+Autopsy,MODIFY,6,6,0,1.0,0.0
+Autopsy,RENAME,6,0,6,0.0,
+Autopsy,COPY,6,0,6,0.0,
+Autopsy,MOVE,6,0,6,0.0,
+Autopsy,DELETE,6,6,0,1.0,0.0
+TSK fls -r,CREATE,6,6,0,1.0,0.0
+TSK fls -r,MODIFY,6,6,0,1.0,0.0
+TSK fls -r,RENAME,6,0,6,0.0,
+TSK fls -r,COPY,6,0,6,0.0,
+TSK fls -r,MOVE,6,6,0,1.0,0.0
+TSK fls -r,DELETE,6,6,0,1.0,0.0
+TSK per-inode (diagnostik),CREATE,6,6,0,1.0,0.0
+TSK per-inode (diagnostik),MODIFY,6,6,0,1.0,0.0
+TSK per-inode (diagnostik),RENAME,6,0,6,0.0,
+TSK per-inode (diagnostik),COPY,6,6,0,1.0,0.0
+TSK per-inode (diagnostik),MOVE,6,6,0,1.0,0.0
+TSK per-inode (diagnostik),DELETE,6,6,0,1.0,0.0

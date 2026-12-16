@@ -1,0 +1,37 @@
+tool,rule,action,expected,TP,FN,recall,median_err_sec,q1_err,q3_err,max_err,order_consistency
+Autopsy 4.23.1 Timeline,A,COPY,6,0,6,0.0,,,,,
+Autopsy 4.23.1 Timeline,A,CREATE,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+Autopsy 4.23.1 Timeline,A,DELETE,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+Autopsy 4.23.1 Timeline,A,MODIFY,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+Autopsy 4.23.1 Timeline,A,MOVE,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+Autopsy 4.23.1 Timeline,A,RENAME,6,0,6,0.0,,,,,
+Autopsy 4.23.1 Timeline,B,COPY,6,0,6,0.0,,,,,
+Autopsy 4.23.1 Timeline,B,CREATE,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+Autopsy 4.23.1 Timeline,B,DELETE,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+Autopsy 4.23.1 Timeline,B,MODIFY,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+Autopsy 4.23.1 Timeline,B,MOVE,6,0,6,0.0,,,,,
+Autopsy 4.23.1 Timeline,B,RENAME,6,0,6,0.0,,,,,
+TSK 4.12.1 fls+mactime,A,COPY,6,0,6,0.0,,,,,
+TSK 4.12.1 fls+mactime,A,CREATE,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime,A,DELETE,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime,A,MODIFY,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime,A,MOVE,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime,A,RENAME,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime,B,COPY,6,0,6,0.0,,,,,
+TSK 4.12.1 fls+mactime,B,CREATE,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime,B,DELETE,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime,B,MODIFY,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime,B,MOVE,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime,B,RENAME,6,0,6,0.0,,,,,
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),A,COPY,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),A,CREATE,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),A,DELETE,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),A,MODIFY,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),A,MOVE,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),A,RENAME,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),B,COPY,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),B,CREATE,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),B,DELETE,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),B,MODIFY,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),B,MOVE,6,6,0,1.0,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),B,RENAME,6,0,6,0.0,,,,,

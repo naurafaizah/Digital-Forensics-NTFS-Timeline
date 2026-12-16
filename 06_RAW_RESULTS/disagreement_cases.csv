@@ -1,0 +1,31 @@
+expected_event_id,action_group,rule,AUT,TSK,kategori,matched_event_type,matched_time,notes,deleted_status,filter_autopsy
+EVT-013,RENAME,A,0,1,TSK saja,Accessed,2026-08-12T07:13:00Z,"1 kandidat dalam window; terpilih: err terkecil, lalu non-FN, lalu b<m<c<a; code=a; inode=20",deleted ($OrphanFiles),File System; 2026-08-12
+EVT-013,RENAME,B,0,0,tidak keduanya,,,,deleted ($OrphanFiles),File System; 2026-08-12
+EVT-014,RENAME,A,0,1,TSK saja,Accessed,2026-08-12T07:14:00Z,"1 kandidat dalam window; terpilih: err terkecil, lalu non-FN, lalu b<m<c<a; code=a; inode=21",deleted ($OrphanFiles),File System; 2026-08-12
+EVT-014,RENAME,B,0,0,tidak keduanya,,,,deleted ($OrphanFiles),File System; 2026-08-12
+EVT-015,RENAME,A,0,1,TSK saja,Accessed,2026-08-12T07:15:00Z,"1 kandidat dalam window; terpilih: err terkecil, lalu non-FN, lalu b<m<c<a; code=a; inode=22",deleted ($OrphanFiles),File System; 2026-08-12
+EVT-015,RENAME,B,0,0,tidak keduanya,,,,deleted ($OrphanFiles),File System; 2026-08-12
+EVT-016,RENAME,A,0,1,TSK saja,Accessed,2026-08-12T07:16:00Z,"1 kandidat dalam window; terpilih: err terkecil, lalu non-FN, lalu b<m<c<a; code=a; inode=23",deleted ($OrphanFiles),File System; 2026-08-12
+EVT-016,RENAME,B,0,0,tidak keduanya,,,,deleted ($OrphanFiles),File System; 2026-08-12
+EVT-017,RENAME,A,0,1,TSK saja,Accessed,2026-08-12T07:17:00Z,"1 kandidat dalam window; terpilih: err terkecil, lalu non-FN, lalu b<m<c<a; code=a; inode=24",deleted ($OrphanFiles),File System; 2026-08-12
+EVT-017,RENAME,B,0,0,tidak keduanya,,,,deleted ($OrphanFiles),File System; 2026-08-12
+EVT-018,RENAME,A,0,1,TSK saja,Accessed,2026-08-12T07:18:00Z,"1 kandidat dalam window; terpilih: err terkecil, lalu non-FN, lalu b<m<c<a; code=a; inode=25",deleted ($OrphanFiles),File System; 2026-08-12
+EVT-018,RENAME,B,0,0,tidak keduanya,,,,deleted ($OrphanFiles),File System; 2026-08-12
+EVT-019,COPY,A,0,0,tidak keduanya,,,,deleted ($OrphanFiles),File System; 2026-08-12
+EVT-019,COPY,B,0,0,tidak keduanya,,,,deleted ($OrphanFiles),File System; 2026-08-12
+EVT-020,COPY,A,0,0,tidak keduanya,,,,deleted ($OrphanFiles),File System; 2026-08-12
+EVT-020,COPY,B,0,0,tidak keduanya,,,,deleted ($OrphanFiles),File System; 2026-08-12
+EVT-021,COPY,A,0,0,tidak keduanya,,,,deleted ($OrphanFiles),File System; 2026-08-12
+EVT-021,COPY,B,0,0,tidak keduanya,,,,deleted ($OrphanFiles),File System; 2026-08-12
+EVT-022,COPY,A,0,0,tidak keduanya,,,,deleted ($OrphanFiles),File System; 2026-08-12
+EVT-022,COPY,B,0,0,tidak keduanya,,,,deleted ($OrphanFiles),File System; 2026-08-12
+EVT-023,COPY,A,0,0,tidak keduanya,,,,deleted ($OrphanFiles),File System; 2026-08-12
+EVT-023,COPY,B,0,0,tidak keduanya,,,,deleted ($OrphanFiles),File System; 2026-08-12
+EVT-024,COPY,A,0,0,tidak keduanya,,,,deleted ($OrphanFiles),File System; 2026-08-12
+EVT-024,COPY,B,0,0,tidak keduanya,,,,deleted ($OrphanFiles),File System; 2026-08-12
+EVT-025,MOVE,B,0,1,TSK saja,Changed,2026-08-12T07:25:00Z,"1 kandidat dalam window; terpilih: err terkecil, lalu non-FN, lalu b<m<c<a; code=c; inode=20",deleted ($OrphanFiles),File System; 2026-08-12
+EVT-026,MOVE,B,0,1,TSK saja,Changed,2026-08-12T07:26:00Z,"1 kandidat dalam window; terpilih: err terkecil, lalu non-FN, lalu b<m<c<a; code=c; inode=21",deleted ($OrphanFiles),File System; 2026-08-12
+EVT-027,MOVE,B,0,1,TSK saja,Changed,2026-08-12T07:27:00Z,"1 kandidat dalam window; terpilih: err terkecil, lalu non-FN, lalu b<m<c<a; code=c; inode=22",deleted ($OrphanFiles),File System; 2026-08-12
+EVT-028,MOVE,B,0,1,TSK saja,Changed,2026-08-12T07:28:00Z,"1 kandidat dalam window; terpilih: err terkecil, lalu non-FN, lalu b<m<c<a; code=c; inode=23",deleted ($OrphanFiles),File System; 2026-08-12
+EVT-029,MOVE,B,0,1,TSK saja,Changed,2026-08-12T07:29:00Z,"1 kandidat dalam window; terpilih: err terkecil, lalu non-FN, lalu b<m<c<a; code=c; inode=24",deleted ($OrphanFiles),File System; 2026-08-12
+EVT-030,MOVE,B,0,1,TSK saja,Changed,2026-08-12T07:30:00Z,"1 kandidat dalam window; terpilih: err terkecil, lalu non-FN, lalu b<m<c<a; code=c; inode=25",deleted ($OrphanFiles),File System; 2026-08-12

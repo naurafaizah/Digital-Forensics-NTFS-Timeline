@@ -1,0 +1,169 @@
+tool,event_id,event_type,path,timestamp_original,timezone_original,timestamp_utc,action_candidate,notes
+TSK 4.12.1 fls+mactime,TSK-0001,Modified,/$MFT,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=0-128-2; code=m
+TSK 4.12.1 fls+mactime,TSK-0002,Accessed,/$MFT,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=0-128-2; code=a
+TSK 4.12.1 fls+mactime,TSK-0003,Changed,/$MFT,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=0-128-2; code=c
+TSK 4.12.1 fls+mactime,TSK-0004,Created,/$MFT,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=0-128-2; code=b
+TSK 4.12.1 fls+mactime,TSK-0005,Modified,/$MFT,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=0-48-1; code=m; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0006,Accessed,/$MFT,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=0-48-1; code=a; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0007,Changed,/$MFT,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=0-48-1; code=c; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0008,Created,/$MFT,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=0-48-1; code=b; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0009,Modified,/$MFTMirr,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=1-128-2; code=m
+TSK 4.12.1 fls+mactime,TSK-0010,Accessed,/$MFTMirr,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=1-128-2; code=a
+TSK 4.12.1 fls+mactime,TSK-0011,Changed,/$MFTMirr,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=1-128-2; code=c
+TSK 4.12.1 fls+mactime,TSK-0012,Created,/$MFTMirr,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=1-128-2; code=b
+TSK 4.12.1 fls+mactime,TSK-0013,Modified,/$MFTMirr,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=1-48-1; code=m; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0014,Accessed,/$MFTMirr,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=1-48-1; code=a; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0015,Changed,/$MFTMirr,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=1-48-1; code=c; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0016,Created,/$MFTMirr,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=1-48-1; code=b; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0017,Modified,/$UpCase,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=10-128-2; code=m
+TSK 4.12.1 fls+mactime,TSK-0018,Accessed,/$UpCase,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=10-128-2; code=a
+TSK 4.12.1 fls+mactime,TSK-0019,Changed,/$UpCase,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=10-128-2; code=c
+TSK 4.12.1 fls+mactime,TSK-0020,Created,/$UpCase,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=10-128-2; code=b
+TSK 4.12.1 fls+mactime,TSK-0021,Modified,/$UpCase,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=10-48-1; code=m; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0022,Accessed,/$UpCase,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=10-48-1; code=a; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0023,Changed,/$UpCase,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=10-48-1; code=c; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0024,Created,/$UpCase,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=10-48-1; code=b; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0025,Modified,/$Extend,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=11-144-2; code=m
+TSK 4.12.1 fls+mactime,TSK-0026,Accessed,/$Extend,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=11-144-2; code=a
+TSK 4.12.1 fls+mactime,TSK-0027,Changed,/$Extend,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=11-144-2; code=c
+TSK 4.12.1 fls+mactime,TSK-0028,Created,/$Extend,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=11-144-2; code=b
+TSK 4.12.1 fls+mactime,TSK-0029,Modified,/$Extend,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=11-48-1; code=m; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0030,Accessed,/$Extend,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=11-48-1; code=a; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0031,Changed,/$Extend,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=11-48-1; code=c; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0032,Created,/$Extend,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=11-48-1; code=b; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0033,Modified,/CaseData,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=16-144-2; code=m
+TSK 4.12.1 fls+mactime,TSK-0034,Accessed,/CaseData,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=16-144-2; code=a
+TSK 4.12.1 fls+mactime,TSK-0035,Changed,/CaseData,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=16-144-2; code=c
+TSK 4.12.1 fls+mactime,TSK-0036,Created,/CaseData,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=16-144-2; code=b
+TSK 4.12.1 fls+mactime,TSK-0037,Modified,/CaseData,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=16-48-1; code=m; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0038,Accessed,/CaseData,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=16-48-1; code=a; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0039,Changed,/CaseData,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=16-48-1; code=c; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0040,Created,/CaseData,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=16-48-1; code=b; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0041,Modified,/$LogFile,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=2-128-2; code=m
+TSK 4.12.1 fls+mactime,TSK-0042,Accessed,/$LogFile,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=2-128-2; code=a
+TSK 4.12.1 fls+mactime,TSK-0043,Changed,/$LogFile,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=2-128-2; code=c
+TSK 4.12.1 fls+mactime,TSK-0044,Created,/$LogFile,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=2-128-2; code=b
+TSK 4.12.1 fls+mactime,TSK-0045,Modified,/$LogFile,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=2-48-1; code=m; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0046,Accessed,/$LogFile,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=2-48-1; code=a; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0047,Changed,/$LogFile,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=2-48-1; code=c; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0048,Created,/$LogFile,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=2-48-1; code=b; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0049,Modified,/$Volume,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=3; code=m
+TSK 4.12.1 fls+mactime,TSK-0050,Accessed,/$Volume,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=3; code=a
+TSK 4.12.1 fls+mactime,TSK-0051,Changed,/$Volume,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=3; code=c
+TSK 4.12.1 fls+mactime,TSK-0052,Created,/$Volume,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=3; code=b
+TSK 4.12.1 fls+mactime,TSK-0053,Modified,/$Volume,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=3-48-1; code=m; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0054,Accessed,/$Volume,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=3-48-1; code=a; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0055,Changed,/$Volume,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=3-48-1; code=c; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0056,Created,/$Volume,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=3-48-1; code=b; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0057,Modified,/$AttrDef,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=4-128-2; code=m
+TSK 4.12.1 fls+mactime,TSK-0058,Accessed,/$AttrDef,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=4-128-2; code=a
+TSK 4.12.1 fls+mactime,TSK-0059,Changed,/$AttrDef,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=4-128-2; code=c
+TSK 4.12.1 fls+mactime,TSK-0060,Created,/$AttrDef,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=4-128-2; code=b
+TSK 4.12.1 fls+mactime,TSK-0061,Modified,/$AttrDef,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=4-48-1; code=m; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0062,Accessed,/$AttrDef,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=4-48-1; code=a; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0063,Changed,/$AttrDef,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=4-48-1; code=c; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0064,Created,/$AttrDef,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=4-48-1; code=b; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0065,Modified,/$Bitmap,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=6-128-2; code=m
+TSK 4.12.1 fls+mactime,TSK-0066,Accessed,/$Bitmap,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=6-128-2; code=a
+TSK 4.12.1 fls+mactime,TSK-0067,Changed,/$Bitmap,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=6-128-2; code=c
+TSK 4.12.1 fls+mactime,TSK-0068,Created,/$Bitmap,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=6-128-2; code=b
+TSK 4.12.1 fls+mactime,TSK-0069,Modified,/$Bitmap,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=6-48-1; code=m; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0070,Accessed,/$Bitmap,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=6-48-1; code=a; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0071,Changed,/$Bitmap,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=6-48-1; code=c; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0072,Created,/$Bitmap,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=6-48-1; code=b; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0073,Modified,/$Boot,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=7-128-2; code=m
+TSK 4.12.1 fls+mactime,TSK-0074,Accessed,/$Boot,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=7-128-2; code=a
+TSK 4.12.1 fls+mactime,TSK-0075,Changed,/$Boot,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=7-128-2; code=c
+TSK 4.12.1 fls+mactime,TSK-0076,Created,/$Boot,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=7-128-2; code=b
+TSK 4.12.1 fls+mactime,TSK-0077,Modified,/$Boot,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=7-48-1; code=m; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0078,Accessed,/$Boot,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=7-48-1; code=a; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0079,Changed,/$Boot,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=7-48-1; code=c; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0080,Created,/$Boot,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=7-48-1; code=b; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0081,Modified,/$BadClus,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=8-128-2; code=m
+TSK 4.12.1 fls+mactime,TSK-0082,Accessed,/$BadClus,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=8-128-2; code=a
+TSK 4.12.1 fls+mactime,TSK-0083,Changed,/$BadClus,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=8-128-2; code=c
+TSK 4.12.1 fls+mactime,TSK-0084,Created,/$BadClus,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=8-128-2; code=b
+TSK 4.12.1 fls+mactime,TSK-0085,Modified,/$BadClus,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=8-48-1; code=m; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0086,Accessed,/$BadClus,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=8-48-1; code=a; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0087,Changed,/$BadClus,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=8-48-1; code=c; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0088,Created,/$BadClus,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=8-48-1; code=b; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0089,Modified,/$Secure,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=9-128-2; code=m
+TSK 4.12.1 fls+mactime,TSK-0090,Accessed,/$Secure,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=9-128-2; code=a
+TSK 4.12.1 fls+mactime,TSK-0091,Changed,/$Secure,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=9-128-2; code=c
+TSK 4.12.1 fls+mactime,TSK-0092,Created,/$Secure,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=9-128-2; code=b
+TSK 4.12.1 fls+mactime,TSK-0093,Modified,/$Secure,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,modify_candidate,meta=9-48-1; code=m; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0094,Accessed,/$Secure,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,access_only,meta=9-48-1; code=a; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0095,Changed,/$Secure,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,mft_change_candidate,meta=9-48-1; code=c; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0096,Created,/$Secure,2026-08-11T07:00:00Z,from_string,2026-08-11T07:00:00Z,create_candidate,meta=9-48-1; code=b; attr=FILE_NAME
+Autopsy 4.23.1 Timeline,AUT-0001,File Created,/$OrphanFiles/case01.txt,2026-08-12T14:01:00+07:00,+07:00,2026-08-12T07:01:00Z,create_candidate,meta=20-128-2; code=b
+TSK 4.12.1 fls+mactime,TSK-0097,Created,/$OrphanFiles/case01.txt,2026-08-12T07:01:00Z,from_string,2026-08-12T07:01:00Z,create_candidate,meta=20-128-2; code=b; deleted=1
+TSK 4.12.1 fls+mactime,TSK-0098,Created,/$OrphanFiles/case01.txt,2026-08-12T07:01:00Z,from_string,2026-08-12T07:01:00Z,create_candidate,meta=20-48-1; code=b; deleted=1; attr=FILE_NAME
+Autopsy 4.23.1 Timeline,AUT-0005,File Created,/$OrphanFiles/case02.txt,2026-08-12T14:02:00+07:00,+07:00,2026-08-12T07:02:00Z,create_candidate,meta=21-128-2; code=b
+TSK 4.12.1 fls+mactime,TSK-0099,Created,/$OrphanFiles/case02.txt,2026-08-12T07:02:00Z,from_string,2026-08-12T07:02:00Z,create_candidate,meta=21-128-2; code=b; deleted=1
+TSK 4.12.1 fls+mactime,TSK-0100,Created,/$OrphanFiles/case02.txt,2026-08-12T07:02:00Z,from_string,2026-08-12T07:02:00Z,create_candidate,meta=21-48-1; code=b; deleted=1; attr=FILE_NAME
+Autopsy 4.23.1 Timeline,AUT-0009,File Created,/$OrphanFiles/case03.txt,2026-08-12T14:03:00+07:00,+07:00,2026-08-12T07:03:00Z,create_candidate,meta=22-128-2; code=b
+TSK 4.12.1 fls+mactime,TSK-0101,Created,/$OrphanFiles/case03.txt,2026-08-12T07:03:00Z,from_string,2026-08-12T07:03:00Z,create_candidate,meta=22-128-2; code=b; deleted=1
+TSK 4.12.1 fls+mactime,TSK-0102,Created,/$OrphanFiles/case03.txt,2026-08-12T07:03:00Z,from_string,2026-08-12T07:03:00Z,create_candidate,meta=22-48-1; code=b; deleted=1; attr=FILE_NAME
+Autopsy 4.23.1 Timeline,AUT-0013,File Created,/$OrphanFiles/case04.txt,2026-08-12T14:04:00+07:00,+07:00,2026-08-12T07:04:00Z,create_candidate,meta=23-128-2; code=b
+TSK 4.12.1 fls+mactime,TSK-0103,Created,/$OrphanFiles/case04.txt,2026-08-12T07:04:00Z,from_string,2026-08-12T07:04:00Z,create_candidate,meta=23-128-2; code=b; deleted=1
+TSK 4.12.1 fls+mactime,TSK-0104,Created,/$OrphanFiles/case04.txt,2026-08-12T07:04:00Z,from_string,2026-08-12T07:04:00Z,create_candidate,meta=23-48-1; code=b; deleted=1; attr=FILE_NAME
+Autopsy 4.23.1 Timeline,AUT-0017,File Created,/$OrphanFiles/case05.txt,2026-08-12T14:05:00+07:00,+07:00,2026-08-12T07:05:00Z,create_candidate,meta=24-128-2; code=b
+TSK 4.12.1 fls+mactime,TSK-0105,Created,/$OrphanFiles/case05.txt,2026-08-12T07:05:00Z,from_string,2026-08-12T07:05:00Z,create_candidate,meta=24-128-2; code=b; deleted=1
+TSK 4.12.1 fls+mactime,TSK-0106,Created,/$OrphanFiles/case05.txt,2026-08-12T07:05:00Z,from_string,2026-08-12T07:05:00Z,create_candidate,meta=24-48-1; code=b; deleted=1; attr=FILE_NAME
+Autopsy 4.23.1 Timeline,AUT-0021,File Created,/$OrphanFiles/case06.txt,2026-08-12T14:06:00+07:00,+07:00,2026-08-12T07:06:00Z,create_candidate,meta=25-128-2; code=b
+TSK 4.12.1 fls+mactime,TSK-0107,Created,/$OrphanFiles/case06.txt,2026-08-12T07:06:00Z,from_string,2026-08-12T07:06:00Z,create_candidate,meta=25-128-2; code=b; deleted=1
+TSK 4.12.1 fls+mactime,TSK-0108,Created,/$OrphanFiles/case06.txt,2026-08-12T07:06:00Z,from_string,2026-08-12T07:06:00Z,create_candidate,meta=25-48-1; code=b; deleted=1; attr=FILE_NAME
+Autopsy 4.23.1 Timeline,AUT-0002,File Modified,/$OrphanFiles/case01.txt,2026-08-12T14:07:00+07:00,+07:00,2026-08-12T07:07:00Z,modify_candidate,meta=20-128-2; code=m
+TSK 4.12.1 fls+mactime,TSK-0109,Modified,/$OrphanFiles/case01.txt,2026-08-12T07:07:00Z,from_string,2026-08-12T07:07:00Z,modify_candidate,meta=20-128-2; code=m; deleted=1
+TSK 4.12.1 fls+mactime,TSK-0110,Modified,/$OrphanFiles/case01.txt,2026-08-12T07:07:00Z,from_string,2026-08-12T07:07:00Z,modify_candidate,meta=20-48-1; code=m; deleted=1; attr=FILE_NAME
+Autopsy 4.23.1 Timeline,AUT-0006,File Modified,/$OrphanFiles/case02.txt,2026-08-12T14:08:00+07:00,+07:00,2026-08-12T07:08:00Z,modify_candidate,meta=21-128-2; code=m
+TSK 4.12.1 fls+mactime,TSK-0111,Modified,/$OrphanFiles/case02.txt,2026-08-12T07:08:00Z,from_string,2026-08-12T07:08:00Z,modify_candidate,meta=21-128-2; code=m; deleted=1
+TSK 4.12.1 fls+mactime,TSK-0112,Modified,/$OrphanFiles/case02.txt,2026-08-12T07:08:00Z,from_string,2026-08-12T07:08:00Z,modify_candidate,meta=21-48-1; code=m; deleted=1; attr=FILE_NAME
+Autopsy 4.23.1 Timeline,AUT-0010,File Modified,/$OrphanFiles/case03.txt,2026-08-12T14:09:00+07:00,+07:00,2026-08-12T07:09:00Z,modify_candidate,meta=22-128-2; code=m
+TSK 4.12.1 fls+mactime,TSK-0113,Modified,/$OrphanFiles/case03.txt,2026-08-12T07:09:00Z,from_string,2026-08-12T07:09:00Z,modify_candidate,meta=22-128-2; code=m; deleted=1
+TSK 4.12.1 fls+mactime,TSK-0114,Modified,/$OrphanFiles/case03.txt,2026-08-12T07:09:00Z,from_string,2026-08-12T07:09:00Z,modify_candidate,meta=22-48-1; code=m; deleted=1; attr=FILE_NAME
+Autopsy 4.23.1 Timeline,AUT-0014,File Modified,/$OrphanFiles/case04.txt,2026-08-12T14:10:00+07:00,+07:00,2026-08-12T07:10:00Z,modify_candidate,meta=23-128-2; code=m
+TSK 4.12.1 fls+mactime,TSK-0115,Modified,/$OrphanFiles/case04.txt,2026-08-12T07:10:00Z,from_string,2026-08-12T07:10:00Z,modify_candidate,meta=23-128-2; code=m; deleted=1
+TSK 4.12.1 fls+mactime,TSK-0116,Modified,/$OrphanFiles/case04.txt,2026-08-12T07:10:00Z,from_string,2026-08-12T07:10:00Z,modify_candidate,meta=23-48-1; code=m; deleted=1; attr=FILE_NAME
+Autopsy 4.23.1 Timeline,AUT-0018,File Modified,/$OrphanFiles/case05.txt,2026-08-12T14:11:00+07:00,+07:00,2026-08-12T07:11:00Z,modify_candidate,meta=24-128-2; code=m
+TSK 4.12.1 fls+mactime,TSK-0117,Modified,/$OrphanFiles/case05.txt,2026-08-12T07:11:00Z,from_string,2026-08-12T07:11:00Z,modify_candidate,meta=24-128-2; code=m; deleted=1
+TSK 4.12.1 fls+mactime,TSK-0118,Modified,/$OrphanFiles/case05.txt,2026-08-12T07:11:00Z,from_string,2026-08-12T07:11:00Z,modify_candidate,meta=24-48-1; code=m; deleted=1; attr=FILE_NAME
+Autopsy 4.23.1 Timeline,AUT-0022,File Modified,/$OrphanFiles/case06.txt,2026-08-12T14:12:00+07:00,+07:00,2026-08-12T07:12:00Z,modify_candidate,meta=25-128-2; code=m
+TSK 4.12.1 fls+mactime,TSK-0119,Modified,/$OrphanFiles/case06.txt,2026-08-12T07:12:00Z,from_string,2026-08-12T07:12:00Z,modify_candidate,meta=25-128-2; code=m; deleted=1
+TSK 4.12.1 fls+mactime,TSK-0120,Modified,/$OrphanFiles/case06.txt,2026-08-12T07:12:00Z,from_string,2026-08-12T07:12:00Z,modify_candidate,meta=25-48-1; code=m; deleted=1; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0121,Accessed,/$OrphanFiles/case01.txt,2026-08-12T07:13:00Z,from_string,2026-08-12T07:13:00Z,access_only,meta=20-48-1; code=a; deleted=1; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0122,Accessed,/$OrphanFiles/case02.txt,2026-08-12T07:14:00Z,from_string,2026-08-12T07:14:00Z,access_only,meta=21-48-1; code=a; deleted=1; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0123,Accessed,/$OrphanFiles/case03.txt,2026-08-12T07:15:00Z,from_string,2026-08-12T07:15:00Z,access_only,meta=22-48-1; code=a; deleted=1; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0124,Accessed,/$OrphanFiles/case04.txt,2026-08-12T07:16:00Z,from_string,2026-08-12T07:16:00Z,access_only,meta=23-48-1; code=a; deleted=1; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0125,Accessed,/$OrphanFiles/case05.txt,2026-08-12T07:17:00Z,from_string,2026-08-12T07:17:00Z,access_only,meta=24-48-1; code=a; deleted=1; attr=FILE_NAME
+TSK 4.12.1 fls+mactime,TSK-0126,Accessed,/$OrphanFiles/case06.txt,2026-08-12T07:18:00Z,from_string,2026-08-12T07:18:00Z,access_only,meta=25-48-1; code=a; deleted=1; attr=FILE_NAME
+Autopsy 4.23.1 Timeline,AUT-0003,File Accessed,/$OrphanFiles/case01.txt,2026-08-12T14:25:00+07:00,+07:00,2026-08-12T07:25:00Z,access_only,meta=20-128-2; code=a
+TSK 4.12.1 fls+mactime,TSK-0127,Accessed,/$OrphanFiles/case01.txt,2026-08-12T07:25:00Z,from_string,2026-08-12T07:25:00Z,access_only,meta=20-128-2; code=a; deleted=1
+TSK 4.12.1 fls+mactime,TSK-0128,Changed,/$OrphanFiles/case01.txt,2026-08-12T07:25:00Z,from_string,2026-08-12T07:25:00Z,mft_change_candidate,meta=20-48-1; code=c; deleted=1; attr=FILE_NAME
+Autopsy 4.23.1 Timeline,AUT-0007,File Accessed,/$OrphanFiles/case02.txt,2026-08-12T14:26:00+07:00,+07:00,2026-08-12T07:26:00Z,access_only,meta=21-128-2; code=a
+TSK 4.12.1 fls+mactime,TSK-0129,Accessed,/$OrphanFiles/case02.txt,2026-08-12T07:26:00Z,from_string,2026-08-12T07:26:00Z,access_only,meta=21-128-2; code=a; deleted=1
+TSK 4.12.1 fls+mactime,TSK-0130,Changed,/$OrphanFiles/case02.txt,2026-08-12T07:26:00Z,from_string,2026-08-12T07:26:00Z,mft_change_candidate,meta=21-48-1; code=c; deleted=1; attr=FILE_NAME
+Autopsy 4.23.1 Timeline,AUT-0011,File Accessed,/$OrphanFiles/case03.txt,2026-08-12T14:27:00+07:00,+07:00,2026-08-12T07:27:00Z,access_only,meta=22-128-2; code=a
+TSK 4.12.1 fls+mactime,TSK-0131,Accessed,/$OrphanFiles/case03.txt,2026-08-12T07:27:00Z,from_string,2026-08-12T07:27:00Z,access_only,meta=22-128-2; code=a; deleted=1
+TSK 4.12.1 fls+mactime,TSK-0132,Changed,/$OrphanFiles/case03.txt,2026-08-12T07:27:00Z,from_string,2026-08-12T07:27:00Z,mft_change_candidate,meta=22-48-1; code=c; deleted=1; attr=FILE_NAME
+Autopsy 4.23.1 Timeline,AUT-0015,File Accessed,/$OrphanFiles/case04.txt,2026-08-12T14:28:00+07:00,+07:00,2026-08-12T07:28:00Z,access_only,meta=23-128-2; code=a
+TSK 4.12.1 fls+mactime,TSK-0133,Accessed,/$OrphanFiles/case04.txt,2026-08-12T07:28:00Z,from_string,2026-08-12T07:28:00Z,access_only,meta=23-128-2; code=a; deleted=1
+TSK 4.12.1 fls+mactime,TSK-0134,Changed,/$OrphanFiles/case04.txt,2026-08-12T07:28:00Z,from_string,2026-08-12T07:28:00Z,mft_change_candidate,meta=23-48-1; code=c; deleted=1; attr=FILE_NAME
+Autopsy 4.23.1 Timeline,AUT-0019,File Accessed,/$OrphanFiles/case05.txt,2026-08-12T14:29:00+07:00,+07:00,2026-08-12T07:29:00Z,access_only,meta=24-128-2; code=a
+TSK 4.12.1 fls+mactime,TSK-0135,Accessed,/$OrphanFiles/case05.txt,2026-08-12T07:29:00Z,from_string,2026-08-12T07:29:00Z,access_only,meta=24-128-2; code=a; deleted=1
+TSK 4.12.1 fls+mactime,TSK-0136,Changed,/$OrphanFiles/case05.txt,2026-08-12T07:29:00Z,from_string,2026-08-12T07:29:00Z,mft_change_candidate,meta=24-48-1; code=c; deleted=1; attr=FILE_NAME
+Autopsy 4.23.1 Timeline,AUT-0023,File Accessed,/$OrphanFiles/case06.txt,2026-08-12T14:30:00+07:00,+07:00,2026-08-12T07:30:00Z,access_only,meta=25-128-2; code=a
+TSK 4.12.1 fls+mactime,TSK-0137,Accessed,/$OrphanFiles/case06.txt,2026-08-12T07:30:00Z,from_string,2026-08-12T07:30:00Z,access_only,meta=25-128-2; code=a; deleted=1
+TSK 4.12.1 fls+mactime,TSK-0138,Changed,/$OrphanFiles/case06.txt,2026-08-12T07:30:00Z,from_string,2026-08-12T07:30:00Z,mft_change_candidate,meta=25-48-1; code=c; deleted=1; attr=FILE_NAME
+Autopsy 4.23.1 Timeline,AUT-0004,File Changed,/$OrphanFiles/case01.txt,2026-08-12T14:31:00+07:00,+07:00,2026-08-12T07:31:00Z,mft_change_candidate,meta=20-128-2; code=c
+TSK 4.12.1 fls+mactime,TSK-0139,Changed,/$OrphanFiles/case01.txt,2026-08-12T07:31:00Z,from_string,2026-08-12T07:31:00Z,mft_change_candidate,meta=20-128-2; code=c; deleted=1
+Autopsy 4.23.1 Timeline,AUT-0008,File Changed,/$OrphanFiles/case02.txt,2026-08-12T14:32:00+07:00,+07:00,2026-08-12T07:32:00Z,mft_change_candidate,meta=21-128-2; code=c
+TSK 4.12.1 fls+mactime,TSK-0140,Changed,/$OrphanFiles/case02.txt,2026-08-12T07:32:00Z,from_string,2026-08-12T07:32:00Z,mft_change_candidate,meta=21-128-2; code=c; deleted=1
+Autopsy 4.23.1 Timeline,AUT-0012,File Changed,/$OrphanFiles/case03.txt,2026-08-12T14:33:00+07:00,+07:00,2026-08-12T07:33:00Z,mft_change_candidate,meta=22-128-2; code=c
+TSK 4.12.1 fls+mactime,TSK-0141,Changed,/$OrphanFiles/case03.txt,2026-08-12T07:33:00Z,from_string,2026-08-12T07:33:00Z,mft_change_candidate,meta=22-128-2; code=c; deleted=1
+Autopsy 4.23.1 Timeline,AUT-0016,File Changed,/$OrphanFiles/case04.txt,2026-08-12T14:34:00+07:00,+07:00,2026-08-12T07:34:00Z,mft_change_candidate,meta=23-128-2; code=c
+TSK 4.12.1 fls+mactime,TSK-0142,Changed,/$OrphanFiles/case04.txt,2026-08-12T07:34:00Z,from_string,2026-08-12T07:34:00Z,mft_change_candidate,meta=23-128-2; code=c; deleted=1
+Autopsy 4.23.1 Timeline,AUT-0020,File Changed,/$OrphanFiles/case05.txt,2026-08-12T14:35:00+07:00,+07:00,2026-08-12T07:35:00Z,mft_change_candidate,meta=24-128-2; code=c
+TSK 4.12.1 fls+mactime,TSK-0143,Changed,/$OrphanFiles/case05.txt,2026-08-12T07:35:00Z,from_string,2026-08-12T07:35:00Z,mft_change_candidate,meta=24-128-2; code=c; deleted=1
+Autopsy 4.23.1 Timeline,AUT-0024,File Changed,/$OrphanFiles/case06.txt,2026-08-12T14:36:00+07:00,+07:00,2026-08-12T07:36:00Z,mft_change_candidate,meta=25-128-2; code=c
+TSK 4.12.1 fls+mactime,TSK-0144,Changed,/$OrphanFiles/case06.txt,2026-08-12T07:36:00Z,from_string,2026-08-12T07:36:00Z,mft_change_candidate,meta=25-128-2; code=c; deleted=1

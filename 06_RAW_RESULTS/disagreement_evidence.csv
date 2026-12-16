@@ -1,0 +1,13 @@
+expected_event_id,aksi,aturan,inode,tsk_timestamp,tsk_tipe,atribut_sumber,autopsy_event_pada_waktu_itu
+EVT-013,RENAME,A,20,2026-08-12T07:13:00Z,Accessed,$FILE_NAME,tidak ada (24 event = 4 timestamp x 6 file)
+EVT-014,RENAME,A,21,2026-08-12T07:14:00Z,Accessed,$FILE_NAME,tidak ada (24 event = 4 timestamp x 6 file)
+EVT-015,RENAME,A,22,2026-08-12T07:15:00Z,Accessed,$FILE_NAME,tidak ada (24 event = 4 timestamp x 6 file)
+EVT-016,RENAME,A,23,2026-08-12T07:16:00Z,Accessed,$FILE_NAME,tidak ada (24 event = 4 timestamp x 6 file)
+EVT-017,RENAME,A,24,2026-08-12T07:17:00Z,Accessed,$FILE_NAME,tidak ada (24 event = 4 timestamp x 6 file)
+EVT-018,RENAME,A,25,2026-08-12T07:18:00Z,Accessed,$FILE_NAME,tidak ada (24 event = 4 timestamp x 6 file)
+EVT-025,MOVE,B,20,2026-08-12T07:25:00Z,Changed,$FILE_NAME,tidak ada (24 event = 4 timestamp x 6 file)
+EVT-026,MOVE,B,21,2026-08-12T07:26:00Z,Changed,$FILE_NAME,tidak ada (24 event = 4 timestamp x 6 file)
+EVT-027,MOVE,B,22,2026-08-12T07:27:00Z,Changed,$FILE_NAME,tidak ada (24 event = 4 timestamp x 6 file)
+EVT-028,MOVE,B,23,2026-08-12T07:28:00Z,Changed,$FILE_NAME,tidak ada (24 event = 4 timestamp x 6 file)
+EVT-029,MOVE,B,24,2026-08-12T07:29:00Z,Changed,$FILE_NAME,tidak ada (24 event = 4 timestamp x 6 file)
+EVT-030,MOVE,B,25,2026-08-12T07:30:00Z,Changed,$FILE_NAME,tidak ada (24 event = 4 timestamp x 6 file)

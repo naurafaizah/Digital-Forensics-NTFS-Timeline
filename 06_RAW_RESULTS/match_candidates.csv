@@ -1,0 +1,601 @@
+expected_event_id,expected_action,tool,inode,code,event_type,path,time_utc,time_error_sec,in_window,notes
+EVT-001,CREATE,TSK 4.12.1 fls+mactime,20,b,Created,/$OrphanFiles/case01.txt,2026-08-12T07:01:00Z,0.0,1,meta=20-128-2; code=b; deleted=1
+EVT-001,CREATE,TSK 4.12.1 fls+mactime,20,b,Created,/$OrphanFiles/case01.txt,2026-08-12T07:01:00Z,0.0,1,meta=20-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-001,CREATE,TSK 4.12.1 fls+mactime,20,m,Modified,/$OrphanFiles/case01.txt,2026-08-12T07:07:00Z,360.0,0,meta=20-128-2; code=m; deleted=1
+EVT-001,CREATE,TSK 4.12.1 fls+mactime,20,m,Modified,/$OrphanFiles/case01.txt,2026-08-12T07:07:00Z,360.0,0,meta=20-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-001,CREATE,TSK 4.12.1 fls+mactime,20,a,Accessed,/$OrphanFiles/case01.txt,2026-08-12T07:13:00Z,720.0,0,meta=20-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-001,CREATE,TSK 4.12.1 fls+mactime,20,a,Accessed,/$OrphanFiles/case01.txt,2026-08-12T07:25:00Z,1440.0,0,meta=20-128-2; code=a; deleted=1
+EVT-001,CREATE,TSK 4.12.1 fls+mactime,20,c,Changed,/$OrphanFiles/case01.txt,2026-08-12T07:25:00Z,1440.0,0,meta=20-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-001,CREATE,TSK 4.12.1 fls+mactime,20,c,Changed,/$OrphanFiles/case01.txt,2026-08-12T07:31:00Z,1800.0,0,meta=20-128-2; code=c; deleted=1
+EVT-001,CREATE,Autopsy 4.23.1 Timeline,20,b,File Created,/$OrphanFiles/case01.txt,2026-08-12T07:01:00Z,0.0,1,meta=20-128-2; code=b
+EVT-001,CREATE,Autopsy 4.23.1 Timeline,20,m,File Modified,/$OrphanFiles/case01.txt,2026-08-12T07:07:00Z,360.0,0,meta=20-128-2; code=m
+EVT-001,CREATE,Autopsy 4.23.1 Timeline,20,a,File Accessed,/$OrphanFiles/case01.txt,2026-08-12T07:25:00Z,1440.0,0,meta=20-128-2; code=a
+EVT-001,CREATE,Autopsy 4.23.1 Timeline,20,c,File Changed,/$OrphanFiles/case01.txt,2026-08-12T07:31:00Z,1800.0,0,meta=20-128-2; code=c
+EVT-001,CREATE,TSK 4.12.1 istat (pelengkap),20,b,Created,case01.txt,2026-08-12T07:01:00Z,0.0,1,meta=20; attr=SI; code=b; alloc=0; parent=18
+EVT-001,CREATE,TSK 4.12.1 istat (pelengkap),20,m,Modified,case01.txt,2026-08-12T07:07:00Z,360.0,0,meta=20; attr=SI; code=m; alloc=0; parent=18
+EVT-001,CREATE,TSK 4.12.1 istat (pelengkap),20,c,Changed,case01.txt,2026-08-12T07:31:00Z,1800.0,0,meta=20; attr=SI; code=c; alloc=0; parent=18
+EVT-001,CREATE,TSK 4.12.1 istat (pelengkap),20,a,Accessed,case01.txt,2026-08-12T07:25:00Z,1440.0,0,meta=20; attr=SI; code=a; alloc=0; parent=18
+EVT-001,CREATE,TSK 4.12.1 istat (pelengkap),20,b,Created,case01.txt,2026-08-12T07:01:00Z,0.0,1,meta=20; attr=FN; code=b; alloc=0; parent=18
+EVT-001,CREATE,TSK 4.12.1 istat (pelengkap),20,m,Modified,case01.txt,2026-08-12T07:07:00Z,360.0,0,meta=20; attr=FN; code=m; alloc=0; parent=18
+EVT-001,CREATE,TSK 4.12.1 istat (pelengkap),20,c,Changed,case01.txt,2026-08-12T07:25:00Z,1440.0,0,meta=20; attr=FN; code=c; alloc=0; parent=18
+EVT-001,CREATE,TSK 4.12.1 istat (pelengkap),20,a,Accessed,case01.txt,2026-08-12T07:13:00Z,720.0,0,meta=20; attr=FN; code=a; alloc=0; parent=18
+EVT-002,CREATE,TSK 4.12.1 fls+mactime,21,b,Created,/$OrphanFiles/case02.txt,2026-08-12T07:02:00Z,0.0,1,meta=21-128-2; code=b; deleted=1
+EVT-002,CREATE,TSK 4.12.1 fls+mactime,21,b,Created,/$OrphanFiles/case02.txt,2026-08-12T07:02:00Z,0.0,1,meta=21-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-002,CREATE,TSK 4.12.1 fls+mactime,21,m,Modified,/$OrphanFiles/case02.txt,2026-08-12T07:08:00Z,360.0,0,meta=21-128-2; code=m; deleted=1
+EVT-002,CREATE,TSK 4.12.1 fls+mactime,21,m,Modified,/$OrphanFiles/case02.txt,2026-08-12T07:08:00Z,360.0,0,meta=21-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-002,CREATE,TSK 4.12.1 fls+mactime,21,a,Accessed,/$OrphanFiles/case02.txt,2026-08-12T07:14:00Z,720.0,0,meta=21-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-002,CREATE,TSK 4.12.1 fls+mactime,21,a,Accessed,/$OrphanFiles/case02.txt,2026-08-12T07:26:00Z,1440.0,0,meta=21-128-2; code=a; deleted=1
+EVT-002,CREATE,TSK 4.12.1 fls+mactime,21,c,Changed,/$OrphanFiles/case02.txt,2026-08-12T07:26:00Z,1440.0,0,meta=21-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-002,CREATE,TSK 4.12.1 fls+mactime,21,c,Changed,/$OrphanFiles/case02.txt,2026-08-12T07:32:00Z,1800.0,0,meta=21-128-2; code=c; deleted=1
+EVT-002,CREATE,Autopsy 4.23.1 Timeline,21,b,File Created,/$OrphanFiles/case02.txt,2026-08-12T07:02:00Z,0.0,1,meta=21-128-2; code=b
+EVT-002,CREATE,Autopsy 4.23.1 Timeline,21,m,File Modified,/$OrphanFiles/case02.txt,2026-08-12T07:08:00Z,360.0,0,meta=21-128-2; code=m
+EVT-002,CREATE,Autopsy 4.23.1 Timeline,21,a,File Accessed,/$OrphanFiles/case02.txt,2026-08-12T07:26:00Z,1440.0,0,meta=21-128-2; code=a
+EVT-002,CREATE,Autopsy 4.23.1 Timeline,21,c,File Changed,/$OrphanFiles/case02.txt,2026-08-12T07:32:00Z,1800.0,0,meta=21-128-2; code=c
+EVT-002,CREATE,TSK 4.12.1 istat (pelengkap),21,b,Created,case02.txt,2026-08-12T07:02:00Z,0.0,1,meta=21; attr=SI; code=b; alloc=0; parent=18
+EVT-002,CREATE,TSK 4.12.1 istat (pelengkap),21,m,Modified,case02.txt,2026-08-12T07:08:00Z,360.0,0,meta=21; attr=SI; code=m; alloc=0; parent=18
+EVT-002,CREATE,TSK 4.12.1 istat (pelengkap),21,c,Changed,case02.txt,2026-08-12T07:32:00Z,1800.0,0,meta=21; attr=SI; code=c; alloc=0; parent=18
+EVT-002,CREATE,TSK 4.12.1 istat (pelengkap),21,a,Accessed,case02.txt,2026-08-12T07:26:00Z,1440.0,0,meta=21; attr=SI; code=a; alloc=0; parent=18
+EVT-002,CREATE,TSK 4.12.1 istat (pelengkap),21,b,Created,case02.txt,2026-08-12T07:02:00Z,0.0,1,meta=21; attr=FN; code=b; alloc=0; parent=18
+EVT-002,CREATE,TSK 4.12.1 istat (pelengkap),21,m,Modified,case02.txt,2026-08-12T07:08:00Z,360.0,0,meta=21; attr=FN; code=m; alloc=0; parent=18
+EVT-002,CREATE,TSK 4.12.1 istat (pelengkap),21,c,Changed,case02.txt,2026-08-12T07:26:00Z,1440.0,0,meta=21; attr=FN; code=c; alloc=0; parent=18
+EVT-002,CREATE,TSK 4.12.1 istat (pelengkap),21,a,Accessed,case02.txt,2026-08-12T07:14:00Z,720.0,0,meta=21; attr=FN; code=a; alloc=0; parent=18
+EVT-003,CREATE,TSK 4.12.1 fls+mactime,22,b,Created,/$OrphanFiles/case03.txt,2026-08-12T07:03:00Z,0.0,1,meta=22-128-2; code=b; deleted=1
+EVT-003,CREATE,TSK 4.12.1 fls+mactime,22,b,Created,/$OrphanFiles/case03.txt,2026-08-12T07:03:00Z,0.0,1,meta=22-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-003,CREATE,TSK 4.12.1 fls+mactime,22,m,Modified,/$OrphanFiles/case03.txt,2026-08-12T07:09:00Z,360.0,0,meta=22-128-2; code=m; deleted=1
+EVT-003,CREATE,TSK 4.12.1 fls+mactime,22,m,Modified,/$OrphanFiles/case03.txt,2026-08-12T07:09:00Z,360.0,0,meta=22-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-003,CREATE,TSK 4.12.1 fls+mactime,22,a,Accessed,/$OrphanFiles/case03.txt,2026-08-12T07:15:00Z,720.0,0,meta=22-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-003,CREATE,TSK 4.12.1 fls+mactime,22,a,Accessed,/$OrphanFiles/case03.txt,2026-08-12T07:27:00Z,1440.0,0,meta=22-128-2; code=a; deleted=1
+EVT-003,CREATE,TSK 4.12.1 fls+mactime,22,c,Changed,/$OrphanFiles/case03.txt,2026-08-12T07:27:00Z,1440.0,0,meta=22-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-003,CREATE,TSK 4.12.1 fls+mactime,22,c,Changed,/$OrphanFiles/case03.txt,2026-08-12T07:33:00Z,1800.0,0,meta=22-128-2; code=c; deleted=1
+EVT-003,CREATE,Autopsy 4.23.1 Timeline,22,b,File Created,/$OrphanFiles/case03.txt,2026-08-12T07:03:00Z,0.0,1,meta=22-128-2; code=b
+EVT-003,CREATE,Autopsy 4.23.1 Timeline,22,m,File Modified,/$OrphanFiles/case03.txt,2026-08-12T07:09:00Z,360.0,0,meta=22-128-2; code=m
+EVT-003,CREATE,Autopsy 4.23.1 Timeline,22,a,File Accessed,/$OrphanFiles/case03.txt,2026-08-12T07:27:00Z,1440.0,0,meta=22-128-2; code=a
+EVT-003,CREATE,Autopsy 4.23.1 Timeline,22,c,File Changed,/$OrphanFiles/case03.txt,2026-08-12T07:33:00Z,1800.0,0,meta=22-128-2; code=c
+EVT-003,CREATE,TSK 4.12.1 istat (pelengkap),22,b,Created,case03.txt,2026-08-12T07:03:00Z,0.0,1,meta=22; attr=SI; code=b; alloc=0; parent=18
+EVT-003,CREATE,TSK 4.12.1 istat (pelengkap),22,m,Modified,case03.txt,2026-08-12T07:09:00Z,360.0,0,meta=22; attr=SI; code=m; alloc=0; parent=18
+EVT-003,CREATE,TSK 4.12.1 istat (pelengkap),22,c,Changed,case03.txt,2026-08-12T07:33:00Z,1800.0,0,meta=22; attr=SI; code=c; alloc=0; parent=18
+EVT-003,CREATE,TSK 4.12.1 istat (pelengkap),22,a,Accessed,case03.txt,2026-08-12T07:27:00Z,1440.0,0,meta=22; attr=SI; code=a; alloc=0; parent=18
+EVT-003,CREATE,TSK 4.12.1 istat (pelengkap),22,b,Created,case03.txt,2026-08-12T07:03:00Z,0.0,1,meta=22; attr=FN; code=b; alloc=0; parent=18
+EVT-003,CREATE,TSK 4.12.1 istat (pelengkap),22,m,Modified,case03.txt,2026-08-12T07:09:00Z,360.0,0,meta=22; attr=FN; code=m; alloc=0; parent=18
+EVT-003,CREATE,TSK 4.12.1 istat (pelengkap),22,c,Changed,case03.txt,2026-08-12T07:27:00Z,1440.0,0,meta=22; attr=FN; code=c; alloc=0; parent=18
+EVT-003,CREATE,TSK 4.12.1 istat (pelengkap),22,a,Accessed,case03.txt,2026-08-12T07:15:00Z,720.0,0,meta=22; attr=FN; code=a; alloc=0; parent=18
+EVT-004,CREATE,TSK 4.12.1 fls+mactime,23,b,Created,/$OrphanFiles/case04.txt,2026-08-12T07:04:00Z,0.0,1,meta=23-128-2; code=b; deleted=1
+EVT-004,CREATE,TSK 4.12.1 fls+mactime,23,b,Created,/$OrphanFiles/case04.txt,2026-08-12T07:04:00Z,0.0,1,meta=23-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-004,CREATE,TSK 4.12.1 fls+mactime,23,m,Modified,/$OrphanFiles/case04.txt,2026-08-12T07:10:00Z,360.0,0,meta=23-128-2; code=m; deleted=1
+EVT-004,CREATE,TSK 4.12.1 fls+mactime,23,m,Modified,/$OrphanFiles/case04.txt,2026-08-12T07:10:00Z,360.0,0,meta=23-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-004,CREATE,TSK 4.12.1 fls+mactime,23,a,Accessed,/$OrphanFiles/case04.txt,2026-08-12T07:16:00Z,720.0,0,meta=23-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-004,CREATE,TSK 4.12.1 fls+mactime,23,a,Accessed,/$OrphanFiles/case04.txt,2026-08-12T07:28:00Z,1440.0,0,meta=23-128-2; code=a; deleted=1
+EVT-004,CREATE,TSK 4.12.1 fls+mactime,23,c,Changed,/$OrphanFiles/case04.txt,2026-08-12T07:28:00Z,1440.0,0,meta=23-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-004,CREATE,TSK 4.12.1 fls+mactime,23,c,Changed,/$OrphanFiles/case04.txt,2026-08-12T07:34:00Z,1800.0,0,meta=23-128-2; code=c; deleted=1
+EVT-004,CREATE,Autopsy 4.23.1 Timeline,23,b,File Created,/$OrphanFiles/case04.txt,2026-08-12T07:04:00Z,0.0,1,meta=23-128-2; code=b
+EVT-004,CREATE,Autopsy 4.23.1 Timeline,23,m,File Modified,/$OrphanFiles/case04.txt,2026-08-12T07:10:00Z,360.0,0,meta=23-128-2; code=m
+EVT-004,CREATE,Autopsy 4.23.1 Timeline,23,a,File Accessed,/$OrphanFiles/case04.txt,2026-08-12T07:28:00Z,1440.0,0,meta=23-128-2; code=a
+EVT-004,CREATE,Autopsy 4.23.1 Timeline,23,c,File Changed,/$OrphanFiles/case04.txt,2026-08-12T07:34:00Z,1800.0,0,meta=23-128-2; code=c
+EVT-004,CREATE,TSK 4.12.1 istat (pelengkap),23,b,Created,case04.txt,2026-08-12T07:04:00Z,0.0,1,meta=23; attr=SI; code=b; alloc=0; parent=18
+EVT-004,CREATE,TSK 4.12.1 istat (pelengkap),23,m,Modified,case04.txt,2026-08-12T07:10:00Z,360.0,0,meta=23; attr=SI; code=m; alloc=0; parent=18
+EVT-004,CREATE,TSK 4.12.1 istat (pelengkap),23,c,Changed,case04.txt,2026-08-12T07:34:00Z,1800.0,0,meta=23; attr=SI; code=c; alloc=0; parent=18
+EVT-004,CREATE,TSK 4.12.1 istat (pelengkap),23,a,Accessed,case04.txt,2026-08-12T07:28:00Z,1440.0,0,meta=23; attr=SI; code=a; alloc=0; parent=18
+EVT-004,CREATE,TSK 4.12.1 istat (pelengkap),23,b,Created,case04.txt,2026-08-12T07:04:00Z,0.0,1,meta=23; attr=FN; code=b; alloc=0; parent=18
+EVT-004,CREATE,TSK 4.12.1 istat (pelengkap),23,m,Modified,case04.txt,2026-08-12T07:10:00Z,360.0,0,meta=23; attr=FN; code=m; alloc=0; parent=18
+EVT-004,CREATE,TSK 4.12.1 istat (pelengkap),23,c,Changed,case04.txt,2026-08-12T07:28:00Z,1440.0,0,meta=23; attr=FN; code=c; alloc=0; parent=18
+EVT-004,CREATE,TSK 4.12.1 istat (pelengkap),23,a,Accessed,case04.txt,2026-08-12T07:16:00Z,720.0,0,meta=23; attr=FN; code=a; alloc=0; parent=18
+EVT-005,CREATE,TSK 4.12.1 fls+mactime,24,b,Created,/$OrphanFiles/case05.txt,2026-08-12T07:05:00Z,0.0,1,meta=24-128-2; code=b; deleted=1
+EVT-005,CREATE,TSK 4.12.1 fls+mactime,24,b,Created,/$OrphanFiles/case05.txt,2026-08-12T07:05:00Z,0.0,1,meta=24-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-005,CREATE,TSK 4.12.1 fls+mactime,24,m,Modified,/$OrphanFiles/case05.txt,2026-08-12T07:11:00Z,360.0,0,meta=24-128-2; code=m; deleted=1
+EVT-005,CREATE,TSK 4.12.1 fls+mactime,24,m,Modified,/$OrphanFiles/case05.txt,2026-08-12T07:11:00Z,360.0,0,meta=24-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-005,CREATE,TSK 4.12.1 fls+mactime,24,a,Accessed,/$OrphanFiles/case05.txt,2026-08-12T07:17:00Z,720.0,0,meta=24-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-005,CREATE,TSK 4.12.1 fls+mactime,24,a,Accessed,/$OrphanFiles/case05.txt,2026-08-12T07:29:00Z,1440.0,0,meta=24-128-2; code=a; deleted=1
+EVT-005,CREATE,TSK 4.12.1 fls+mactime,24,c,Changed,/$OrphanFiles/case05.txt,2026-08-12T07:29:00Z,1440.0,0,meta=24-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-005,CREATE,TSK 4.12.1 fls+mactime,24,c,Changed,/$OrphanFiles/case05.txt,2026-08-12T07:35:00Z,1800.0,0,meta=24-128-2; code=c; deleted=1
+EVT-005,CREATE,Autopsy 4.23.1 Timeline,24,b,File Created,/$OrphanFiles/case05.txt,2026-08-12T07:05:00Z,0.0,1,meta=24-128-2; code=b
+EVT-005,CREATE,Autopsy 4.23.1 Timeline,24,m,File Modified,/$OrphanFiles/case05.txt,2026-08-12T07:11:00Z,360.0,0,meta=24-128-2; code=m
+EVT-005,CREATE,Autopsy 4.23.1 Timeline,24,a,File Accessed,/$OrphanFiles/case05.txt,2026-08-12T07:29:00Z,1440.0,0,meta=24-128-2; code=a
+EVT-005,CREATE,Autopsy 4.23.1 Timeline,24,c,File Changed,/$OrphanFiles/case05.txt,2026-08-12T07:35:00Z,1800.0,0,meta=24-128-2; code=c
+EVT-005,CREATE,TSK 4.12.1 istat (pelengkap),24,b,Created,case05.txt,2026-08-12T07:05:00Z,0.0,1,meta=24; attr=SI; code=b; alloc=0; parent=18
+EVT-005,CREATE,TSK 4.12.1 istat (pelengkap),24,m,Modified,case05.txt,2026-08-12T07:11:00Z,360.0,0,meta=24; attr=SI; code=m; alloc=0; parent=18
+EVT-005,CREATE,TSK 4.12.1 istat (pelengkap),24,c,Changed,case05.txt,2026-08-12T07:35:00Z,1800.0,0,meta=24; attr=SI; code=c; alloc=0; parent=18
+EVT-005,CREATE,TSK 4.12.1 istat (pelengkap),24,a,Accessed,case05.txt,2026-08-12T07:29:00Z,1440.0,0,meta=24; attr=SI; code=a; alloc=0; parent=18
+EVT-005,CREATE,TSK 4.12.1 istat (pelengkap),24,b,Created,case05.txt,2026-08-12T07:05:00Z,0.0,1,meta=24; attr=FN; code=b; alloc=0; parent=18
+EVT-005,CREATE,TSK 4.12.1 istat (pelengkap),24,m,Modified,case05.txt,2026-08-12T07:11:00Z,360.0,0,meta=24; attr=FN; code=m; alloc=0; parent=18
+EVT-005,CREATE,TSK 4.12.1 istat (pelengkap),24,c,Changed,case05.txt,2026-08-12T07:29:00Z,1440.0,0,meta=24; attr=FN; code=c; alloc=0; parent=18
+EVT-005,CREATE,TSK 4.12.1 istat (pelengkap),24,a,Accessed,case05.txt,2026-08-12T07:17:00Z,720.0,0,meta=24; attr=FN; code=a; alloc=0; parent=18
+EVT-006,CREATE,TSK 4.12.1 fls+mactime,25,b,Created,/$OrphanFiles/case06.txt,2026-08-12T07:06:00Z,0.0,1,meta=25-128-2; code=b; deleted=1
+EVT-006,CREATE,TSK 4.12.1 fls+mactime,25,b,Created,/$OrphanFiles/case06.txt,2026-08-12T07:06:00Z,0.0,1,meta=25-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-006,CREATE,TSK 4.12.1 fls+mactime,25,m,Modified,/$OrphanFiles/case06.txt,2026-08-12T07:12:00Z,360.0,0,meta=25-128-2; code=m; deleted=1
+EVT-006,CREATE,TSK 4.12.1 fls+mactime,25,m,Modified,/$OrphanFiles/case06.txt,2026-08-12T07:12:00Z,360.0,0,meta=25-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-006,CREATE,TSK 4.12.1 fls+mactime,25,a,Accessed,/$OrphanFiles/case06.txt,2026-08-12T07:18:00Z,720.0,0,meta=25-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-006,CREATE,TSK 4.12.1 fls+mactime,25,a,Accessed,/$OrphanFiles/case06.txt,2026-08-12T07:30:00Z,1440.0,0,meta=25-128-2; code=a; deleted=1
+EVT-006,CREATE,TSK 4.12.1 fls+mactime,25,c,Changed,/$OrphanFiles/case06.txt,2026-08-12T07:30:00Z,1440.0,0,meta=25-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-006,CREATE,TSK 4.12.1 fls+mactime,25,c,Changed,/$OrphanFiles/case06.txt,2026-08-12T07:36:00Z,1800.0,0,meta=25-128-2; code=c; deleted=1
+EVT-006,CREATE,Autopsy 4.23.1 Timeline,25,b,File Created,/$OrphanFiles/case06.txt,2026-08-12T07:06:00Z,0.0,1,meta=25-128-2; code=b
+EVT-006,CREATE,Autopsy 4.23.1 Timeline,25,m,File Modified,/$OrphanFiles/case06.txt,2026-08-12T07:12:00Z,360.0,0,meta=25-128-2; code=m
+EVT-006,CREATE,Autopsy 4.23.1 Timeline,25,a,File Accessed,/$OrphanFiles/case06.txt,2026-08-12T07:30:00Z,1440.0,0,meta=25-128-2; code=a
+EVT-006,CREATE,Autopsy 4.23.1 Timeline,25,c,File Changed,/$OrphanFiles/case06.txt,2026-08-12T07:36:00Z,1800.0,0,meta=25-128-2; code=c
+EVT-006,CREATE,TSK 4.12.1 istat (pelengkap),25,b,Created,case06.txt,2026-08-12T07:06:00Z,0.0,1,meta=25; attr=SI; code=b; alloc=0; parent=18
+EVT-006,CREATE,TSK 4.12.1 istat (pelengkap),25,m,Modified,case06.txt,2026-08-12T07:12:00Z,360.0,0,meta=25; attr=SI; code=m; alloc=0; parent=18
+EVT-006,CREATE,TSK 4.12.1 istat (pelengkap),25,c,Changed,case06.txt,2026-08-12T07:36:00Z,1800.0,0,meta=25; attr=SI; code=c; alloc=0; parent=18
+EVT-006,CREATE,TSK 4.12.1 istat (pelengkap),25,a,Accessed,case06.txt,2026-08-12T07:30:00Z,1440.0,0,meta=25; attr=SI; code=a; alloc=0; parent=18
+EVT-006,CREATE,TSK 4.12.1 istat (pelengkap),25,b,Created,case06.txt,2026-08-12T07:06:00Z,0.0,1,meta=25; attr=FN; code=b; alloc=0; parent=18
+EVT-006,CREATE,TSK 4.12.1 istat (pelengkap),25,m,Modified,case06.txt,2026-08-12T07:12:00Z,360.0,0,meta=25; attr=FN; code=m; alloc=0; parent=18
+EVT-006,CREATE,TSK 4.12.1 istat (pelengkap),25,c,Changed,case06.txt,2026-08-12T07:30:00Z,1440.0,0,meta=25; attr=FN; code=c; alloc=0; parent=18
+EVT-006,CREATE,TSK 4.12.1 istat (pelengkap),25,a,Accessed,case06.txt,2026-08-12T07:18:00Z,720.0,0,meta=25; attr=FN; code=a; alloc=0; parent=18
+EVT-007,MODIFY,TSK 4.12.1 fls+mactime,20,b,Created,/$OrphanFiles/case01.txt,2026-08-12T07:01:00Z,360.0,0,meta=20-128-2; code=b; deleted=1
+EVT-007,MODIFY,TSK 4.12.1 fls+mactime,20,b,Created,/$OrphanFiles/case01.txt,2026-08-12T07:01:00Z,360.0,0,meta=20-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-007,MODIFY,TSK 4.12.1 fls+mactime,20,m,Modified,/$OrphanFiles/case01.txt,2026-08-12T07:07:00Z,0.0,1,meta=20-128-2; code=m; deleted=1
+EVT-007,MODIFY,TSK 4.12.1 fls+mactime,20,m,Modified,/$OrphanFiles/case01.txt,2026-08-12T07:07:00Z,0.0,1,meta=20-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-007,MODIFY,TSK 4.12.1 fls+mactime,20,a,Accessed,/$OrphanFiles/case01.txt,2026-08-12T07:13:00Z,360.0,0,meta=20-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-007,MODIFY,TSK 4.12.1 fls+mactime,20,a,Accessed,/$OrphanFiles/case01.txt,2026-08-12T07:25:00Z,1080.0,0,meta=20-128-2; code=a; deleted=1
+EVT-007,MODIFY,TSK 4.12.1 fls+mactime,20,c,Changed,/$OrphanFiles/case01.txt,2026-08-12T07:25:00Z,1080.0,0,meta=20-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-007,MODIFY,TSK 4.12.1 fls+mactime,20,c,Changed,/$OrphanFiles/case01.txt,2026-08-12T07:31:00Z,1440.0,0,meta=20-128-2; code=c; deleted=1
+EVT-007,MODIFY,Autopsy 4.23.1 Timeline,20,b,File Created,/$OrphanFiles/case01.txt,2026-08-12T07:01:00Z,360.0,0,meta=20-128-2; code=b
+EVT-007,MODIFY,Autopsy 4.23.1 Timeline,20,m,File Modified,/$OrphanFiles/case01.txt,2026-08-12T07:07:00Z,0.0,1,meta=20-128-2; code=m
+EVT-007,MODIFY,Autopsy 4.23.1 Timeline,20,a,File Accessed,/$OrphanFiles/case01.txt,2026-08-12T07:25:00Z,1080.0,0,meta=20-128-2; code=a
+EVT-007,MODIFY,Autopsy 4.23.1 Timeline,20,c,File Changed,/$OrphanFiles/case01.txt,2026-08-12T07:31:00Z,1440.0,0,meta=20-128-2; code=c
+EVT-007,MODIFY,TSK 4.12.1 istat (pelengkap),20,b,Created,case01.txt,2026-08-12T07:01:00Z,360.0,0,meta=20; attr=SI; code=b; alloc=0; parent=18
+EVT-007,MODIFY,TSK 4.12.1 istat (pelengkap),20,m,Modified,case01.txt,2026-08-12T07:07:00Z,0.0,1,meta=20; attr=SI; code=m; alloc=0; parent=18
+EVT-007,MODIFY,TSK 4.12.1 istat (pelengkap),20,c,Changed,case01.txt,2026-08-12T07:31:00Z,1440.0,0,meta=20; attr=SI; code=c; alloc=0; parent=18
+EVT-007,MODIFY,TSK 4.12.1 istat (pelengkap),20,a,Accessed,case01.txt,2026-08-12T07:25:00Z,1080.0,0,meta=20; attr=SI; code=a; alloc=0; parent=18
+EVT-007,MODIFY,TSK 4.12.1 istat (pelengkap),20,b,Created,case01.txt,2026-08-12T07:01:00Z,360.0,0,meta=20; attr=FN; code=b; alloc=0; parent=18
+EVT-007,MODIFY,TSK 4.12.1 istat (pelengkap),20,m,Modified,case01.txt,2026-08-12T07:07:00Z,0.0,1,meta=20; attr=FN; code=m; alloc=0; parent=18
+EVT-007,MODIFY,TSK 4.12.1 istat (pelengkap),20,c,Changed,case01.txt,2026-08-12T07:25:00Z,1080.0,0,meta=20; attr=FN; code=c; alloc=0; parent=18
+EVT-007,MODIFY,TSK 4.12.1 istat (pelengkap),20,a,Accessed,case01.txt,2026-08-12T07:13:00Z,360.0,0,meta=20; attr=FN; code=a; alloc=0; parent=18
+EVT-008,MODIFY,TSK 4.12.1 fls+mactime,21,b,Created,/$OrphanFiles/case02.txt,2026-08-12T07:02:00Z,360.0,0,meta=21-128-2; code=b; deleted=1
+EVT-008,MODIFY,TSK 4.12.1 fls+mactime,21,b,Created,/$OrphanFiles/case02.txt,2026-08-12T07:02:00Z,360.0,0,meta=21-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-008,MODIFY,TSK 4.12.1 fls+mactime,21,m,Modified,/$OrphanFiles/case02.txt,2026-08-12T07:08:00Z,0.0,1,meta=21-128-2; code=m; deleted=1
+EVT-008,MODIFY,TSK 4.12.1 fls+mactime,21,m,Modified,/$OrphanFiles/case02.txt,2026-08-12T07:08:00Z,0.0,1,meta=21-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-008,MODIFY,TSK 4.12.1 fls+mactime,21,a,Accessed,/$OrphanFiles/case02.txt,2026-08-12T07:14:00Z,360.0,0,meta=21-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-008,MODIFY,TSK 4.12.1 fls+mactime,21,a,Accessed,/$OrphanFiles/case02.txt,2026-08-12T07:26:00Z,1080.0,0,meta=21-128-2; code=a; deleted=1
+EVT-008,MODIFY,TSK 4.12.1 fls+mactime,21,c,Changed,/$OrphanFiles/case02.txt,2026-08-12T07:26:00Z,1080.0,0,meta=21-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-008,MODIFY,TSK 4.12.1 fls+mactime,21,c,Changed,/$OrphanFiles/case02.txt,2026-08-12T07:32:00Z,1440.0,0,meta=21-128-2; code=c; deleted=1
+EVT-008,MODIFY,Autopsy 4.23.1 Timeline,21,b,File Created,/$OrphanFiles/case02.txt,2026-08-12T07:02:00Z,360.0,0,meta=21-128-2; code=b
+EVT-008,MODIFY,Autopsy 4.23.1 Timeline,21,m,File Modified,/$OrphanFiles/case02.txt,2026-08-12T07:08:00Z,0.0,1,meta=21-128-2; code=m
+EVT-008,MODIFY,Autopsy 4.23.1 Timeline,21,a,File Accessed,/$OrphanFiles/case02.txt,2026-08-12T07:26:00Z,1080.0,0,meta=21-128-2; code=a
+EVT-008,MODIFY,Autopsy 4.23.1 Timeline,21,c,File Changed,/$OrphanFiles/case02.txt,2026-08-12T07:32:00Z,1440.0,0,meta=21-128-2; code=c
+EVT-008,MODIFY,TSK 4.12.1 istat (pelengkap),21,b,Created,case02.txt,2026-08-12T07:02:00Z,360.0,0,meta=21; attr=SI; code=b; alloc=0; parent=18
+EVT-008,MODIFY,TSK 4.12.1 istat (pelengkap),21,m,Modified,case02.txt,2026-08-12T07:08:00Z,0.0,1,meta=21; attr=SI; code=m; alloc=0; parent=18
+EVT-008,MODIFY,TSK 4.12.1 istat (pelengkap),21,c,Changed,case02.txt,2026-08-12T07:32:00Z,1440.0,0,meta=21; attr=SI; code=c; alloc=0; parent=18
+EVT-008,MODIFY,TSK 4.12.1 istat (pelengkap),21,a,Accessed,case02.txt,2026-08-12T07:26:00Z,1080.0,0,meta=21; attr=SI; code=a; alloc=0; parent=18
+EVT-008,MODIFY,TSK 4.12.1 istat (pelengkap),21,b,Created,case02.txt,2026-08-12T07:02:00Z,360.0,0,meta=21; attr=FN; code=b; alloc=0; parent=18
+EVT-008,MODIFY,TSK 4.12.1 istat (pelengkap),21,m,Modified,case02.txt,2026-08-12T07:08:00Z,0.0,1,meta=21; attr=FN; code=m; alloc=0; parent=18
+EVT-008,MODIFY,TSK 4.12.1 istat (pelengkap),21,c,Changed,case02.txt,2026-08-12T07:26:00Z,1080.0,0,meta=21; attr=FN; code=c; alloc=0; parent=18
+EVT-008,MODIFY,TSK 4.12.1 istat (pelengkap),21,a,Accessed,case02.txt,2026-08-12T07:14:00Z,360.0,0,meta=21; attr=FN; code=a; alloc=0; parent=18
+EVT-009,MODIFY,TSK 4.12.1 fls+mactime,22,b,Created,/$OrphanFiles/case03.txt,2026-08-12T07:03:00Z,360.0,0,meta=22-128-2; code=b; deleted=1
+EVT-009,MODIFY,TSK 4.12.1 fls+mactime,22,b,Created,/$OrphanFiles/case03.txt,2026-08-12T07:03:00Z,360.0,0,meta=22-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-009,MODIFY,TSK 4.12.1 fls+mactime,22,m,Modified,/$OrphanFiles/case03.txt,2026-08-12T07:09:00Z,0.0,1,meta=22-128-2; code=m; deleted=1
+EVT-009,MODIFY,TSK 4.12.1 fls+mactime,22,m,Modified,/$OrphanFiles/case03.txt,2026-08-12T07:09:00Z,0.0,1,meta=22-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-009,MODIFY,TSK 4.12.1 fls+mactime,22,a,Accessed,/$OrphanFiles/case03.txt,2026-08-12T07:15:00Z,360.0,0,meta=22-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-009,MODIFY,TSK 4.12.1 fls+mactime,22,a,Accessed,/$OrphanFiles/case03.txt,2026-08-12T07:27:00Z,1080.0,0,meta=22-128-2; code=a; deleted=1
+EVT-009,MODIFY,TSK 4.12.1 fls+mactime,22,c,Changed,/$OrphanFiles/case03.txt,2026-08-12T07:27:00Z,1080.0,0,meta=22-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-009,MODIFY,TSK 4.12.1 fls+mactime,22,c,Changed,/$OrphanFiles/case03.txt,2026-08-12T07:33:00Z,1440.0,0,meta=22-128-2; code=c; deleted=1
+EVT-009,MODIFY,Autopsy 4.23.1 Timeline,22,b,File Created,/$OrphanFiles/case03.txt,2026-08-12T07:03:00Z,360.0,0,meta=22-128-2; code=b
+EVT-009,MODIFY,Autopsy 4.23.1 Timeline,22,m,File Modified,/$OrphanFiles/case03.txt,2026-08-12T07:09:00Z,0.0,1,meta=22-128-2; code=m
+EVT-009,MODIFY,Autopsy 4.23.1 Timeline,22,a,File Accessed,/$OrphanFiles/case03.txt,2026-08-12T07:27:00Z,1080.0,0,meta=22-128-2; code=a
+EVT-009,MODIFY,Autopsy 4.23.1 Timeline,22,c,File Changed,/$OrphanFiles/case03.txt,2026-08-12T07:33:00Z,1440.0,0,meta=22-128-2; code=c
+EVT-009,MODIFY,TSK 4.12.1 istat (pelengkap),22,b,Created,case03.txt,2026-08-12T07:03:00Z,360.0,0,meta=22; attr=SI; code=b; alloc=0; parent=18
+EVT-009,MODIFY,TSK 4.12.1 istat (pelengkap),22,m,Modified,case03.txt,2026-08-12T07:09:00Z,0.0,1,meta=22; attr=SI; code=m; alloc=0; parent=18
+EVT-009,MODIFY,TSK 4.12.1 istat (pelengkap),22,c,Changed,case03.txt,2026-08-12T07:33:00Z,1440.0,0,meta=22; attr=SI; code=c; alloc=0; parent=18
+EVT-009,MODIFY,TSK 4.12.1 istat (pelengkap),22,a,Accessed,case03.txt,2026-08-12T07:27:00Z,1080.0,0,meta=22; attr=SI; code=a; alloc=0; parent=18
+EVT-009,MODIFY,TSK 4.12.1 istat (pelengkap),22,b,Created,case03.txt,2026-08-12T07:03:00Z,360.0,0,meta=22; attr=FN; code=b; alloc=0; parent=18
+EVT-009,MODIFY,TSK 4.12.1 istat (pelengkap),22,m,Modified,case03.txt,2026-08-12T07:09:00Z,0.0,1,meta=22; attr=FN; code=m; alloc=0; parent=18
+EVT-009,MODIFY,TSK 4.12.1 istat (pelengkap),22,c,Changed,case03.txt,2026-08-12T07:27:00Z,1080.0,0,meta=22; attr=FN; code=c; alloc=0; parent=18
+EVT-009,MODIFY,TSK 4.12.1 istat (pelengkap),22,a,Accessed,case03.txt,2026-08-12T07:15:00Z,360.0,0,meta=22; attr=FN; code=a; alloc=0; parent=18
+EVT-010,MODIFY,TSK 4.12.1 fls+mactime,23,b,Created,/$OrphanFiles/case04.txt,2026-08-12T07:04:00Z,360.0,0,meta=23-128-2; code=b; deleted=1
+EVT-010,MODIFY,TSK 4.12.1 fls+mactime,23,b,Created,/$OrphanFiles/case04.txt,2026-08-12T07:04:00Z,360.0,0,meta=23-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-010,MODIFY,TSK 4.12.1 fls+mactime,23,m,Modified,/$OrphanFiles/case04.txt,2026-08-12T07:10:00Z,0.0,1,meta=23-128-2; code=m; deleted=1
+EVT-010,MODIFY,TSK 4.12.1 fls+mactime,23,m,Modified,/$OrphanFiles/case04.txt,2026-08-12T07:10:00Z,0.0,1,meta=23-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-010,MODIFY,TSK 4.12.1 fls+mactime,23,a,Accessed,/$OrphanFiles/case04.txt,2026-08-12T07:16:00Z,360.0,0,meta=23-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-010,MODIFY,TSK 4.12.1 fls+mactime,23,a,Accessed,/$OrphanFiles/case04.txt,2026-08-12T07:28:00Z,1080.0,0,meta=23-128-2; code=a; deleted=1
+EVT-010,MODIFY,TSK 4.12.1 fls+mactime,23,c,Changed,/$OrphanFiles/case04.txt,2026-08-12T07:28:00Z,1080.0,0,meta=23-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-010,MODIFY,TSK 4.12.1 fls+mactime,23,c,Changed,/$OrphanFiles/case04.txt,2026-08-12T07:34:00Z,1440.0,0,meta=23-128-2; code=c; deleted=1
+EVT-010,MODIFY,Autopsy 4.23.1 Timeline,23,b,File Created,/$OrphanFiles/case04.txt,2026-08-12T07:04:00Z,360.0,0,meta=23-128-2; code=b
+EVT-010,MODIFY,Autopsy 4.23.1 Timeline,23,m,File Modified,/$OrphanFiles/case04.txt,2026-08-12T07:10:00Z,0.0,1,meta=23-128-2; code=m
+EVT-010,MODIFY,Autopsy 4.23.1 Timeline,23,a,File Accessed,/$OrphanFiles/case04.txt,2026-08-12T07:28:00Z,1080.0,0,meta=23-128-2; code=a
+EVT-010,MODIFY,Autopsy 4.23.1 Timeline,23,c,File Changed,/$OrphanFiles/case04.txt,2026-08-12T07:34:00Z,1440.0,0,meta=23-128-2; code=c
+EVT-010,MODIFY,TSK 4.12.1 istat (pelengkap),23,b,Created,case04.txt,2026-08-12T07:04:00Z,360.0,0,meta=23; attr=SI; code=b; alloc=0; parent=18
+EVT-010,MODIFY,TSK 4.12.1 istat (pelengkap),23,m,Modified,case04.txt,2026-08-12T07:10:00Z,0.0,1,meta=23; attr=SI; code=m; alloc=0; parent=18
+EVT-010,MODIFY,TSK 4.12.1 istat (pelengkap),23,c,Changed,case04.txt,2026-08-12T07:34:00Z,1440.0,0,meta=23; attr=SI; code=c; alloc=0; parent=18
+EVT-010,MODIFY,TSK 4.12.1 istat (pelengkap),23,a,Accessed,case04.txt,2026-08-12T07:28:00Z,1080.0,0,meta=23; attr=SI; code=a; alloc=0; parent=18
+EVT-010,MODIFY,TSK 4.12.1 istat (pelengkap),23,b,Created,case04.txt,2026-08-12T07:04:00Z,360.0,0,meta=23; attr=FN; code=b; alloc=0; parent=18
+EVT-010,MODIFY,TSK 4.12.1 istat (pelengkap),23,m,Modified,case04.txt,2026-08-12T07:10:00Z,0.0,1,meta=23; attr=FN; code=m; alloc=0; parent=18
+EVT-010,MODIFY,TSK 4.12.1 istat (pelengkap),23,c,Changed,case04.txt,2026-08-12T07:28:00Z,1080.0,0,meta=23; attr=FN; code=c; alloc=0; parent=18
+EVT-010,MODIFY,TSK 4.12.1 istat (pelengkap),23,a,Accessed,case04.txt,2026-08-12T07:16:00Z,360.0,0,meta=23; attr=FN; code=a; alloc=0; parent=18
+EVT-011,MODIFY,TSK 4.12.1 fls+mactime,24,b,Created,/$OrphanFiles/case05.txt,2026-08-12T07:05:00Z,360.0,0,meta=24-128-2; code=b; deleted=1
+EVT-011,MODIFY,TSK 4.12.1 fls+mactime,24,b,Created,/$OrphanFiles/case05.txt,2026-08-12T07:05:00Z,360.0,0,meta=24-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-011,MODIFY,TSK 4.12.1 fls+mactime,24,m,Modified,/$OrphanFiles/case05.txt,2026-08-12T07:11:00Z,0.0,1,meta=24-128-2; code=m; deleted=1
+EVT-011,MODIFY,TSK 4.12.1 fls+mactime,24,m,Modified,/$OrphanFiles/case05.txt,2026-08-12T07:11:00Z,0.0,1,meta=24-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-011,MODIFY,TSK 4.12.1 fls+mactime,24,a,Accessed,/$OrphanFiles/case05.txt,2026-08-12T07:17:00Z,360.0,0,meta=24-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-011,MODIFY,TSK 4.12.1 fls+mactime,24,a,Accessed,/$OrphanFiles/case05.txt,2026-08-12T07:29:00Z,1080.0,0,meta=24-128-2; code=a; deleted=1
+EVT-011,MODIFY,TSK 4.12.1 fls+mactime,24,c,Changed,/$OrphanFiles/case05.txt,2026-08-12T07:29:00Z,1080.0,0,meta=24-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-011,MODIFY,TSK 4.12.1 fls+mactime,24,c,Changed,/$OrphanFiles/case05.txt,2026-08-12T07:35:00Z,1440.0,0,meta=24-128-2; code=c; deleted=1
+EVT-011,MODIFY,Autopsy 4.23.1 Timeline,24,b,File Created,/$OrphanFiles/case05.txt,2026-08-12T07:05:00Z,360.0,0,meta=24-128-2; code=b
+EVT-011,MODIFY,Autopsy 4.23.1 Timeline,24,m,File Modified,/$OrphanFiles/case05.txt,2026-08-12T07:11:00Z,0.0,1,meta=24-128-2; code=m
+EVT-011,MODIFY,Autopsy 4.23.1 Timeline,24,a,File Accessed,/$OrphanFiles/case05.txt,2026-08-12T07:29:00Z,1080.0,0,meta=24-128-2; code=a
+EVT-011,MODIFY,Autopsy 4.23.1 Timeline,24,c,File Changed,/$OrphanFiles/case05.txt,2026-08-12T07:35:00Z,1440.0,0,meta=24-128-2; code=c
+EVT-011,MODIFY,TSK 4.12.1 istat (pelengkap),24,b,Created,case05.txt,2026-08-12T07:05:00Z,360.0,0,meta=24; attr=SI; code=b; alloc=0; parent=18
+EVT-011,MODIFY,TSK 4.12.1 istat (pelengkap),24,m,Modified,case05.txt,2026-08-12T07:11:00Z,0.0,1,meta=24; attr=SI; code=m; alloc=0; parent=18
+EVT-011,MODIFY,TSK 4.12.1 istat (pelengkap),24,c,Changed,case05.txt,2026-08-12T07:35:00Z,1440.0,0,meta=24; attr=SI; code=c; alloc=0; parent=18
+EVT-011,MODIFY,TSK 4.12.1 istat (pelengkap),24,a,Accessed,case05.txt,2026-08-12T07:29:00Z,1080.0,0,meta=24; attr=SI; code=a; alloc=0; parent=18
+EVT-011,MODIFY,TSK 4.12.1 istat (pelengkap),24,b,Created,case05.txt,2026-08-12T07:05:00Z,360.0,0,meta=24; attr=FN; code=b; alloc=0; parent=18
+EVT-011,MODIFY,TSK 4.12.1 istat (pelengkap),24,m,Modified,case05.txt,2026-08-12T07:11:00Z,0.0,1,meta=24; attr=FN; code=m; alloc=0; parent=18
+EVT-011,MODIFY,TSK 4.12.1 istat (pelengkap),24,c,Changed,case05.txt,2026-08-12T07:29:00Z,1080.0,0,meta=24; attr=FN; code=c; alloc=0; parent=18
+EVT-011,MODIFY,TSK 4.12.1 istat (pelengkap),24,a,Accessed,case05.txt,2026-08-12T07:17:00Z,360.0,0,meta=24; attr=FN; code=a; alloc=0; parent=18
+EVT-012,MODIFY,TSK 4.12.1 fls+mactime,25,b,Created,/$OrphanFiles/case06.txt,2026-08-12T07:06:00Z,360.0,0,meta=25-128-2; code=b; deleted=1
+EVT-012,MODIFY,TSK 4.12.1 fls+mactime,25,b,Created,/$OrphanFiles/case06.txt,2026-08-12T07:06:00Z,360.0,0,meta=25-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-012,MODIFY,TSK 4.12.1 fls+mactime,25,m,Modified,/$OrphanFiles/case06.txt,2026-08-12T07:12:00Z,0.0,1,meta=25-128-2; code=m; deleted=1
+EVT-012,MODIFY,TSK 4.12.1 fls+mactime,25,m,Modified,/$OrphanFiles/case06.txt,2026-08-12T07:12:00Z,0.0,1,meta=25-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-012,MODIFY,TSK 4.12.1 fls+mactime,25,a,Accessed,/$OrphanFiles/case06.txt,2026-08-12T07:18:00Z,360.0,0,meta=25-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-012,MODIFY,TSK 4.12.1 fls+mactime,25,a,Accessed,/$OrphanFiles/case06.txt,2026-08-12T07:30:00Z,1080.0,0,meta=25-128-2; code=a; deleted=1
+EVT-012,MODIFY,TSK 4.12.1 fls+mactime,25,c,Changed,/$OrphanFiles/case06.txt,2026-08-12T07:30:00Z,1080.0,0,meta=25-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-012,MODIFY,TSK 4.12.1 fls+mactime,25,c,Changed,/$OrphanFiles/case06.txt,2026-08-12T07:36:00Z,1440.0,0,meta=25-128-2; code=c; deleted=1
+EVT-012,MODIFY,Autopsy 4.23.1 Timeline,25,b,File Created,/$OrphanFiles/case06.txt,2026-08-12T07:06:00Z,360.0,0,meta=25-128-2; code=b
+EVT-012,MODIFY,Autopsy 4.23.1 Timeline,25,m,File Modified,/$OrphanFiles/case06.txt,2026-08-12T07:12:00Z,0.0,1,meta=25-128-2; code=m
+EVT-012,MODIFY,Autopsy 4.23.1 Timeline,25,a,File Accessed,/$OrphanFiles/case06.txt,2026-08-12T07:30:00Z,1080.0,0,meta=25-128-2; code=a
+EVT-012,MODIFY,Autopsy 4.23.1 Timeline,25,c,File Changed,/$OrphanFiles/case06.txt,2026-08-12T07:36:00Z,1440.0,0,meta=25-128-2; code=c
+EVT-012,MODIFY,TSK 4.12.1 istat (pelengkap),25,b,Created,case06.txt,2026-08-12T07:06:00Z,360.0,0,meta=25; attr=SI; code=b; alloc=0; parent=18
+EVT-012,MODIFY,TSK 4.12.1 istat (pelengkap),25,m,Modified,case06.txt,2026-08-12T07:12:00Z,0.0,1,meta=25; attr=SI; code=m; alloc=0; parent=18
+EVT-012,MODIFY,TSK 4.12.1 istat (pelengkap),25,c,Changed,case06.txt,2026-08-12T07:36:00Z,1440.0,0,meta=25; attr=SI; code=c; alloc=0; parent=18
+EVT-012,MODIFY,TSK 4.12.1 istat (pelengkap),25,a,Accessed,case06.txt,2026-08-12T07:30:00Z,1080.0,0,meta=25; attr=SI; code=a; alloc=0; parent=18
+EVT-012,MODIFY,TSK 4.12.1 istat (pelengkap),25,b,Created,case06.txt,2026-08-12T07:06:00Z,360.0,0,meta=25; attr=FN; code=b; alloc=0; parent=18
+EVT-012,MODIFY,TSK 4.12.1 istat (pelengkap),25,m,Modified,case06.txt,2026-08-12T07:12:00Z,0.0,1,meta=25; attr=FN; code=m; alloc=0; parent=18
+EVT-012,MODIFY,TSK 4.12.1 istat (pelengkap),25,c,Changed,case06.txt,2026-08-12T07:30:00Z,1080.0,0,meta=25; attr=FN; code=c; alloc=0; parent=18
+EVT-012,MODIFY,TSK 4.12.1 istat (pelengkap),25,a,Accessed,case06.txt,2026-08-12T07:18:00Z,360.0,0,meta=25; attr=FN; code=a; alloc=0; parent=18
+EVT-013,RENAME,TSK 4.12.1 fls+mactime,20,b,Created,/$OrphanFiles/case01.txt,2026-08-12T07:01:00Z,720.0,0,meta=20-128-2; code=b; deleted=1
+EVT-013,RENAME,TSK 4.12.1 fls+mactime,20,b,Created,/$OrphanFiles/case01.txt,2026-08-12T07:01:00Z,720.0,0,meta=20-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-013,RENAME,TSK 4.12.1 fls+mactime,20,m,Modified,/$OrphanFiles/case01.txt,2026-08-12T07:07:00Z,360.0,0,meta=20-128-2; code=m; deleted=1
+EVT-013,RENAME,TSK 4.12.1 fls+mactime,20,m,Modified,/$OrphanFiles/case01.txt,2026-08-12T07:07:00Z,360.0,0,meta=20-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-013,RENAME,TSK 4.12.1 fls+mactime,20,a,Accessed,/$OrphanFiles/case01.txt,2026-08-12T07:13:00Z,0.0,1,meta=20-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-013,RENAME,TSK 4.12.1 fls+mactime,20,a,Accessed,/$OrphanFiles/case01.txt,2026-08-12T07:25:00Z,720.0,0,meta=20-128-2; code=a; deleted=1
+EVT-013,RENAME,TSK 4.12.1 fls+mactime,20,c,Changed,/$OrphanFiles/case01.txt,2026-08-12T07:25:00Z,720.0,0,meta=20-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-013,RENAME,TSK 4.12.1 fls+mactime,20,c,Changed,/$OrphanFiles/case01.txt,2026-08-12T07:31:00Z,1080.0,0,meta=20-128-2; code=c; deleted=1
+EVT-013,RENAME,Autopsy 4.23.1 Timeline,20,b,File Created,/$OrphanFiles/case01.txt,2026-08-12T07:01:00Z,720.0,0,meta=20-128-2; code=b
+EVT-013,RENAME,Autopsy 4.23.1 Timeline,20,m,File Modified,/$OrphanFiles/case01.txt,2026-08-12T07:07:00Z,360.0,0,meta=20-128-2; code=m
+EVT-013,RENAME,Autopsy 4.23.1 Timeline,20,a,File Accessed,/$OrphanFiles/case01.txt,2026-08-12T07:25:00Z,720.0,0,meta=20-128-2; code=a
+EVT-013,RENAME,Autopsy 4.23.1 Timeline,20,c,File Changed,/$OrphanFiles/case01.txt,2026-08-12T07:31:00Z,1080.0,0,meta=20-128-2; code=c
+EVT-013,RENAME,TSK 4.12.1 istat (pelengkap),20,b,Created,case01.txt,2026-08-12T07:01:00Z,720.0,0,meta=20; attr=SI; code=b; alloc=0; parent=18
+EVT-013,RENAME,TSK 4.12.1 istat (pelengkap),20,m,Modified,case01.txt,2026-08-12T07:07:00Z,360.0,0,meta=20; attr=SI; code=m; alloc=0; parent=18
+EVT-013,RENAME,TSK 4.12.1 istat (pelengkap),20,c,Changed,case01.txt,2026-08-12T07:31:00Z,1080.0,0,meta=20; attr=SI; code=c; alloc=0; parent=18
+EVT-013,RENAME,TSK 4.12.1 istat (pelengkap),20,a,Accessed,case01.txt,2026-08-12T07:25:00Z,720.0,0,meta=20; attr=SI; code=a; alloc=0; parent=18
+EVT-013,RENAME,TSK 4.12.1 istat (pelengkap),20,b,Created,case01.txt,2026-08-12T07:01:00Z,720.0,0,meta=20; attr=FN; code=b; alloc=0; parent=18
+EVT-013,RENAME,TSK 4.12.1 istat (pelengkap),20,m,Modified,case01.txt,2026-08-12T07:07:00Z,360.0,0,meta=20; attr=FN; code=m; alloc=0; parent=18
+EVT-013,RENAME,TSK 4.12.1 istat (pelengkap),20,c,Changed,case01.txt,2026-08-12T07:25:00Z,720.0,0,meta=20; attr=FN; code=c; alloc=0; parent=18
+EVT-013,RENAME,TSK 4.12.1 istat (pelengkap),20,a,Accessed,case01.txt,2026-08-12T07:13:00Z,0.0,1,meta=20; attr=FN; code=a; alloc=0; parent=18
+EVT-014,RENAME,TSK 4.12.1 fls+mactime,21,b,Created,/$OrphanFiles/case02.txt,2026-08-12T07:02:00Z,720.0,0,meta=21-128-2; code=b; deleted=1
+EVT-014,RENAME,TSK 4.12.1 fls+mactime,21,b,Created,/$OrphanFiles/case02.txt,2026-08-12T07:02:00Z,720.0,0,meta=21-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-014,RENAME,TSK 4.12.1 fls+mactime,21,m,Modified,/$OrphanFiles/case02.txt,2026-08-12T07:08:00Z,360.0,0,meta=21-128-2; code=m; deleted=1
+EVT-014,RENAME,TSK 4.12.1 fls+mactime,21,m,Modified,/$OrphanFiles/case02.txt,2026-08-12T07:08:00Z,360.0,0,meta=21-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-014,RENAME,TSK 4.12.1 fls+mactime,21,a,Accessed,/$OrphanFiles/case02.txt,2026-08-12T07:14:00Z,0.0,1,meta=21-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-014,RENAME,TSK 4.12.1 fls+mactime,21,a,Accessed,/$OrphanFiles/case02.txt,2026-08-12T07:26:00Z,720.0,0,meta=21-128-2; code=a; deleted=1
+EVT-014,RENAME,TSK 4.12.1 fls+mactime,21,c,Changed,/$OrphanFiles/case02.txt,2026-08-12T07:26:00Z,720.0,0,meta=21-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-014,RENAME,TSK 4.12.1 fls+mactime,21,c,Changed,/$OrphanFiles/case02.txt,2026-08-12T07:32:00Z,1080.0,0,meta=21-128-2; code=c; deleted=1
+EVT-014,RENAME,Autopsy 4.23.1 Timeline,21,b,File Created,/$OrphanFiles/case02.txt,2026-08-12T07:02:00Z,720.0,0,meta=21-128-2; code=b
+EVT-014,RENAME,Autopsy 4.23.1 Timeline,21,m,File Modified,/$OrphanFiles/case02.txt,2026-08-12T07:08:00Z,360.0,0,meta=21-128-2; code=m
+EVT-014,RENAME,Autopsy 4.23.1 Timeline,21,a,File Accessed,/$OrphanFiles/case02.txt,2026-08-12T07:26:00Z,720.0,0,meta=21-128-2; code=a
+EVT-014,RENAME,Autopsy 4.23.1 Timeline,21,c,File Changed,/$OrphanFiles/case02.txt,2026-08-12T07:32:00Z,1080.0,0,meta=21-128-2; code=c
+EVT-014,RENAME,TSK 4.12.1 istat (pelengkap),21,b,Created,case02.txt,2026-08-12T07:02:00Z,720.0,0,meta=21; attr=SI; code=b; alloc=0; parent=18
+EVT-014,RENAME,TSK 4.12.1 istat (pelengkap),21,m,Modified,case02.txt,2026-08-12T07:08:00Z,360.0,0,meta=21; attr=SI; code=m; alloc=0; parent=18
+EVT-014,RENAME,TSK 4.12.1 istat (pelengkap),21,c,Changed,case02.txt,2026-08-12T07:32:00Z,1080.0,0,meta=21; attr=SI; code=c; alloc=0; parent=18
+EVT-014,RENAME,TSK 4.12.1 istat (pelengkap),21,a,Accessed,case02.txt,2026-08-12T07:26:00Z,720.0,0,meta=21; attr=SI; code=a; alloc=0; parent=18
+EVT-014,RENAME,TSK 4.12.1 istat (pelengkap),21,b,Created,case02.txt,2026-08-12T07:02:00Z,720.0,0,meta=21; attr=FN; code=b; alloc=0; parent=18
+EVT-014,RENAME,TSK 4.12.1 istat (pelengkap),21,m,Modified,case02.txt,2026-08-12T07:08:00Z,360.0,0,meta=21; attr=FN; code=m; alloc=0; parent=18
+EVT-014,RENAME,TSK 4.12.1 istat (pelengkap),21,c,Changed,case02.txt,2026-08-12T07:26:00Z,720.0,0,meta=21; attr=FN; code=c; alloc=0; parent=18
+EVT-014,RENAME,TSK 4.12.1 istat (pelengkap),21,a,Accessed,case02.txt,2026-08-12T07:14:00Z,0.0,1,meta=21; attr=FN; code=a; alloc=0; parent=18
+EVT-015,RENAME,TSK 4.12.1 fls+mactime,22,b,Created,/$OrphanFiles/case03.txt,2026-08-12T07:03:00Z,720.0,0,meta=22-128-2; code=b; deleted=1
+EVT-015,RENAME,TSK 4.12.1 fls+mactime,22,b,Created,/$OrphanFiles/case03.txt,2026-08-12T07:03:00Z,720.0,0,meta=22-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-015,RENAME,TSK 4.12.1 fls+mactime,22,m,Modified,/$OrphanFiles/case03.txt,2026-08-12T07:09:00Z,360.0,0,meta=22-128-2; code=m; deleted=1
+EVT-015,RENAME,TSK 4.12.1 fls+mactime,22,m,Modified,/$OrphanFiles/case03.txt,2026-08-12T07:09:00Z,360.0,0,meta=22-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-015,RENAME,TSK 4.12.1 fls+mactime,22,a,Accessed,/$OrphanFiles/case03.txt,2026-08-12T07:15:00Z,0.0,1,meta=22-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-015,RENAME,TSK 4.12.1 fls+mactime,22,a,Accessed,/$OrphanFiles/case03.txt,2026-08-12T07:27:00Z,720.0,0,meta=22-128-2; code=a; deleted=1
+EVT-015,RENAME,TSK 4.12.1 fls+mactime,22,c,Changed,/$OrphanFiles/case03.txt,2026-08-12T07:27:00Z,720.0,0,meta=22-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-015,RENAME,TSK 4.12.1 fls+mactime,22,c,Changed,/$OrphanFiles/case03.txt,2026-08-12T07:33:00Z,1080.0,0,meta=22-128-2; code=c; deleted=1
+EVT-015,RENAME,Autopsy 4.23.1 Timeline,22,b,File Created,/$OrphanFiles/case03.txt,2026-08-12T07:03:00Z,720.0,0,meta=22-128-2; code=b
+EVT-015,RENAME,Autopsy 4.23.1 Timeline,22,m,File Modified,/$OrphanFiles/case03.txt,2026-08-12T07:09:00Z,360.0,0,meta=22-128-2; code=m
+EVT-015,RENAME,Autopsy 4.23.1 Timeline,22,a,File Accessed,/$OrphanFiles/case03.txt,2026-08-12T07:27:00Z,720.0,0,meta=22-128-2; code=a
+EVT-015,RENAME,Autopsy 4.23.1 Timeline,22,c,File Changed,/$OrphanFiles/case03.txt,2026-08-12T07:33:00Z,1080.0,0,meta=22-128-2; code=c
+EVT-015,RENAME,TSK 4.12.1 istat (pelengkap),22,b,Created,case03.txt,2026-08-12T07:03:00Z,720.0,0,meta=22; attr=SI; code=b; alloc=0; parent=18
+EVT-015,RENAME,TSK 4.12.1 istat (pelengkap),22,m,Modified,case03.txt,2026-08-12T07:09:00Z,360.0,0,meta=22; attr=SI; code=m; alloc=0; parent=18
+EVT-015,RENAME,TSK 4.12.1 istat (pelengkap),22,c,Changed,case03.txt,2026-08-12T07:33:00Z,1080.0,0,meta=22; attr=SI; code=c; alloc=0; parent=18
+EVT-015,RENAME,TSK 4.12.1 istat (pelengkap),22,a,Accessed,case03.txt,2026-08-12T07:27:00Z,720.0,0,meta=22; attr=SI; code=a; alloc=0; parent=18
+EVT-015,RENAME,TSK 4.12.1 istat (pelengkap),22,b,Created,case03.txt,2026-08-12T07:03:00Z,720.0,0,meta=22; attr=FN; code=b; alloc=0; parent=18
+EVT-015,RENAME,TSK 4.12.1 istat (pelengkap),22,m,Modified,case03.txt,2026-08-12T07:09:00Z,360.0,0,meta=22; attr=FN; code=m; alloc=0; parent=18
+EVT-015,RENAME,TSK 4.12.1 istat (pelengkap),22,c,Changed,case03.txt,2026-08-12T07:27:00Z,720.0,0,meta=22; attr=FN; code=c; alloc=0; parent=18
+EVT-015,RENAME,TSK 4.12.1 istat (pelengkap),22,a,Accessed,case03.txt,2026-08-12T07:15:00Z,0.0,1,meta=22; attr=FN; code=a; alloc=0; parent=18
+EVT-016,RENAME,TSK 4.12.1 fls+mactime,23,b,Created,/$OrphanFiles/case04.txt,2026-08-12T07:04:00Z,720.0,0,meta=23-128-2; code=b; deleted=1
+EVT-016,RENAME,TSK 4.12.1 fls+mactime,23,b,Created,/$OrphanFiles/case04.txt,2026-08-12T07:04:00Z,720.0,0,meta=23-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-016,RENAME,TSK 4.12.1 fls+mactime,23,m,Modified,/$OrphanFiles/case04.txt,2026-08-12T07:10:00Z,360.0,0,meta=23-128-2; code=m; deleted=1
+EVT-016,RENAME,TSK 4.12.1 fls+mactime,23,m,Modified,/$OrphanFiles/case04.txt,2026-08-12T07:10:00Z,360.0,0,meta=23-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-016,RENAME,TSK 4.12.1 fls+mactime,23,a,Accessed,/$OrphanFiles/case04.txt,2026-08-12T07:16:00Z,0.0,1,meta=23-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-016,RENAME,TSK 4.12.1 fls+mactime,23,a,Accessed,/$OrphanFiles/case04.txt,2026-08-12T07:28:00Z,720.0,0,meta=23-128-2; code=a; deleted=1
+EVT-016,RENAME,TSK 4.12.1 fls+mactime,23,c,Changed,/$OrphanFiles/case04.txt,2026-08-12T07:28:00Z,720.0,0,meta=23-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-016,RENAME,TSK 4.12.1 fls+mactime,23,c,Changed,/$OrphanFiles/case04.txt,2026-08-12T07:34:00Z,1080.0,0,meta=23-128-2; code=c; deleted=1
+EVT-016,RENAME,Autopsy 4.23.1 Timeline,23,b,File Created,/$OrphanFiles/case04.txt,2026-08-12T07:04:00Z,720.0,0,meta=23-128-2; code=b
+EVT-016,RENAME,Autopsy 4.23.1 Timeline,23,m,File Modified,/$OrphanFiles/case04.txt,2026-08-12T07:10:00Z,360.0,0,meta=23-128-2; code=m
+EVT-016,RENAME,Autopsy 4.23.1 Timeline,23,a,File Accessed,/$OrphanFiles/case04.txt,2026-08-12T07:28:00Z,720.0,0,meta=23-128-2; code=a
+EVT-016,RENAME,Autopsy 4.23.1 Timeline,23,c,File Changed,/$OrphanFiles/case04.txt,2026-08-12T07:34:00Z,1080.0,0,meta=23-128-2; code=c
+EVT-016,RENAME,TSK 4.12.1 istat (pelengkap),23,b,Created,case04.txt,2026-08-12T07:04:00Z,720.0,0,meta=23; attr=SI; code=b; alloc=0; parent=18
+EVT-016,RENAME,TSK 4.12.1 istat (pelengkap),23,m,Modified,case04.txt,2026-08-12T07:10:00Z,360.0,0,meta=23; attr=SI; code=m; alloc=0; parent=18
+EVT-016,RENAME,TSK 4.12.1 istat (pelengkap),23,c,Changed,case04.txt,2026-08-12T07:34:00Z,1080.0,0,meta=23; attr=SI; code=c; alloc=0; parent=18
+EVT-016,RENAME,TSK 4.12.1 istat (pelengkap),23,a,Accessed,case04.txt,2026-08-12T07:28:00Z,720.0,0,meta=23; attr=SI; code=a; alloc=0; parent=18
+EVT-016,RENAME,TSK 4.12.1 istat (pelengkap),23,b,Created,case04.txt,2026-08-12T07:04:00Z,720.0,0,meta=23; attr=FN; code=b; alloc=0; parent=18
+EVT-016,RENAME,TSK 4.12.1 istat (pelengkap),23,m,Modified,case04.txt,2026-08-12T07:10:00Z,360.0,0,meta=23; attr=FN; code=m; alloc=0; parent=18
+EVT-016,RENAME,TSK 4.12.1 istat (pelengkap),23,c,Changed,case04.txt,2026-08-12T07:28:00Z,720.0,0,meta=23; attr=FN; code=c; alloc=0; parent=18
+EVT-016,RENAME,TSK 4.12.1 istat (pelengkap),23,a,Accessed,case04.txt,2026-08-12T07:16:00Z,0.0,1,meta=23; attr=FN; code=a; alloc=0; parent=18
+EVT-017,RENAME,TSK 4.12.1 fls+mactime,24,b,Created,/$OrphanFiles/case05.txt,2026-08-12T07:05:00Z,720.0,0,meta=24-128-2; code=b; deleted=1
+EVT-017,RENAME,TSK 4.12.1 fls+mactime,24,b,Created,/$OrphanFiles/case05.txt,2026-08-12T07:05:00Z,720.0,0,meta=24-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-017,RENAME,TSK 4.12.1 fls+mactime,24,m,Modified,/$OrphanFiles/case05.txt,2026-08-12T07:11:00Z,360.0,0,meta=24-128-2; code=m; deleted=1
+EVT-017,RENAME,TSK 4.12.1 fls+mactime,24,m,Modified,/$OrphanFiles/case05.txt,2026-08-12T07:11:00Z,360.0,0,meta=24-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-017,RENAME,TSK 4.12.1 fls+mactime,24,a,Accessed,/$OrphanFiles/case05.txt,2026-08-12T07:17:00Z,0.0,1,meta=24-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-017,RENAME,TSK 4.12.1 fls+mactime,24,a,Accessed,/$OrphanFiles/case05.txt,2026-08-12T07:29:00Z,720.0,0,meta=24-128-2; code=a; deleted=1
+EVT-017,RENAME,TSK 4.12.1 fls+mactime,24,c,Changed,/$OrphanFiles/case05.txt,2026-08-12T07:29:00Z,720.0,0,meta=24-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-017,RENAME,TSK 4.12.1 fls+mactime,24,c,Changed,/$OrphanFiles/case05.txt,2026-08-12T07:35:00Z,1080.0,0,meta=24-128-2; code=c; deleted=1
+EVT-017,RENAME,Autopsy 4.23.1 Timeline,24,b,File Created,/$OrphanFiles/case05.txt,2026-08-12T07:05:00Z,720.0,0,meta=24-128-2; code=b
+EVT-017,RENAME,Autopsy 4.23.1 Timeline,24,m,File Modified,/$OrphanFiles/case05.txt,2026-08-12T07:11:00Z,360.0,0,meta=24-128-2; code=m
+EVT-017,RENAME,Autopsy 4.23.1 Timeline,24,a,File Accessed,/$OrphanFiles/case05.txt,2026-08-12T07:29:00Z,720.0,0,meta=24-128-2; code=a
+EVT-017,RENAME,Autopsy 4.23.1 Timeline,24,c,File Changed,/$OrphanFiles/case05.txt,2026-08-12T07:35:00Z,1080.0,0,meta=24-128-2; code=c
+EVT-017,RENAME,TSK 4.12.1 istat (pelengkap),24,b,Created,case05.txt,2026-08-12T07:05:00Z,720.0,0,meta=24; attr=SI; code=b; alloc=0; parent=18
+EVT-017,RENAME,TSK 4.12.1 istat (pelengkap),24,m,Modified,case05.txt,2026-08-12T07:11:00Z,360.0,0,meta=24; attr=SI; code=m; alloc=0; parent=18
+EVT-017,RENAME,TSK 4.12.1 istat (pelengkap),24,c,Changed,case05.txt,2026-08-12T07:35:00Z,1080.0,0,meta=24; attr=SI; code=c; alloc=0; parent=18
+EVT-017,RENAME,TSK 4.12.1 istat (pelengkap),24,a,Accessed,case05.txt,2026-08-12T07:29:00Z,720.0,0,meta=24; attr=SI; code=a; alloc=0; parent=18
+EVT-017,RENAME,TSK 4.12.1 istat (pelengkap),24,b,Created,case05.txt,2026-08-12T07:05:00Z,720.0,0,meta=24; attr=FN; code=b; alloc=0; parent=18
+EVT-017,RENAME,TSK 4.12.1 istat (pelengkap),24,m,Modified,case05.txt,2026-08-12T07:11:00Z,360.0,0,meta=24; attr=FN; code=m; alloc=0; parent=18
+EVT-017,RENAME,TSK 4.12.1 istat (pelengkap),24,c,Changed,case05.txt,2026-08-12T07:29:00Z,720.0,0,meta=24; attr=FN; code=c; alloc=0; parent=18
+EVT-017,RENAME,TSK 4.12.1 istat (pelengkap),24,a,Accessed,case05.txt,2026-08-12T07:17:00Z,0.0,1,meta=24; attr=FN; code=a; alloc=0; parent=18
+EVT-018,RENAME,TSK 4.12.1 fls+mactime,25,b,Created,/$OrphanFiles/case06.txt,2026-08-12T07:06:00Z,720.0,0,meta=25-128-2; code=b; deleted=1
+EVT-018,RENAME,TSK 4.12.1 fls+mactime,25,b,Created,/$OrphanFiles/case06.txt,2026-08-12T07:06:00Z,720.0,0,meta=25-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-018,RENAME,TSK 4.12.1 fls+mactime,25,m,Modified,/$OrphanFiles/case06.txt,2026-08-12T07:12:00Z,360.0,0,meta=25-128-2; code=m; deleted=1
+EVT-018,RENAME,TSK 4.12.1 fls+mactime,25,m,Modified,/$OrphanFiles/case06.txt,2026-08-12T07:12:00Z,360.0,0,meta=25-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-018,RENAME,TSK 4.12.1 fls+mactime,25,a,Accessed,/$OrphanFiles/case06.txt,2026-08-12T07:18:00Z,0.0,1,meta=25-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-018,RENAME,TSK 4.12.1 fls+mactime,25,a,Accessed,/$OrphanFiles/case06.txt,2026-08-12T07:30:00Z,720.0,0,meta=25-128-2; code=a; deleted=1
+EVT-018,RENAME,TSK 4.12.1 fls+mactime,25,c,Changed,/$OrphanFiles/case06.txt,2026-08-12T07:30:00Z,720.0,0,meta=25-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-018,RENAME,TSK 4.12.1 fls+mactime,25,c,Changed,/$OrphanFiles/case06.txt,2026-08-12T07:36:00Z,1080.0,0,meta=25-128-2; code=c; deleted=1
+EVT-018,RENAME,Autopsy 4.23.1 Timeline,25,b,File Created,/$OrphanFiles/case06.txt,2026-08-12T07:06:00Z,720.0,0,meta=25-128-2; code=b
+EVT-018,RENAME,Autopsy 4.23.1 Timeline,25,m,File Modified,/$OrphanFiles/case06.txt,2026-08-12T07:12:00Z,360.0,0,meta=25-128-2; code=m
+EVT-018,RENAME,Autopsy 4.23.1 Timeline,25,a,File Accessed,/$OrphanFiles/case06.txt,2026-08-12T07:30:00Z,720.0,0,meta=25-128-2; code=a
+EVT-018,RENAME,Autopsy 4.23.1 Timeline,25,c,File Changed,/$OrphanFiles/case06.txt,2026-08-12T07:36:00Z,1080.0,0,meta=25-128-2; code=c
+EVT-018,RENAME,TSK 4.12.1 istat (pelengkap),25,b,Created,case06.txt,2026-08-12T07:06:00Z,720.0,0,meta=25; attr=SI; code=b; alloc=0; parent=18
+EVT-018,RENAME,TSK 4.12.1 istat (pelengkap),25,m,Modified,case06.txt,2026-08-12T07:12:00Z,360.0,0,meta=25; attr=SI; code=m; alloc=0; parent=18
+EVT-018,RENAME,TSK 4.12.1 istat (pelengkap),25,c,Changed,case06.txt,2026-08-12T07:36:00Z,1080.0,0,meta=25; attr=SI; code=c; alloc=0; parent=18
+EVT-018,RENAME,TSK 4.12.1 istat (pelengkap),25,a,Accessed,case06.txt,2026-08-12T07:30:00Z,720.0,0,meta=25; attr=SI; code=a; alloc=0; parent=18
+EVT-018,RENAME,TSK 4.12.1 istat (pelengkap),25,b,Created,case06.txt,2026-08-12T07:06:00Z,720.0,0,meta=25; attr=FN; code=b; alloc=0; parent=18
+EVT-018,RENAME,TSK 4.12.1 istat (pelengkap),25,m,Modified,case06.txt,2026-08-12T07:12:00Z,360.0,0,meta=25; attr=FN; code=m; alloc=0; parent=18
+EVT-018,RENAME,TSK 4.12.1 istat (pelengkap),25,c,Changed,case06.txt,2026-08-12T07:30:00Z,720.0,0,meta=25; attr=FN; code=c; alloc=0; parent=18
+EVT-018,RENAME,TSK 4.12.1 istat (pelengkap),25,a,Accessed,case06.txt,2026-08-12T07:18:00Z,0.0,1,meta=25; attr=FN; code=a; alloc=0; parent=18
+EVT-025,MOVE,TSK 4.12.1 fls+mactime,20,b,Created,/$OrphanFiles/case01.txt,2026-08-12T07:01:00Z,1440.0,0,meta=20-128-2; code=b; deleted=1
+EVT-025,MOVE,TSK 4.12.1 fls+mactime,20,b,Created,/$OrphanFiles/case01.txt,2026-08-12T07:01:00Z,1440.0,0,meta=20-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-025,MOVE,TSK 4.12.1 fls+mactime,20,m,Modified,/$OrphanFiles/case01.txt,2026-08-12T07:07:00Z,1080.0,0,meta=20-128-2; code=m; deleted=1
+EVT-025,MOVE,TSK 4.12.1 fls+mactime,20,m,Modified,/$OrphanFiles/case01.txt,2026-08-12T07:07:00Z,1080.0,0,meta=20-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-025,MOVE,TSK 4.12.1 fls+mactime,20,a,Accessed,/$OrphanFiles/case01.txt,2026-08-12T07:13:00Z,720.0,0,meta=20-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-025,MOVE,TSK 4.12.1 fls+mactime,20,a,Accessed,/$OrphanFiles/case01.txt,2026-08-12T07:25:00Z,0.0,1,meta=20-128-2; code=a; deleted=1
+EVT-025,MOVE,TSK 4.12.1 fls+mactime,20,c,Changed,/$OrphanFiles/case01.txt,2026-08-12T07:25:00Z,0.0,1,meta=20-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-025,MOVE,TSK 4.12.1 fls+mactime,20,c,Changed,/$OrphanFiles/case01.txt,2026-08-12T07:31:00Z,360.0,0,meta=20-128-2; code=c; deleted=1
+EVT-025,MOVE,Autopsy 4.23.1 Timeline,20,b,File Created,/$OrphanFiles/case01.txt,2026-08-12T07:01:00Z,1440.0,0,meta=20-128-2; code=b
+EVT-025,MOVE,Autopsy 4.23.1 Timeline,20,m,File Modified,/$OrphanFiles/case01.txt,2026-08-12T07:07:00Z,1080.0,0,meta=20-128-2; code=m
+EVT-025,MOVE,Autopsy 4.23.1 Timeline,20,a,File Accessed,/$OrphanFiles/case01.txt,2026-08-12T07:25:00Z,0.0,1,meta=20-128-2; code=a
+EVT-025,MOVE,Autopsy 4.23.1 Timeline,20,c,File Changed,/$OrphanFiles/case01.txt,2026-08-12T07:31:00Z,360.0,0,meta=20-128-2; code=c
+EVT-025,MOVE,TSK 4.12.1 istat (pelengkap),20,b,Created,case01.txt,2026-08-12T07:01:00Z,1440.0,0,meta=20; attr=SI; code=b; alloc=0; parent=18
+EVT-025,MOVE,TSK 4.12.1 istat (pelengkap),20,m,Modified,case01.txt,2026-08-12T07:07:00Z,1080.0,0,meta=20; attr=SI; code=m; alloc=0; parent=18
+EVT-025,MOVE,TSK 4.12.1 istat (pelengkap),20,c,Changed,case01.txt,2026-08-12T07:31:00Z,360.0,0,meta=20; attr=SI; code=c; alloc=0; parent=18
+EVT-025,MOVE,TSK 4.12.1 istat (pelengkap),20,a,Accessed,case01.txt,2026-08-12T07:25:00Z,0.0,1,meta=20; attr=SI; code=a; alloc=0; parent=18
+EVT-025,MOVE,TSK 4.12.1 istat (pelengkap),20,b,Created,case01.txt,2026-08-12T07:01:00Z,1440.0,0,meta=20; attr=FN; code=b; alloc=0; parent=18
+EVT-025,MOVE,TSK 4.12.1 istat (pelengkap),20,m,Modified,case01.txt,2026-08-12T07:07:00Z,1080.0,0,meta=20; attr=FN; code=m; alloc=0; parent=18
+EVT-025,MOVE,TSK 4.12.1 istat (pelengkap),20,c,Changed,case01.txt,2026-08-12T07:25:00Z,0.0,1,meta=20; attr=FN; code=c; alloc=0; parent=18
+EVT-025,MOVE,TSK 4.12.1 istat (pelengkap),20,a,Accessed,case01.txt,2026-08-12T07:13:00Z,720.0,0,meta=20; attr=FN; code=a; alloc=0; parent=18
+EVT-026,MOVE,TSK 4.12.1 fls+mactime,21,b,Created,/$OrphanFiles/case02.txt,2026-08-12T07:02:00Z,1440.0,0,meta=21-128-2; code=b; deleted=1
+EVT-026,MOVE,TSK 4.12.1 fls+mactime,21,b,Created,/$OrphanFiles/case02.txt,2026-08-12T07:02:00Z,1440.0,0,meta=21-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-026,MOVE,TSK 4.12.1 fls+mactime,21,m,Modified,/$OrphanFiles/case02.txt,2026-08-12T07:08:00Z,1080.0,0,meta=21-128-2; code=m; deleted=1
+EVT-026,MOVE,TSK 4.12.1 fls+mactime,21,m,Modified,/$OrphanFiles/case02.txt,2026-08-12T07:08:00Z,1080.0,0,meta=21-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-026,MOVE,TSK 4.12.1 fls+mactime,21,a,Accessed,/$OrphanFiles/case02.txt,2026-08-12T07:14:00Z,720.0,0,meta=21-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-026,MOVE,TSK 4.12.1 fls+mactime,21,a,Accessed,/$OrphanFiles/case02.txt,2026-08-12T07:26:00Z,0.0,1,meta=21-128-2; code=a; deleted=1
+EVT-026,MOVE,TSK 4.12.1 fls+mactime,21,c,Changed,/$OrphanFiles/case02.txt,2026-08-12T07:26:00Z,0.0,1,meta=21-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-026,MOVE,TSK 4.12.1 fls+mactime,21,c,Changed,/$OrphanFiles/case02.txt,2026-08-12T07:32:00Z,360.0,0,meta=21-128-2; code=c; deleted=1
+EVT-026,MOVE,Autopsy 4.23.1 Timeline,21,b,File Created,/$OrphanFiles/case02.txt,2026-08-12T07:02:00Z,1440.0,0,meta=21-128-2; code=b
+EVT-026,MOVE,Autopsy 4.23.1 Timeline,21,m,File Modified,/$OrphanFiles/case02.txt,2026-08-12T07:08:00Z,1080.0,0,meta=21-128-2; code=m
+EVT-026,MOVE,Autopsy 4.23.1 Timeline,21,a,File Accessed,/$OrphanFiles/case02.txt,2026-08-12T07:26:00Z,0.0,1,meta=21-128-2; code=a
+EVT-026,MOVE,Autopsy 4.23.1 Timeline,21,c,File Changed,/$OrphanFiles/case02.txt,2026-08-12T07:32:00Z,360.0,0,meta=21-128-2; code=c
+EVT-026,MOVE,TSK 4.12.1 istat (pelengkap),21,b,Created,case02.txt,2026-08-12T07:02:00Z,1440.0,0,meta=21; attr=SI; code=b; alloc=0; parent=18
+EVT-026,MOVE,TSK 4.12.1 istat (pelengkap),21,m,Modified,case02.txt,2026-08-12T07:08:00Z,1080.0,0,meta=21; attr=SI; code=m; alloc=0; parent=18
+EVT-026,MOVE,TSK 4.12.1 istat (pelengkap),21,c,Changed,case02.txt,2026-08-12T07:32:00Z,360.0,0,meta=21; attr=SI; code=c; alloc=0; parent=18
+EVT-026,MOVE,TSK 4.12.1 istat (pelengkap),21,a,Accessed,case02.txt,2026-08-12T07:26:00Z,0.0,1,meta=21; attr=SI; code=a; alloc=0; parent=18
+EVT-026,MOVE,TSK 4.12.1 istat (pelengkap),21,b,Created,case02.txt,2026-08-12T07:02:00Z,1440.0,0,meta=21; attr=FN; code=b; alloc=0; parent=18
+EVT-026,MOVE,TSK 4.12.1 istat (pelengkap),21,m,Modified,case02.txt,2026-08-12T07:08:00Z,1080.0,0,meta=21; attr=FN; code=m; alloc=0; parent=18
+EVT-026,MOVE,TSK 4.12.1 istat (pelengkap),21,c,Changed,case02.txt,2026-08-12T07:26:00Z,0.0,1,meta=21; attr=FN; code=c; alloc=0; parent=18
+EVT-026,MOVE,TSK 4.12.1 istat (pelengkap),21,a,Accessed,case02.txt,2026-08-12T07:14:00Z,720.0,0,meta=21; attr=FN; code=a; alloc=0; parent=18
+EVT-027,MOVE,TSK 4.12.1 fls+mactime,22,b,Created,/$OrphanFiles/case03.txt,2026-08-12T07:03:00Z,1440.0,0,meta=22-128-2; code=b; deleted=1
+EVT-027,MOVE,TSK 4.12.1 fls+mactime,22,b,Created,/$OrphanFiles/case03.txt,2026-08-12T07:03:00Z,1440.0,0,meta=22-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-027,MOVE,TSK 4.12.1 fls+mactime,22,m,Modified,/$OrphanFiles/case03.txt,2026-08-12T07:09:00Z,1080.0,0,meta=22-128-2; code=m; deleted=1
+EVT-027,MOVE,TSK 4.12.1 fls+mactime,22,m,Modified,/$OrphanFiles/case03.txt,2026-08-12T07:09:00Z,1080.0,0,meta=22-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-027,MOVE,TSK 4.12.1 fls+mactime,22,a,Accessed,/$OrphanFiles/case03.txt,2026-08-12T07:15:00Z,720.0,0,meta=22-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-027,MOVE,TSK 4.12.1 fls+mactime,22,a,Accessed,/$OrphanFiles/case03.txt,2026-08-12T07:27:00Z,0.0,1,meta=22-128-2; code=a; deleted=1
+EVT-027,MOVE,TSK 4.12.1 fls+mactime,22,c,Changed,/$OrphanFiles/case03.txt,2026-08-12T07:27:00Z,0.0,1,meta=22-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-027,MOVE,TSK 4.12.1 fls+mactime,22,c,Changed,/$OrphanFiles/case03.txt,2026-08-12T07:33:00Z,360.0,0,meta=22-128-2; code=c; deleted=1
+EVT-027,MOVE,Autopsy 4.23.1 Timeline,22,b,File Created,/$OrphanFiles/case03.txt,2026-08-12T07:03:00Z,1440.0,0,meta=22-128-2; code=b
+EVT-027,MOVE,Autopsy 4.23.1 Timeline,22,m,File Modified,/$OrphanFiles/case03.txt,2026-08-12T07:09:00Z,1080.0,0,meta=22-128-2; code=m
+EVT-027,MOVE,Autopsy 4.23.1 Timeline,22,a,File Accessed,/$OrphanFiles/case03.txt,2026-08-12T07:27:00Z,0.0,1,meta=22-128-2; code=a
+EVT-027,MOVE,Autopsy 4.23.1 Timeline,22,c,File Changed,/$OrphanFiles/case03.txt,2026-08-12T07:33:00Z,360.0,0,meta=22-128-2; code=c
+EVT-027,MOVE,TSK 4.12.1 istat (pelengkap),22,b,Created,case03.txt,2026-08-12T07:03:00Z,1440.0,0,meta=22; attr=SI; code=b; alloc=0; parent=18
+EVT-027,MOVE,TSK 4.12.1 istat (pelengkap),22,m,Modified,case03.txt,2026-08-12T07:09:00Z,1080.0,0,meta=22; attr=SI; code=m; alloc=0; parent=18
+EVT-027,MOVE,TSK 4.12.1 istat (pelengkap),22,c,Changed,case03.txt,2026-08-12T07:33:00Z,360.0,0,meta=22; attr=SI; code=c; alloc=0; parent=18
+EVT-027,MOVE,TSK 4.12.1 istat (pelengkap),22,a,Accessed,case03.txt,2026-08-12T07:27:00Z,0.0,1,meta=22; attr=SI; code=a; alloc=0; parent=18
+EVT-027,MOVE,TSK 4.12.1 istat (pelengkap),22,b,Created,case03.txt,2026-08-12T07:03:00Z,1440.0,0,meta=22; attr=FN; code=b; alloc=0; parent=18
+EVT-027,MOVE,TSK 4.12.1 istat (pelengkap),22,m,Modified,case03.txt,2026-08-12T07:09:00Z,1080.0,0,meta=22; attr=FN; code=m; alloc=0; parent=18
+EVT-027,MOVE,TSK 4.12.1 istat (pelengkap),22,c,Changed,case03.txt,2026-08-12T07:27:00Z,0.0,1,meta=22; attr=FN; code=c; alloc=0; parent=18
+EVT-027,MOVE,TSK 4.12.1 istat (pelengkap),22,a,Accessed,case03.txt,2026-08-12T07:15:00Z,720.0,0,meta=22; attr=FN; code=a; alloc=0; parent=18
+EVT-028,MOVE,TSK 4.12.1 fls+mactime,23,b,Created,/$OrphanFiles/case04.txt,2026-08-12T07:04:00Z,1440.0,0,meta=23-128-2; code=b; deleted=1
+EVT-028,MOVE,TSK 4.12.1 fls+mactime,23,b,Created,/$OrphanFiles/case04.txt,2026-08-12T07:04:00Z,1440.0,0,meta=23-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-028,MOVE,TSK 4.12.1 fls+mactime,23,m,Modified,/$OrphanFiles/case04.txt,2026-08-12T07:10:00Z,1080.0,0,meta=23-128-2; code=m; deleted=1
+EVT-028,MOVE,TSK 4.12.1 fls+mactime,23,m,Modified,/$OrphanFiles/case04.txt,2026-08-12T07:10:00Z,1080.0,0,meta=23-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-028,MOVE,TSK 4.12.1 fls+mactime,23,a,Accessed,/$OrphanFiles/case04.txt,2026-08-12T07:16:00Z,720.0,0,meta=23-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-028,MOVE,TSK 4.12.1 fls+mactime,23,a,Accessed,/$OrphanFiles/case04.txt,2026-08-12T07:28:00Z,0.0,1,meta=23-128-2; code=a; deleted=1
+EVT-028,MOVE,TSK 4.12.1 fls+mactime,23,c,Changed,/$OrphanFiles/case04.txt,2026-08-12T07:28:00Z,0.0,1,meta=23-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-028,MOVE,TSK 4.12.1 fls+mactime,23,c,Changed,/$OrphanFiles/case04.txt,2026-08-12T07:34:00Z,360.0,0,meta=23-128-2; code=c; deleted=1
+EVT-028,MOVE,Autopsy 4.23.1 Timeline,23,b,File Created,/$OrphanFiles/case04.txt,2026-08-12T07:04:00Z,1440.0,0,meta=23-128-2; code=b
+EVT-028,MOVE,Autopsy 4.23.1 Timeline,23,m,File Modified,/$OrphanFiles/case04.txt,2026-08-12T07:10:00Z,1080.0,0,meta=23-128-2; code=m
+EVT-028,MOVE,Autopsy 4.23.1 Timeline,23,a,File Accessed,/$OrphanFiles/case04.txt,2026-08-12T07:28:00Z,0.0,1,meta=23-128-2; code=a
+EVT-028,MOVE,Autopsy 4.23.1 Timeline,23,c,File Changed,/$OrphanFiles/case04.txt,2026-08-12T07:34:00Z,360.0,0,meta=23-128-2; code=c
+EVT-028,MOVE,TSK 4.12.1 istat (pelengkap),23,b,Created,case04.txt,2026-08-12T07:04:00Z,1440.0,0,meta=23; attr=SI; code=b; alloc=0; parent=18
+EVT-028,MOVE,TSK 4.12.1 istat (pelengkap),23,m,Modified,case04.txt,2026-08-12T07:10:00Z,1080.0,0,meta=23; attr=SI; code=m; alloc=0; parent=18
+EVT-028,MOVE,TSK 4.12.1 istat (pelengkap),23,c,Changed,case04.txt,2026-08-12T07:34:00Z,360.0,0,meta=23; attr=SI; code=c; alloc=0; parent=18
+EVT-028,MOVE,TSK 4.12.1 istat (pelengkap),23,a,Accessed,case04.txt,2026-08-12T07:28:00Z,0.0,1,meta=23; attr=SI; code=a; alloc=0; parent=18
+EVT-028,MOVE,TSK 4.12.1 istat (pelengkap),23,b,Created,case04.txt,2026-08-12T07:04:00Z,1440.0,0,meta=23; attr=FN; code=b; alloc=0; parent=18
+EVT-028,MOVE,TSK 4.12.1 istat (pelengkap),23,m,Modified,case04.txt,2026-08-12T07:10:00Z,1080.0,0,meta=23; attr=FN; code=m; alloc=0; parent=18
+EVT-028,MOVE,TSK 4.12.1 istat (pelengkap),23,c,Changed,case04.txt,2026-08-12T07:28:00Z,0.0,1,meta=23; attr=FN; code=c; alloc=0; parent=18
+EVT-028,MOVE,TSK 4.12.1 istat (pelengkap),23,a,Accessed,case04.txt,2026-08-12T07:16:00Z,720.0,0,meta=23; attr=FN; code=a; alloc=0; parent=18
+EVT-029,MOVE,TSK 4.12.1 fls+mactime,24,b,Created,/$OrphanFiles/case05.txt,2026-08-12T07:05:00Z,1440.0,0,meta=24-128-2; code=b; deleted=1
+EVT-029,MOVE,TSK 4.12.1 fls+mactime,24,b,Created,/$OrphanFiles/case05.txt,2026-08-12T07:05:00Z,1440.0,0,meta=24-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-029,MOVE,TSK 4.12.1 fls+mactime,24,m,Modified,/$OrphanFiles/case05.txt,2026-08-12T07:11:00Z,1080.0,0,meta=24-128-2; code=m; deleted=1
+EVT-029,MOVE,TSK 4.12.1 fls+mactime,24,m,Modified,/$OrphanFiles/case05.txt,2026-08-12T07:11:00Z,1080.0,0,meta=24-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-029,MOVE,TSK 4.12.1 fls+mactime,24,a,Accessed,/$OrphanFiles/case05.txt,2026-08-12T07:17:00Z,720.0,0,meta=24-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-029,MOVE,TSK 4.12.1 fls+mactime,24,a,Accessed,/$OrphanFiles/case05.txt,2026-08-12T07:29:00Z,0.0,1,meta=24-128-2; code=a; deleted=1
+EVT-029,MOVE,TSK 4.12.1 fls+mactime,24,c,Changed,/$OrphanFiles/case05.txt,2026-08-12T07:29:00Z,0.0,1,meta=24-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-029,MOVE,TSK 4.12.1 fls+mactime,24,c,Changed,/$OrphanFiles/case05.txt,2026-08-12T07:35:00Z,360.0,0,meta=24-128-2; code=c; deleted=1
+EVT-029,MOVE,Autopsy 4.23.1 Timeline,24,b,File Created,/$OrphanFiles/case05.txt,2026-08-12T07:05:00Z,1440.0,0,meta=24-128-2; code=b
+EVT-029,MOVE,Autopsy 4.23.1 Timeline,24,m,File Modified,/$OrphanFiles/case05.txt,2026-08-12T07:11:00Z,1080.0,0,meta=24-128-2; code=m
+EVT-029,MOVE,Autopsy 4.23.1 Timeline,24,a,File Accessed,/$OrphanFiles/case05.txt,2026-08-12T07:29:00Z,0.0,1,meta=24-128-2; code=a
+EVT-029,MOVE,Autopsy 4.23.1 Timeline,24,c,File Changed,/$OrphanFiles/case05.txt,2026-08-12T07:35:00Z,360.0,0,meta=24-128-2; code=c
+EVT-029,MOVE,TSK 4.12.1 istat (pelengkap),24,b,Created,case05.txt,2026-08-12T07:05:00Z,1440.0,0,meta=24; attr=SI; code=b; alloc=0; parent=18
+EVT-029,MOVE,TSK 4.12.1 istat (pelengkap),24,m,Modified,case05.txt,2026-08-12T07:11:00Z,1080.0,0,meta=24; attr=SI; code=m; alloc=0; parent=18
+EVT-029,MOVE,TSK 4.12.1 istat (pelengkap),24,c,Changed,case05.txt,2026-08-12T07:35:00Z,360.0,0,meta=24; attr=SI; code=c; alloc=0; parent=18
+EVT-029,MOVE,TSK 4.12.1 istat (pelengkap),24,a,Accessed,case05.txt,2026-08-12T07:29:00Z,0.0,1,meta=24; attr=SI; code=a; alloc=0; parent=18
+EVT-029,MOVE,TSK 4.12.1 istat (pelengkap),24,b,Created,case05.txt,2026-08-12T07:05:00Z,1440.0,0,meta=24; attr=FN; code=b; alloc=0; parent=18
+EVT-029,MOVE,TSK 4.12.1 istat (pelengkap),24,m,Modified,case05.txt,2026-08-12T07:11:00Z,1080.0,0,meta=24; attr=FN; code=m; alloc=0; parent=18
+EVT-029,MOVE,TSK 4.12.1 istat (pelengkap),24,c,Changed,case05.txt,2026-08-12T07:29:00Z,0.0,1,meta=24; attr=FN; code=c; alloc=0; parent=18
+EVT-029,MOVE,TSK 4.12.1 istat (pelengkap),24,a,Accessed,case05.txt,2026-08-12T07:17:00Z,720.0,0,meta=24; attr=FN; code=a; alloc=0; parent=18
+EVT-030,MOVE,TSK 4.12.1 fls+mactime,25,b,Created,/$OrphanFiles/case06.txt,2026-08-12T07:06:00Z,1440.0,0,meta=25-128-2; code=b; deleted=1
+EVT-030,MOVE,TSK 4.12.1 fls+mactime,25,b,Created,/$OrphanFiles/case06.txt,2026-08-12T07:06:00Z,1440.0,0,meta=25-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-030,MOVE,TSK 4.12.1 fls+mactime,25,m,Modified,/$OrphanFiles/case06.txt,2026-08-12T07:12:00Z,1080.0,0,meta=25-128-2; code=m; deleted=1
+EVT-030,MOVE,TSK 4.12.1 fls+mactime,25,m,Modified,/$OrphanFiles/case06.txt,2026-08-12T07:12:00Z,1080.0,0,meta=25-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-030,MOVE,TSK 4.12.1 fls+mactime,25,a,Accessed,/$OrphanFiles/case06.txt,2026-08-12T07:18:00Z,720.0,0,meta=25-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-030,MOVE,TSK 4.12.1 fls+mactime,25,a,Accessed,/$OrphanFiles/case06.txt,2026-08-12T07:30:00Z,0.0,1,meta=25-128-2; code=a; deleted=1
+EVT-030,MOVE,TSK 4.12.1 fls+mactime,25,c,Changed,/$OrphanFiles/case06.txt,2026-08-12T07:30:00Z,0.0,1,meta=25-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-030,MOVE,TSK 4.12.1 fls+mactime,25,c,Changed,/$OrphanFiles/case06.txt,2026-08-12T07:36:00Z,360.0,0,meta=25-128-2; code=c; deleted=1
+EVT-030,MOVE,Autopsy 4.23.1 Timeline,25,b,File Created,/$OrphanFiles/case06.txt,2026-08-12T07:06:00Z,1440.0,0,meta=25-128-2; code=b
+EVT-030,MOVE,Autopsy 4.23.1 Timeline,25,m,File Modified,/$OrphanFiles/case06.txt,2026-08-12T07:12:00Z,1080.0,0,meta=25-128-2; code=m
+EVT-030,MOVE,Autopsy 4.23.1 Timeline,25,a,File Accessed,/$OrphanFiles/case06.txt,2026-08-12T07:30:00Z,0.0,1,meta=25-128-2; code=a
+EVT-030,MOVE,Autopsy 4.23.1 Timeline,25,c,File Changed,/$OrphanFiles/case06.txt,2026-08-12T07:36:00Z,360.0,0,meta=25-128-2; code=c
+EVT-030,MOVE,TSK 4.12.1 istat (pelengkap),25,b,Created,case06.txt,2026-08-12T07:06:00Z,1440.0,0,meta=25; attr=SI; code=b; alloc=0; parent=18
+EVT-030,MOVE,TSK 4.12.1 istat (pelengkap),25,m,Modified,case06.txt,2026-08-12T07:12:00Z,1080.0,0,meta=25; attr=SI; code=m; alloc=0; parent=18
+EVT-030,MOVE,TSK 4.12.1 istat (pelengkap),25,c,Changed,case06.txt,2026-08-12T07:36:00Z,360.0,0,meta=25; attr=SI; code=c; alloc=0; parent=18
+EVT-030,MOVE,TSK 4.12.1 istat (pelengkap),25,a,Accessed,case06.txt,2026-08-12T07:30:00Z,0.0,1,meta=25; attr=SI; code=a; alloc=0; parent=18
+EVT-030,MOVE,TSK 4.12.1 istat (pelengkap),25,b,Created,case06.txt,2026-08-12T07:06:00Z,1440.0,0,meta=25; attr=FN; code=b; alloc=0; parent=18
+EVT-030,MOVE,TSK 4.12.1 istat (pelengkap),25,m,Modified,case06.txt,2026-08-12T07:12:00Z,1080.0,0,meta=25; attr=FN; code=m; alloc=0; parent=18
+EVT-030,MOVE,TSK 4.12.1 istat (pelengkap),25,c,Changed,case06.txt,2026-08-12T07:30:00Z,0.0,1,meta=25; attr=FN; code=c; alloc=0; parent=18
+EVT-030,MOVE,TSK 4.12.1 istat (pelengkap),25,a,Accessed,case06.txt,2026-08-12T07:18:00Z,720.0,0,meta=25; attr=FN; code=a; alloc=0; parent=18
+EVT-031,DELETE,TSK 4.12.1 fls+mactime,20,b,Created,/$OrphanFiles/case01.txt,2026-08-12T07:01:00Z,1800.0,0,meta=20-128-2; code=b; deleted=1
+EVT-031,DELETE,TSK 4.12.1 fls+mactime,20,b,Created,/$OrphanFiles/case01.txt,2026-08-12T07:01:00Z,1800.0,0,meta=20-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-031,DELETE,TSK 4.12.1 fls+mactime,20,m,Modified,/$OrphanFiles/case01.txt,2026-08-12T07:07:00Z,1440.0,0,meta=20-128-2; code=m; deleted=1
+EVT-031,DELETE,TSK 4.12.1 fls+mactime,20,m,Modified,/$OrphanFiles/case01.txt,2026-08-12T07:07:00Z,1440.0,0,meta=20-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-031,DELETE,TSK 4.12.1 fls+mactime,20,a,Accessed,/$OrphanFiles/case01.txt,2026-08-12T07:13:00Z,1080.0,0,meta=20-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-031,DELETE,TSK 4.12.1 fls+mactime,20,a,Accessed,/$OrphanFiles/case01.txt,2026-08-12T07:25:00Z,360.0,0,meta=20-128-2; code=a; deleted=1
+EVT-031,DELETE,TSK 4.12.1 fls+mactime,20,c,Changed,/$OrphanFiles/case01.txt,2026-08-12T07:25:00Z,360.0,0,meta=20-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-031,DELETE,TSK 4.12.1 fls+mactime,20,c,Changed,/$OrphanFiles/case01.txt,2026-08-12T07:31:00Z,0.0,1,meta=20-128-2; code=c; deleted=1
+EVT-031,DELETE,Autopsy 4.23.1 Timeline,20,b,File Created,/$OrphanFiles/case01.txt,2026-08-12T07:01:00Z,1800.0,0,meta=20-128-2; code=b
+EVT-031,DELETE,Autopsy 4.23.1 Timeline,20,m,File Modified,/$OrphanFiles/case01.txt,2026-08-12T07:07:00Z,1440.0,0,meta=20-128-2; code=m
+EVT-031,DELETE,Autopsy 4.23.1 Timeline,20,a,File Accessed,/$OrphanFiles/case01.txt,2026-08-12T07:25:00Z,360.0,0,meta=20-128-2; code=a
+EVT-031,DELETE,Autopsy 4.23.1 Timeline,20,c,File Changed,/$OrphanFiles/case01.txt,2026-08-12T07:31:00Z,0.0,1,meta=20-128-2; code=c
+EVT-031,DELETE,TSK 4.12.1 istat (pelengkap),20,b,Created,case01.txt,2026-08-12T07:01:00Z,1800.0,0,meta=20; attr=SI; code=b; alloc=0; parent=18
+EVT-031,DELETE,TSK 4.12.1 istat (pelengkap),20,m,Modified,case01.txt,2026-08-12T07:07:00Z,1440.0,0,meta=20; attr=SI; code=m; alloc=0; parent=18
+EVT-031,DELETE,TSK 4.12.1 istat (pelengkap),20,c,Changed,case01.txt,2026-08-12T07:31:00Z,0.0,1,meta=20; attr=SI; code=c; alloc=0; parent=18
+EVT-031,DELETE,TSK 4.12.1 istat (pelengkap),20,a,Accessed,case01.txt,2026-08-12T07:25:00Z,360.0,0,meta=20; attr=SI; code=a; alloc=0; parent=18
+EVT-031,DELETE,TSK 4.12.1 istat (pelengkap),20,b,Created,case01.txt,2026-08-12T07:01:00Z,1800.0,0,meta=20; attr=FN; code=b; alloc=0; parent=18
+EVT-031,DELETE,TSK 4.12.1 istat (pelengkap),20,m,Modified,case01.txt,2026-08-12T07:07:00Z,1440.0,0,meta=20; attr=FN; code=m; alloc=0; parent=18
+EVT-031,DELETE,TSK 4.12.1 istat (pelengkap),20,c,Changed,case01.txt,2026-08-12T07:25:00Z,360.0,0,meta=20; attr=FN; code=c; alloc=0; parent=18
+EVT-031,DELETE,TSK 4.12.1 istat (pelengkap),20,a,Accessed,case01.txt,2026-08-12T07:13:00Z,1080.0,0,meta=20; attr=FN; code=a; alloc=0; parent=18
+EVT-032,DELETE,TSK 4.12.1 fls+mactime,21,b,Created,/$OrphanFiles/case02.txt,2026-08-12T07:02:00Z,1800.0,0,meta=21-128-2; code=b; deleted=1
+EVT-032,DELETE,TSK 4.12.1 fls+mactime,21,b,Created,/$OrphanFiles/case02.txt,2026-08-12T07:02:00Z,1800.0,0,meta=21-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-032,DELETE,TSK 4.12.1 fls+mactime,21,m,Modified,/$OrphanFiles/case02.txt,2026-08-12T07:08:00Z,1440.0,0,meta=21-128-2; code=m; deleted=1
+EVT-032,DELETE,TSK 4.12.1 fls+mactime,21,m,Modified,/$OrphanFiles/case02.txt,2026-08-12T07:08:00Z,1440.0,0,meta=21-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-032,DELETE,TSK 4.12.1 fls+mactime,21,a,Accessed,/$OrphanFiles/case02.txt,2026-08-12T07:14:00Z,1080.0,0,meta=21-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-032,DELETE,TSK 4.12.1 fls+mactime,21,a,Accessed,/$OrphanFiles/case02.txt,2026-08-12T07:26:00Z,360.0,0,meta=21-128-2; code=a; deleted=1
+EVT-032,DELETE,TSK 4.12.1 fls+mactime,21,c,Changed,/$OrphanFiles/case02.txt,2026-08-12T07:26:00Z,360.0,0,meta=21-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-032,DELETE,TSK 4.12.1 fls+mactime,21,c,Changed,/$OrphanFiles/case02.txt,2026-08-12T07:32:00Z,0.0,1,meta=21-128-2; code=c; deleted=1
+EVT-032,DELETE,Autopsy 4.23.1 Timeline,21,b,File Created,/$OrphanFiles/case02.txt,2026-08-12T07:02:00Z,1800.0,0,meta=21-128-2; code=b
+EVT-032,DELETE,Autopsy 4.23.1 Timeline,21,m,File Modified,/$OrphanFiles/case02.txt,2026-08-12T07:08:00Z,1440.0,0,meta=21-128-2; code=m
+EVT-032,DELETE,Autopsy 4.23.1 Timeline,21,a,File Accessed,/$OrphanFiles/case02.txt,2026-08-12T07:26:00Z,360.0,0,meta=21-128-2; code=a
+EVT-032,DELETE,Autopsy 4.23.1 Timeline,21,c,File Changed,/$OrphanFiles/case02.txt,2026-08-12T07:32:00Z,0.0,1,meta=21-128-2; code=c
+EVT-032,DELETE,TSK 4.12.1 istat (pelengkap),21,b,Created,case02.txt,2026-08-12T07:02:00Z,1800.0,0,meta=21; attr=SI; code=b; alloc=0; parent=18
+EVT-032,DELETE,TSK 4.12.1 istat (pelengkap),21,m,Modified,case02.txt,2026-08-12T07:08:00Z,1440.0,0,meta=21; attr=SI; code=m; alloc=0; parent=18
+EVT-032,DELETE,TSK 4.12.1 istat (pelengkap),21,c,Changed,case02.txt,2026-08-12T07:32:00Z,0.0,1,meta=21; attr=SI; code=c; alloc=0; parent=18
+EVT-032,DELETE,TSK 4.12.1 istat (pelengkap),21,a,Accessed,case02.txt,2026-08-12T07:26:00Z,360.0,0,meta=21; attr=SI; code=a; alloc=0; parent=18
+EVT-032,DELETE,TSK 4.12.1 istat (pelengkap),21,b,Created,case02.txt,2026-08-12T07:02:00Z,1800.0,0,meta=21; attr=FN; code=b; alloc=0; parent=18
+EVT-032,DELETE,TSK 4.12.1 istat (pelengkap),21,m,Modified,case02.txt,2026-08-12T07:08:00Z,1440.0,0,meta=21; attr=FN; code=m; alloc=0; parent=18
+EVT-032,DELETE,TSK 4.12.1 istat (pelengkap),21,c,Changed,case02.txt,2026-08-12T07:26:00Z,360.0,0,meta=21; attr=FN; code=c; alloc=0; parent=18
+EVT-032,DELETE,TSK 4.12.1 istat (pelengkap),21,a,Accessed,case02.txt,2026-08-12T07:14:00Z,1080.0,0,meta=21; attr=FN; code=a; alloc=0; parent=18
+EVT-033,DELETE,TSK 4.12.1 fls+mactime,22,b,Created,/$OrphanFiles/case03.txt,2026-08-12T07:03:00Z,1800.0,0,meta=22-128-2; code=b; deleted=1
+EVT-033,DELETE,TSK 4.12.1 fls+mactime,22,b,Created,/$OrphanFiles/case03.txt,2026-08-12T07:03:00Z,1800.0,0,meta=22-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-033,DELETE,TSK 4.12.1 fls+mactime,22,m,Modified,/$OrphanFiles/case03.txt,2026-08-12T07:09:00Z,1440.0,0,meta=22-128-2; code=m; deleted=1
+EVT-033,DELETE,TSK 4.12.1 fls+mactime,22,m,Modified,/$OrphanFiles/case03.txt,2026-08-12T07:09:00Z,1440.0,0,meta=22-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-033,DELETE,TSK 4.12.1 fls+mactime,22,a,Accessed,/$OrphanFiles/case03.txt,2026-08-12T07:15:00Z,1080.0,0,meta=22-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-033,DELETE,TSK 4.12.1 fls+mactime,22,a,Accessed,/$OrphanFiles/case03.txt,2026-08-12T07:27:00Z,360.0,0,meta=22-128-2; code=a; deleted=1
+EVT-033,DELETE,TSK 4.12.1 fls+mactime,22,c,Changed,/$OrphanFiles/case03.txt,2026-08-12T07:27:00Z,360.0,0,meta=22-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-033,DELETE,TSK 4.12.1 fls+mactime,22,c,Changed,/$OrphanFiles/case03.txt,2026-08-12T07:33:00Z,0.0,1,meta=22-128-2; code=c; deleted=1
+EVT-033,DELETE,Autopsy 4.23.1 Timeline,22,b,File Created,/$OrphanFiles/case03.txt,2026-08-12T07:03:00Z,1800.0,0,meta=22-128-2; code=b
+EVT-033,DELETE,Autopsy 4.23.1 Timeline,22,m,File Modified,/$OrphanFiles/case03.txt,2026-08-12T07:09:00Z,1440.0,0,meta=22-128-2; code=m
+EVT-033,DELETE,Autopsy 4.23.1 Timeline,22,a,File Accessed,/$OrphanFiles/case03.txt,2026-08-12T07:27:00Z,360.0,0,meta=22-128-2; code=a
+EVT-033,DELETE,Autopsy 4.23.1 Timeline,22,c,File Changed,/$OrphanFiles/case03.txt,2026-08-12T07:33:00Z,0.0,1,meta=22-128-2; code=c
+EVT-033,DELETE,TSK 4.12.1 istat (pelengkap),22,b,Created,case03.txt,2026-08-12T07:03:00Z,1800.0,0,meta=22; attr=SI; code=b; alloc=0; parent=18
+EVT-033,DELETE,TSK 4.12.1 istat (pelengkap),22,m,Modified,case03.txt,2026-08-12T07:09:00Z,1440.0,0,meta=22; attr=SI; code=m; alloc=0; parent=18
+EVT-033,DELETE,TSK 4.12.1 istat (pelengkap),22,c,Changed,case03.txt,2026-08-12T07:33:00Z,0.0,1,meta=22; attr=SI; code=c; alloc=0; parent=18
+EVT-033,DELETE,TSK 4.12.1 istat (pelengkap),22,a,Accessed,case03.txt,2026-08-12T07:27:00Z,360.0,0,meta=22; attr=SI; code=a; alloc=0; parent=18
+EVT-033,DELETE,TSK 4.12.1 istat (pelengkap),22,b,Created,case03.txt,2026-08-12T07:03:00Z,1800.0,0,meta=22; attr=FN; code=b; alloc=0; parent=18
+EVT-033,DELETE,TSK 4.12.1 istat (pelengkap),22,m,Modified,case03.txt,2026-08-12T07:09:00Z,1440.0,0,meta=22; attr=FN; code=m; alloc=0; parent=18
+EVT-033,DELETE,TSK 4.12.1 istat (pelengkap),22,c,Changed,case03.txt,2026-08-12T07:27:00Z,360.0,0,meta=22; attr=FN; code=c; alloc=0; parent=18
+EVT-033,DELETE,TSK 4.12.1 istat (pelengkap),22,a,Accessed,case03.txt,2026-08-12T07:15:00Z,1080.0,0,meta=22; attr=FN; code=a; alloc=0; parent=18
+EVT-034,DELETE,TSK 4.12.1 fls+mactime,23,b,Created,/$OrphanFiles/case04.txt,2026-08-12T07:04:00Z,1800.0,0,meta=23-128-2; code=b; deleted=1
+EVT-034,DELETE,TSK 4.12.1 fls+mactime,23,b,Created,/$OrphanFiles/case04.txt,2026-08-12T07:04:00Z,1800.0,0,meta=23-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-034,DELETE,TSK 4.12.1 fls+mactime,23,m,Modified,/$OrphanFiles/case04.txt,2026-08-12T07:10:00Z,1440.0,0,meta=23-128-2; code=m; deleted=1
+EVT-034,DELETE,TSK 4.12.1 fls+mactime,23,m,Modified,/$OrphanFiles/case04.txt,2026-08-12T07:10:00Z,1440.0,0,meta=23-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-034,DELETE,TSK 4.12.1 fls+mactime,23,a,Accessed,/$OrphanFiles/case04.txt,2026-08-12T07:16:00Z,1080.0,0,meta=23-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-034,DELETE,TSK 4.12.1 fls+mactime,23,a,Accessed,/$OrphanFiles/case04.txt,2026-08-12T07:28:00Z,360.0,0,meta=23-128-2; code=a; deleted=1
+EVT-034,DELETE,TSK 4.12.1 fls+mactime,23,c,Changed,/$OrphanFiles/case04.txt,2026-08-12T07:28:00Z,360.0,0,meta=23-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-034,DELETE,TSK 4.12.1 fls+mactime,23,c,Changed,/$OrphanFiles/case04.txt,2026-08-12T07:34:00Z,0.0,1,meta=23-128-2; code=c; deleted=1
+EVT-034,DELETE,Autopsy 4.23.1 Timeline,23,b,File Created,/$OrphanFiles/case04.txt,2026-08-12T07:04:00Z,1800.0,0,meta=23-128-2; code=b
+EVT-034,DELETE,Autopsy 4.23.1 Timeline,23,m,File Modified,/$OrphanFiles/case04.txt,2026-08-12T07:10:00Z,1440.0,0,meta=23-128-2; code=m
+EVT-034,DELETE,Autopsy 4.23.1 Timeline,23,a,File Accessed,/$OrphanFiles/case04.txt,2026-08-12T07:28:00Z,360.0,0,meta=23-128-2; code=a
+EVT-034,DELETE,Autopsy 4.23.1 Timeline,23,c,File Changed,/$OrphanFiles/case04.txt,2026-08-12T07:34:00Z,0.0,1,meta=23-128-2; code=c
+EVT-034,DELETE,TSK 4.12.1 istat (pelengkap),23,b,Created,case04.txt,2026-08-12T07:04:00Z,1800.0,0,meta=23; attr=SI; code=b; alloc=0; parent=18
+EVT-034,DELETE,TSK 4.12.1 istat (pelengkap),23,m,Modified,case04.txt,2026-08-12T07:10:00Z,1440.0,0,meta=23; attr=SI; code=m; alloc=0; parent=18
+EVT-034,DELETE,TSK 4.12.1 istat (pelengkap),23,c,Changed,case04.txt,2026-08-12T07:34:00Z,0.0,1,meta=23; attr=SI; code=c; alloc=0; parent=18
+EVT-034,DELETE,TSK 4.12.1 istat (pelengkap),23,a,Accessed,case04.txt,2026-08-12T07:28:00Z,360.0,0,meta=23; attr=SI; code=a; alloc=0; parent=18
+EVT-034,DELETE,TSK 4.12.1 istat (pelengkap),23,b,Created,case04.txt,2026-08-12T07:04:00Z,1800.0,0,meta=23; attr=FN; code=b; alloc=0; parent=18
+EVT-034,DELETE,TSK 4.12.1 istat (pelengkap),23,m,Modified,case04.txt,2026-08-12T07:10:00Z,1440.0,0,meta=23; attr=FN; code=m; alloc=0; parent=18
+EVT-034,DELETE,TSK 4.12.1 istat (pelengkap),23,c,Changed,case04.txt,2026-08-12T07:28:00Z,360.0,0,meta=23; attr=FN; code=c; alloc=0; parent=18
+EVT-034,DELETE,TSK 4.12.1 istat (pelengkap),23,a,Accessed,case04.txt,2026-08-12T07:16:00Z,1080.0,0,meta=23; attr=FN; code=a; alloc=0; parent=18
+EVT-035,DELETE,TSK 4.12.1 fls+mactime,24,b,Created,/$OrphanFiles/case05.txt,2026-08-12T07:05:00Z,1800.0,0,meta=24-128-2; code=b; deleted=1
+EVT-035,DELETE,TSK 4.12.1 fls+mactime,24,b,Created,/$OrphanFiles/case05.txt,2026-08-12T07:05:00Z,1800.0,0,meta=24-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-035,DELETE,TSK 4.12.1 fls+mactime,24,m,Modified,/$OrphanFiles/case05.txt,2026-08-12T07:11:00Z,1440.0,0,meta=24-128-2; code=m; deleted=1
+EVT-035,DELETE,TSK 4.12.1 fls+mactime,24,m,Modified,/$OrphanFiles/case05.txt,2026-08-12T07:11:00Z,1440.0,0,meta=24-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-035,DELETE,TSK 4.12.1 fls+mactime,24,a,Accessed,/$OrphanFiles/case05.txt,2026-08-12T07:17:00Z,1080.0,0,meta=24-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-035,DELETE,TSK 4.12.1 fls+mactime,24,a,Accessed,/$OrphanFiles/case05.txt,2026-08-12T07:29:00Z,360.0,0,meta=24-128-2; code=a; deleted=1
+EVT-035,DELETE,TSK 4.12.1 fls+mactime,24,c,Changed,/$OrphanFiles/case05.txt,2026-08-12T07:29:00Z,360.0,0,meta=24-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-035,DELETE,TSK 4.12.1 fls+mactime,24,c,Changed,/$OrphanFiles/case05.txt,2026-08-12T07:35:00Z,0.0,1,meta=24-128-2; code=c; deleted=1
+EVT-035,DELETE,Autopsy 4.23.1 Timeline,24,b,File Created,/$OrphanFiles/case05.txt,2026-08-12T07:05:00Z,1800.0,0,meta=24-128-2; code=b
+EVT-035,DELETE,Autopsy 4.23.1 Timeline,24,m,File Modified,/$OrphanFiles/case05.txt,2026-08-12T07:11:00Z,1440.0,0,meta=24-128-2; code=m
+EVT-035,DELETE,Autopsy 4.23.1 Timeline,24,a,File Accessed,/$OrphanFiles/case05.txt,2026-08-12T07:29:00Z,360.0,0,meta=24-128-2; code=a
+EVT-035,DELETE,Autopsy 4.23.1 Timeline,24,c,File Changed,/$OrphanFiles/case05.txt,2026-08-12T07:35:00Z,0.0,1,meta=24-128-2; code=c
+EVT-035,DELETE,TSK 4.12.1 istat (pelengkap),24,b,Created,case05.txt,2026-08-12T07:05:00Z,1800.0,0,meta=24; attr=SI; code=b; alloc=0; parent=18
+EVT-035,DELETE,TSK 4.12.1 istat (pelengkap),24,m,Modified,case05.txt,2026-08-12T07:11:00Z,1440.0,0,meta=24; attr=SI; code=m; alloc=0; parent=18
+EVT-035,DELETE,TSK 4.12.1 istat (pelengkap),24,c,Changed,case05.txt,2026-08-12T07:35:00Z,0.0,1,meta=24; attr=SI; code=c; alloc=0; parent=18
+EVT-035,DELETE,TSK 4.12.1 istat (pelengkap),24,a,Accessed,case05.txt,2026-08-12T07:29:00Z,360.0,0,meta=24; attr=SI; code=a; alloc=0; parent=18
+EVT-035,DELETE,TSK 4.12.1 istat (pelengkap),24,b,Created,case05.txt,2026-08-12T07:05:00Z,1800.0,0,meta=24; attr=FN; code=b; alloc=0; parent=18
+EVT-035,DELETE,TSK 4.12.1 istat (pelengkap),24,m,Modified,case05.txt,2026-08-12T07:11:00Z,1440.0,0,meta=24; attr=FN; code=m; alloc=0; parent=18
+EVT-035,DELETE,TSK 4.12.1 istat (pelengkap),24,c,Changed,case05.txt,2026-08-12T07:29:00Z,360.0,0,meta=24; attr=FN; code=c; alloc=0; parent=18
+EVT-035,DELETE,TSK 4.12.1 istat (pelengkap),24,a,Accessed,case05.txt,2026-08-12T07:17:00Z,1080.0,0,meta=24; attr=FN; code=a; alloc=0; parent=18
+EVT-036,DELETE,TSK 4.12.1 fls+mactime,25,b,Created,/$OrphanFiles/case06.txt,2026-08-12T07:06:00Z,1800.0,0,meta=25-128-2; code=b; deleted=1
+EVT-036,DELETE,TSK 4.12.1 fls+mactime,25,b,Created,/$OrphanFiles/case06.txt,2026-08-12T07:06:00Z,1800.0,0,meta=25-48-1; code=b; deleted=1; attr=FILE_NAME
+EVT-036,DELETE,TSK 4.12.1 fls+mactime,25,m,Modified,/$OrphanFiles/case06.txt,2026-08-12T07:12:00Z,1440.0,0,meta=25-128-2; code=m; deleted=1
+EVT-036,DELETE,TSK 4.12.1 fls+mactime,25,m,Modified,/$OrphanFiles/case06.txt,2026-08-12T07:12:00Z,1440.0,0,meta=25-48-1; code=m; deleted=1; attr=FILE_NAME
+EVT-036,DELETE,TSK 4.12.1 fls+mactime,25,a,Accessed,/$OrphanFiles/case06.txt,2026-08-12T07:18:00Z,1080.0,0,meta=25-48-1; code=a; deleted=1; attr=FILE_NAME
+EVT-036,DELETE,TSK 4.12.1 fls+mactime,25,a,Accessed,/$OrphanFiles/case06.txt,2026-08-12T07:30:00Z,360.0,0,meta=25-128-2; code=a; deleted=1
+EVT-036,DELETE,TSK 4.12.1 fls+mactime,25,c,Changed,/$OrphanFiles/case06.txt,2026-08-12T07:30:00Z,360.0,0,meta=25-48-1; code=c; deleted=1; attr=FILE_NAME
+EVT-036,DELETE,TSK 4.12.1 fls+mactime,25,c,Changed,/$OrphanFiles/case06.txt,2026-08-12T07:36:00Z,0.0,1,meta=25-128-2; code=c; deleted=1
+EVT-036,DELETE,Autopsy 4.23.1 Timeline,25,b,File Created,/$OrphanFiles/case06.txt,2026-08-12T07:06:00Z,1800.0,0,meta=25-128-2; code=b
+EVT-036,DELETE,Autopsy 4.23.1 Timeline,25,m,File Modified,/$OrphanFiles/case06.txt,2026-08-12T07:12:00Z,1440.0,0,meta=25-128-2; code=m
+EVT-036,DELETE,Autopsy 4.23.1 Timeline,25,a,File Accessed,/$OrphanFiles/case06.txt,2026-08-12T07:30:00Z,360.0,0,meta=25-128-2; code=a
+EVT-036,DELETE,Autopsy 4.23.1 Timeline,25,c,File Changed,/$OrphanFiles/case06.txt,2026-08-12T07:36:00Z,0.0,1,meta=25-128-2; code=c
+EVT-036,DELETE,TSK 4.12.1 istat (pelengkap),25,b,Created,case06.txt,2026-08-12T07:06:00Z,1800.0,0,meta=25; attr=SI; code=b; alloc=0; parent=18
+EVT-036,DELETE,TSK 4.12.1 istat (pelengkap),25,m,Modified,case06.txt,2026-08-12T07:12:00Z,1440.0,0,meta=25; attr=SI; code=m; alloc=0; parent=18
+EVT-036,DELETE,TSK 4.12.1 istat (pelengkap),25,c,Changed,case06.txt,2026-08-12T07:36:00Z,0.0,1,meta=25; attr=SI; code=c; alloc=0; parent=18
+EVT-036,DELETE,TSK 4.12.1 istat (pelengkap),25,a,Accessed,case06.txt,2026-08-12T07:30:00Z,360.0,0,meta=25; attr=SI; code=a; alloc=0; parent=18
+EVT-036,DELETE,TSK 4.12.1 istat (pelengkap),25,b,Created,case06.txt,2026-08-12T07:06:00Z,1800.0,0,meta=25; attr=FN; code=b; alloc=0; parent=18
+EVT-036,DELETE,TSK 4.12.1 istat (pelengkap),25,m,Modified,case06.txt,2026-08-12T07:12:00Z,1440.0,0,meta=25; attr=FN; code=m; alloc=0; parent=18
+EVT-036,DELETE,TSK 4.12.1 istat (pelengkap),25,c,Changed,case06.txt,2026-08-12T07:30:00Z,360.0,0,meta=25; attr=FN; code=c; alloc=0; parent=18
+EVT-036,DELETE,TSK 4.12.1 istat (pelengkap),25,a,Accessed,case06.txt,2026-08-12T07:18:00Z,1080.0,0,meta=25; attr=FN; code=a; alloc=0; parent=18

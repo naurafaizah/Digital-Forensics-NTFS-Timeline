@@ -1,0 +1,7 @@
+object_id,final_basename,inode,source
+OBJ-01,case01.txt,20-128-2,bodyfile.txt
+OBJ-02,case02.txt,21-128-2,bodyfile.txt
+OBJ-03,case03.txt,22-128-2,bodyfile.txt
+OBJ-04,case04.txt,23-128-2,bodyfile.txt
+OBJ-05,case05.txt,24-128-2,bodyfile.txt
+OBJ-06,case06.txt,25-128-2,bodyfile.txt

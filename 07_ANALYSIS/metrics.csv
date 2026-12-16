@@ -1,0 +1,7 @@
+tool,rule,expected,TP,FN,FP,precision,recall,F1,median_err_sec,q1_err,q3_err,max_err,order_consistency
+Autopsy 4.23.1 Timeline,A,36,24,12,0,1.0,0.667,0.8,0.0,0.0,0.0,0.0,1.0
+Autopsy 4.23.1 Timeline,B,36,18,18,0,1.0,0.5,0.667,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime,A,36,30,6,0,1.0,0.833,0.909,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 fls+mactime,B,36,24,12,0,1.0,0.667,0.8,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 istat (pelengkap),A,36,30,6,0,1.0,0.833,0.909,0.0,0.0,0.0,0.0,1.0
+TSK 4.12.1 istat (pelengkap),B,36,24,12,0,1.0,0.667,0.8,0.0,0.0,0.0,0.0,1.0

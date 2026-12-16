@@ -1,0 +1,7 @@
+tool,rule,expected,TP,FN,recall,FP,precision,F1,median_err_sec,q1_err,q3_err,max_err,order_consistency,access_only_unmatched
+Autopsy 4.23.1 Timeline,A,36,24,12,0.667,0,1.0,0.8,0.0,0.0,0.0,0.0,1.0,0
+Autopsy 4.23.1 Timeline,B,36,18,18,0.5,0,1.0,0.667,0.0,0.0,0.0,0.0,1.0,6
+TSK 4.12.1 fls+mactime,A,36,30,6,0.833,0,1.0,0.909,0.0,0.0,0.0,0.0,1.0,0
+TSK 4.12.1 fls+mactime,B,36,24,12,0.667,0,1.0,0.8,0.0,0.0,0.0,0.0,1.0,6
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),A,36,36,0,1.0,0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,0
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),B,36,30,6,0.833,0,1.0,0.909,0.0,0.0,0.0,0.0,1.0,6

@@ -1,0 +1,4 @@
+case_id,tool,replicate,start_local_wib,image_hash_ok,ingest_modules,timezone_setting,ingest_sec,timeline_export_sec,rows_exported,csv_sha256,identical_content_to_R1,status,notes
+DF03-AUT-01-R1,Autopsy 4.23.1 Timeline,R1,2026-11-26 15:00,YES,NONE,tampilan Timeline lokal Asia/Jakarta (WIB),30,2,24,b1da8acf87559ec3256aebf9dded69ca94be6b951112b64bd9118325b8f2ec36,baseline_R1,OK,ekspor native Export selected rows to CSV
+DF03-AUT-01-R2,Autopsy 4.23.1 Timeline,R2,2026-11-26 17:47,YES,NONE,tampilan Timeline lokal Asia/Jakarta (WIB),15,2,24,b1da8acf87559ec3256aebf9dded69ca94be6b951112b64bd9118325b8f2ec36,YES,OK,case DF03_AUT_R2; ekspor native
+DF03-AUT-01-R3,Autopsy 4.23.1 Timeline,R3,2026-11-26 19:00,YES,NONE,tampilan Timeline lokal Asia/Jakarta (WIB),16,2,24,b1da8acf87559ec3256aebf9dded69ca94be6b951112b64bd9118325b8f2ec36,YES,OK,case DF03_AUT_R3; ekspor native

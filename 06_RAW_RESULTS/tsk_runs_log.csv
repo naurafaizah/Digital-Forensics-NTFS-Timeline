@@ -1,0 +1,4 @@
+case_id,tool,replicate,start_utc,image_hash_ok,fls_sec,mactime_sec,total_sec,fls_rc,mactime_rc,bodyfile_lines,bodyfile_sha256,csv_sha256,identical_to_R1,status
+DF03-TSK-01-R1,TSK 4.12.1 fls+mactime,R1,2026-11-26T08:14:45Z,YES,0.117,0.045,0.161,0,0,37,2ff24b08bb19a19e909191e3e1d9b49fc4062d0b3e4d500e11223dde71413f2b,c858210556ffdb9013ff218d71e3e51c367eb81b6d32a90ab16f1d9afbcb5a4e,baseline_R1,OK
+DF03-TSK-01-R2,TSK 4.12.1 fls+mactime,R2,2026-11-26T08:14:45Z,YES,0.098,0.026,0.124,0,0,37,2ff24b08bb19a19e909191e3e1d9b49fc4062d0b3e4d500e11223dde71413f2b,c858210556ffdb9013ff218d71e3e51c367eb81b6d32a90ab16f1d9afbcb5a4e,YES,OK
+DF03-TSK-01-R3,TSK 4.12.1 fls+mactime,R3,2026-11-26T08:14:46Z,YES,0.098,0.029,0.127,0,0,37,2ff24b08bb19a19e909191e3e1d9b49fc4062d0b3e4d500e11223dde71413f2b,c858210556ffdb9013ff218d71e3e51c367eb81b6d32a90ab16f1d9afbcb5a4e,YES,OK

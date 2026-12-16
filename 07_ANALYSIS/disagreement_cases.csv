@@ -1,0 +1,13 @@
+case_id,expected_event_id,rule,action,expected_path,expected_time,category,aut_matched,aut_type,aut_time,tsk_matched,tsk_type,tsk_time,tsk_code,inode,unique_events
+DF03-DIS-01,EVT-013,A,RENAME,/CaseData/Inbox/case01.txt,2026-08-12T07:13:00Z,TSK only,0,,,1,Accessed,2026-08-12T07:13:00Z,a,20,12
+DF03-DIS-02,EVT-014,A,RENAME,/CaseData/Inbox/case02.txt,2026-08-12T07:14:00Z,TSK only,0,,,1,Accessed,2026-08-12T07:14:00Z,a,21,12
+DF03-DIS-03,EVT-015,A,RENAME,/CaseData/Inbox/case03.txt,2026-08-12T07:15:00Z,TSK only,0,,,1,Accessed,2026-08-12T07:15:00Z,a,22,12
+DF03-DIS-04,EVT-016,A,RENAME,/CaseData/Inbox/case04.txt,2026-08-12T07:16:00Z,TSK only,0,,,1,Accessed,2026-08-12T07:16:00Z,a,23,12
+DF03-DIS-05,EVT-017,A,RENAME,/CaseData/Inbox/case05.txt,2026-08-12T07:17:00Z,TSK only,0,,,1,Accessed,2026-08-12T07:17:00Z,a,24,12
+DF03-DIS-06,EVT-018,A,RENAME,/CaseData/Inbox/case06.txt,2026-08-12T07:18:00Z,TSK only,0,,,1,Accessed,2026-08-12T07:18:00Z,a,25,12
+DF03-DIS-07,EVT-025,B,MOVE,/CaseData/Work/case01.txt,2026-08-12T07:25:00Z,TSK only,0,,,1,Changed,2026-08-12T07:25:00Z,c,20,12
+DF03-DIS-08,EVT-026,B,MOVE,/CaseData/Work/case02.txt,2026-08-12T07:26:00Z,TSK only,0,,,1,Changed,2026-08-12T07:26:00Z,c,21,12
+DF03-DIS-09,EVT-027,B,MOVE,/CaseData/Work/case03.txt,2026-08-12T07:27:00Z,TSK only,0,,,1,Changed,2026-08-12T07:27:00Z,c,22,12
+DF03-DIS-10,EVT-028,B,MOVE,/CaseData/Work/case04.txt,2026-08-12T07:28:00Z,TSK only,0,,,1,Changed,2026-08-12T07:28:00Z,c,23,12
+DF03-DIS-11,EVT-029,B,MOVE,/CaseData/Work/case05.txt,2026-08-12T07:29:00Z,TSK only,0,,,1,Changed,2026-08-12T07:29:00Z,c,24,12
+DF03-DIS-12,EVT-030,B,MOVE,/CaseData/Work/case06.txt,2026-08-12T07:30:00Z,TSK only,0,,,1,Changed,2026-08-12T07:30:00Z,c,25,12

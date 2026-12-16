@@ -1,0 +1,13 @@
+tool,action,expected,TP,FN,FP,recall,precision,F1,median_err_sec
+Autopsy,CREATE,6,6,0,0,1.0,1.0,1.0,0.0
+Autopsy,MODIFY,6,6,0,0,1.0,1.0,1.0,0.0
+Autopsy,RENAME,6,0,6,0,0.0,,,
+Autopsy,COPY,6,0,6,0,0.0,,,
+Autopsy,MOVE,6,0,6,0,0.0,,,
+Autopsy,DELETE,6,6,0,0,1.0,1.0,1.0,0.0
+TSK fls+mactime,CREATE,6,6,0,0,1.0,1.0,1.0,0.0
+TSK fls+mactime,MODIFY,6,6,0,0,1.0,1.0,1.0,0.0
+TSK fls+mactime,RENAME,6,0,6,0,0.0,,,
+TSK fls+mactime,COPY,6,0,6,0,0.0,,,
+TSK fls+mactime,MOVE,6,6,0,0,1.0,1.0,1.0,0.0
+TSK fls+mactime,DELETE,6,6,0,0,1.0,1.0,1.0,0.0

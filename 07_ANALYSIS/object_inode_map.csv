@@ -1,0 +1,13 @@
+object_id,role,name,inode,name_source
+OBJ-01,original,case01.txt,20,mactime_timeline.csv
+OBJ-01,copy,case01_copy.txt,26,mactime_diag.csv / istat
+OBJ-02,original,case02.txt,21,mactime_timeline.csv
+OBJ-02,copy,case02_copy.txt,27,mactime_diag.csv / istat
+OBJ-03,original,case03.txt,22,mactime_timeline.csv
+OBJ-03,copy,case03_copy.txt,28,mactime_diag.csv / istat
+OBJ-04,original,case04.txt,23,mactime_timeline.csv
+OBJ-04,copy,case04_copy.txt,29,mactime_diag.csv / istat
+OBJ-05,original,case05.txt,24,mactime_timeline.csv
+OBJ-05,copy,case05_copy.txt,30,mactime_diag.csv / istat
+OBJ-06,original,case06.txt,25,mactime_timeline.csv
+OBJ-06,copy,case06_copy.txt,31,mactime_diag.csv / istat

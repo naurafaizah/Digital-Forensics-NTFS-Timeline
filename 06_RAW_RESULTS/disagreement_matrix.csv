@@ -1,0 +1,13 @@
+rule,action_group,TSK saja,keduanya,tidak keduanya
+A,COPY,0,0,6
+A,CREATE,0,6,0
+A,DELETE,0,6,0
+A,MODIFY,0,6,0
+A,MOVE,0,6,0
+A,RENAME,6,0,0
+B,COPY,0,0,6
+B,CREATE,0,6,0
+B,DELETE,0,6,0
+B,MODIFY,0,6,0
+B,MOVE,6,0,0
+B,RENAME,0,0,6

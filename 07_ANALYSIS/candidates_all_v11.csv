@@ -1,0 +1,217 @@
+tool,inode,attr,ts_type,time,path,src
+Autopsy 4.23.1 Timeline,20,128,b,2026-08-12 07:01:00+00:00,/$OrphanFiles/case01.txt,$SI/data
+Autopsy 4.23.1 Timeline,20,128,m,2026-08-12 07:07:00+00:00,/$OrphanFiles/case01.txt,$SI/data
+Autopsy 4.23.1 Timeline,20,128,a,2026-08-12 07:25:00+00:00,/$OrphanFiles/case01.txt,$SI/data
+Autopsy 4.23.1 Timeline,20,128,c,2026-08-12 07:31:00+00:00,/$OrphanFiles/case01.txt,$SI/data
+Autopsy 4.23.1 Timeline,21,128,b,2026-08-12 07:02:00+00:00,/$OrphanFiles/case02.txt,$SI/data
+Autopsy 4.23.1 Timeline,21,128,m,2026-08-12 07:08:00+00:00,/$OrphanFiles/case02.txt,$SI/data
+Autopsy 4.23.1 Timeline,21,128,a,2026-08-12 07:26:00+00:00,/$OrphanFiles/case02.txt,$SI/data
+Autopsy 4.23.1 Timeline,21,128,c,2026-08-12 07:32:00+00:00,/$OrphanFiles/case02.txt,$SI/data
+Autopsy 4.23.1 Timeline,22,128,b,2026-08-12 07:03:00+00:00,/$OrphanFiles/case03.txt,$SI/data
+Autopsy 4.23.1 Timeline,22,128,m,2026-08-12 07:09:00+00:00,/$OrphanFiles/case03.txt,$SI/data
+Autopsy 4.23.1 Timeline,22,128,a,2026-08-12 07:27:00+00:00,/$OrphanFiles/case03.txt,$SI/data
+Autopsy 4.23.1 Timeline,22,128,c,2026-08-12 07:33:00+00:00,/$OrphanFiles/case03.txt,$SI/data
+Autopsy 4.23.1 Timeline,23,128,b,2026-08-12 07:04:00+00:00,/$OrphanFiles/case04.txt,$SI/data
+Autopsy 4.23.1 Timeline,23,128,m,2026-08-12 07:10:00+00:00,/$OrphanFiles/case04.txt,$SI/data
+Autopsy 4.23.1 Timeline,23,128,a,2026-08-12 07:28:00+00:00,/$OrphanFiles/case04.txt,$SI/data
+Autopsy 4.23.1 Timeline,23,128,c,2026-08-12 07:34:00+00:00,/$OrphanFiles/case04.txt,$SI/data
+Autopsy 4.23.1 Timeline,24,128,b,2026-08-12 07:05:00+00:00,/$OrphanFiles/case05.txt,$SI/data
+Autopsy 4.23.1 Timeline,24,128,m,2026-08-12 07:11:00+00:00,/$OrphanFiles/case05.txt,$SI/data
+Autopsy 4.23.1 Timeline,24,128,a,2026-08-12 07:29:00+00:00,/$OrphanFiles/case05.txt,$SI/data
+Autopsy 4.23.1 Timeline,24,128,c,2026-08-12 07:35:00+00:00,/$OrphanFiles/case05.txt,$SI/data
+Autopsy 4.23.1 Timeline,25,128,b,2026-08-12 07:06:00+00:00,/$OrphanFiles/case06.txt,$SI/data
+Autopsy 4.23.1 Timeline,25,128,m,2026-08-12 07:12:00+00:00,/$OrphanFiles/case06.txt,$SI/data
+Autopsy 4.23.1 Timeline,25,128,a,2026-08-12 07:30:00+00:00,/$OrphanFiles/case06.txt,$SI/data
+Autopsy 4.23.1 Timeline,25,128,c,2026-08-12 07:36:00+00:00,/$OrphanFiles/case06.txt,$SI/data
+TSK 4.12.1 fls+mactime,20,128,b,2026-08-12 07:01:00+00:00,/$OrphanFiles/case01.txt,$SI/data
+TSK 4.12.1 fls+mactime,20,48,b,2026-08-12 07:01:00+00:00,/$OrphanFiles/case01.txt,$FN
+TSK 4.12.1 fls+mactime,21,128,b,2026-08-12 07:02:00+00:00,/$OrphanFiles/case02.txt,$SI/data
+TSK 4.12.1 fls+mactime,21,48,b,2026-08-12 07:02:00+00:00,/$OrphanFiles/case02.txt,$FN
+TSK 4.12.1 fls+mactime,22,128,b,2026-08-12 07:03:00+00:00,/$OrphanFiles/case03.txt,$SI/data
+TSK 4.12.1 fls+mactime,22,48,b,2026-08-12 07:03:00+00:00,/$OrphanFiles/case03.txt,$FN
+TSK 4.12.1 fls+mactime,23,128,b,2026-08-12 07:04:00+00:00,/$OrphanFiles/case04.txt,$SI/data
+TSK 4.12.1 fls+mactime,23,48,b,2026-08-12 07:04:00+00:00,/$OrphanFiles/case04.txt,$FN
+TSK 4.12.1 fls+mactime,24,128,b,2026-08-12 07:05:00+00:00,/$OrphanFiles/case05.txt,$SI/data
+TSK 4.12.1 fls+mactime,24,48,b,2026-08-12 07:05:00+00:00,/$OrphanFiles/case05.txt,$FN
+TSK 4.12.1 fls+mactime,25,128,b,2026-08-12 07:06:00+00:00,/$OrphanFiles/case06.txt,$SI/data
+TSK 4.12.1 fls+mactime,25,48,b,2026-08-12 07:06:00+00:00,/$OrphanFiles/case06.txt,$FN
+TSK 4.12.1 fls+mactime,20,128,m,2026-08-12 07:07:00+00:00,/$OrphanFiles/case01.txt,$SI/data
+TSK 4.12.1 fls+mactime,20,48,m,2026-08-12 07:07:00+00:00,/$OrphanFiles/case01.txt,$FN
+TSK 4.12.1 fls+mactime,21,128,m,2026-08-12 07:08:00+00:00,/$OrphanFiles/case02.txt,$SI/data
+TSK 4.12.1 fls+mactime,21,48,m,2026-08-12 07:08:00+00:00,/$OrphanFiles/case02.txt,$FN
+TSK 4.12.1 fls+mactime,22,128,m,2026-08-12 07:09:00+00:00,/$OrphanFiles/case03.txt,$SI/data
+TSK 4.12.1 fls+mactime,22,48,m,2026-08-12 07:09:00+00:00,/$OrphanFiles/case03.txt,$FN
+TSK 4.12.1 fls+mactime,23,128,m,2026-08-12 07:10:00+00:00,/$OrphanFiles/case04.txt,$SI/data
+TSK 4.12.1 fls+mactime,23,48,m,2026-08-12 07:10:00+00:00,/$OrphanFiles/case04.txt,$FN
+TSK 4.12.1 fls+mactime,24,128,m,2026-08-12 07:11:00+00:00,/$OrphanFiles/case05.txt,$SI/data
+TSK 4.12.1 fls+mactime,24,48,m,2026-08-12 07:11:00+00:00,/$OrphanFiles/case05.txt,$FN
+TSK 4.12.1 fls+mactime,25,128,m,2026-08-12 07:12:00+00:00,/$OrphanFiles/case06.txt,$SI/data
+TSK 4.12.1 fls+mactime,25,48,m,2026-08-12 07:12:00+00:00,/$OrphanFiles/case06.txt,$FN
+TSK 4.12.1 fls+mactime,20,48,a,2026-08-12 07:13:00+00:00,/$OrphanFiles/case01.txt,$FN
+TSK 4.12.1 fls+mactime,21,48,a,2026-08-12 07:14:00+00:00,/$OrphanFiles/case02.txt,$FN
+TSK 4.12.1 fls+mactime,22,48,a,2026-08-12 07:15:00+00:00,/$OrphanFiles/case03.txt,$FN
+TSK 4.12.1 fls+mactime,23,48,a,2026-08-12 07:16:00+00:00,/$OrphanFiles/case04.txt,$FN
+TSK 4.12.1 fls+mactime,24,48,a,2026-08-12 07:17:00+00:00,/$OrphanFiles/case05.txt,$FN
+TSK 4.12.1 fls+mactime,25,48,a,2026-08-12 07:18:00+00:00,/$OrphanFiles/case06.txt,$FN
+TSK 4.12.1 fls+mactime,20,128,a,2026-08-12 07:25:00+00:00,/$OrphanFiles/case01.txt,$SI/data
+TSK 4.12.1 fls+mactime,20,48,c,2026-08-12 07:25:00+00:00,/$OrphanFiles/case01.txt,$FN
+TSK 4.12.1 fls+mactime,21,128,a,2026-08-12 07:26:00+00:00,/$OrphanFiles/case02.txt,$SI/data
+TSK 4.12.1 fls+mactime,21,48,c,2026-08-12 07:26:00+00:00,/$OrphanFiles/case02.txt,$FN
+TSK 4.12.1 fls+mactime,22,128,a,2026-08-12 07:27:00+00:00,/$OrphanFiles/case03.txt,$SI/data
+TSK 4.12.1 fls+mactime,22,48,c,2026-08-12 07:27:00+00:00,/$OrphanFiles/case03.txt,$FN
+TSK 4.12.1 fls+mactime,23,128,a,2026-08-12 07:28:00+00:00,/$OrphanFiles/case04.txt,$SI/data
+TSK 4.12.1 fls+mactime,23,48,c,2026-08-12 07:28:00+00:00,/$OrphanFiles/case04.txt,$FN
+TSK 4.12.1 fls+mactime,24,128,a,2026-08-12 07:29:00+00:00,/$OrphanFiles/case05.txt,$SI/data
+TSK 4.12.1 fls+mactime,24,48,c,2026-08-12 07:29:00+00:00,/$OrphanFiles/case05.txt,$FN
+TSK 4.12.1 fls+mactime,25,128,a,2026-08-12 07:30:00+00:00,/$OrphanFiles/case06.txt,$SI/data
+TSK 4.12.1 fls+mactime,25,48,c,2026-08-12 07:30:00+00:00,/$OrphanFiles/case06.txt,$FN
+TSK 4.12.1 fls+mactime,20,128,c,2026-08-12 07:31:00+00:00,/$OrphanFiles/case01.txt,$SI/data
+TSK 4.12.1 fls+mactime,21,128,c,2026-08-12 07:32:00+00:00,/$OrphanFiles/case02.txt,$SI/data
+TSK 4.12.1 fls+mactime,22,128,c,2026-08-12 07:33:00+00:00,/$OrphanFiles/case03.txt,$SI/data
+TSK 4.12.1 fls+mactime,23,128,c,2026-08-12 07:34:00+00:00,/$OrphanFiles/case04.txt,$SI/data
+TSK 4.12.1 fls+mactime,24,128,c,2026-08-12 07:35:00+00:00,/$OrphanFiles/case05.txt,$SI/data
+TSK 4.12.1 fls+mactime,25,128,c,2026-08-12 07:36:00+00:00,/$OrphanFiles/case06.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),20,128,b,2026-08-12 07:01:00+00:00,/$OrphanFiles/case01.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),20,48,b,2026-08-12 07:01:00+00:00,/$OrphanFiles/case01.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),21,128,b,2026-08-12 07:02:00+00:00,/$OrphanFiles/case02.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),21,48,b,2026-08-12 07:02:00+00:00,/$OrphanFiles/case02.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),22,128,b,2026-08-12 07:03:00+00:00,/$OrphanFiles/case03.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),22,48,b,2026-08-12 07:03:00+00:00,/$OrphanFiles/case03.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),23,128,b,2026-08-12 07:04:00+00:00,/$OrphanFiles/case04.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),23,48,b,2026-08-12 07:04:00+00:00,/$OrphanFiles/case04.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),24,128,b,2026-08-12 07:05:00+00:00,/$OrphanFiles/case05.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),24,48,b,2026-08-12 07:05:00+00:00,/$OrphanFiles/case05.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),25,128,b,2026-08-12 07:06:00+00:00,/$OrphanFiles/case06.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),25,48,b,2026-08-12 07:06:00+00:00,/$OrphanFiles/case06.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),20,128,m,2026-08-12 07:07:00+00:00,/$OrphanFiles/case01.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),20,48,m,2026-08-12 07:07:00+00:00,/$OrphanFiles/case01.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),21,128,m,2026-08-12 07:08:00+00:00,/$OrphanFiles/case02.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),21,48,m,2026-08-12 07:08:00+00:00,/$OrphanFiles/case02.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),22,128,m,2026-08-12 07:09:00+00:00,/$OrphanFiles/case03.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),22,48,m,2026-08-12 07:09:00+00:00,/$OrphanFiles/case03.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),23,128,m,2026-08-12 07:10:00+00:00,/$OrphanFiles/case04.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),23,48,m,2026-08-12 07:10:00+00:00,/$OrphanFiles/case04.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),24,128,m,2026-08-12 07:11:00+00:00,/$OrphanFiles/case05.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),24,48,m,2026-08-12 07:11:00+00:00,/$OrphanFiles/case05.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),25,128,m,2026-08-12 07:12:00+00:00,/$OrphanFiles/case06.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),25,48,m,2026-08-12 07:12:00+00:00,/$OrphanFiles/case06.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),20,48,a,2026-08-12 07:13:00+00:00,/$OrphanFiles/case01.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),21,48,a,2026-08-12 07:14:00+00:00,/$OrphanFiles/case02.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),22,48,a,2026-08-12 07:15:00+00:00,/$OrphanFiles/case03.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),23,48,a,2026-08-12 07:16:00+00:00,/$OrphanFiles/case04.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),24,48,a,2026-08-12 07:17:00+00:00,/$OrphanFiles/case05.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),25,48,a,2026-08-12 07:18:00+00:00,/$OrphanFiles/case06.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),20,128,a,2026-08-12 07:25:00+00:00,/$OrphanFiles/case01.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),20,48,c,2026-08-12 07:25:00+00:00,/$OrphanFiles/case01.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),21,128,a,2026-08-12 07:26:00+00:00,/$OrphanFiles/case02.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),21,48,c,2026-08-12 07:26:00+00:00,/$OrphanFiles/case02.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),22,128,a,2026-08-12 07:27:00+00:00,/$OrphanFiles/case03.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),22,48,c,2026-08-12 07:27:00+00:00,/$OrphanFiles/case03.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),23,128,a,2026-08-12 07:28:00+00:00,/$OrphanFiles/case04.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),23,48,c,2026-08-12 07:28:00+00:00,/$OrphanFiles/case04.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),24,128,a,2026-08-12 07:29:00+00:00,/$OrphanFiles/case05.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),24,48,c,2026-08-12 07:29:00+00:00,/$OrphanFiles/case05.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),25,128,a,2026-08-12 07:30:00+00:00,/$OrphanFiles/case06.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),25,48,c,2026-08-12 07:30:00+00:00,/$OrphanFiles/case06.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),20,128,c,2026-08-12 07:31:00+00:00,/$OrphanFiles/case01.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),21,128,c,2026-08-12 07:32:00+00:00,/$OrphanFiles/case02.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),22,128,c,2026-08-12 07:33:00+00:00,/$OrphanFiles/case03.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),23,128,c,2026-08-12 07:34:00+00:00,/$OrphanFiles/case04.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),24,128,c,2026-08-12 07:35:00+00:00,/$OrphanFiles/case05.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),25,128,c,2026-08-12 07:36:00+00:00,/$OrphanFiles/case06.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),20,128,b,2026-08-12 07:01:00+00:00,/CaseData/Work/case01.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),20,48,b,2026-08-12 07:01:00+00:00,/CaseData/Work/case01.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),21,128,b,2026-08-12 07:02:00+00:00,/CaseData/Work/case02.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),21,48,b,2026-08-12 07:02:00+00:00,/CaseData/Work/case02.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),22,128,b,2026-08-12 07:03:00+00:00,/CaseData/Work/case03.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),22,48,b,2026-08-12 07:03:00+00:00,/CaseData/Work/case03.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),23,128,b,2026-08-12 07:04:00+00:00,/CaseData/Work/case04.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),23,48,b,2026-08-12 07:04:00+00:00,/CaseData/Work/case04.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),24,128,b,2026-08-12 07:05:00+00:00,/CaseData/Work/case05.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),24,48,b,2026-08-12 07:05:00+00:00,/CaseData/Work/case05.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),25,128,b,2026-08-12 07:06:00+00:00,/CaseData/Work/case06.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),25,48,b,2026-08-12 07:06:00+00:00,/CaseData/Work/case06.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),20,128,m,2026-08-12 07:07:00+00:00,/CaseData/Work/case01.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),20,48,m,2026-08-12 07:07:00+00:00,/CaseData/Work/case01.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),21,128,m,2026-08-12 07:08:00+00:00,/CaseData/Work/case02.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),21,48,m,2026-08-12 07:08:00+00:00,/CaseData/Work/case02.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),22,128,m,2026-08-12 07:09:00+00:00,/CaseData/Work/case03.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),22,48,m,2026-08-12 07:09:00+00:00,/CaseData/Work/case03.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),23,128,m,2026-08-12 07:10:00+00:00,/CaseData/Work/case04.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),23,48,m,2026-08-12 07:10:00+00:00,/CaseData/Work/case04.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),24,128,m,2026-08-12 07:11:00+00:00,/CaseData/Work/case05.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),24,48,m,2026-08-12 07:11:00+00:00,/CaseData/Work/case05.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),25,128,m,2026-08-12 07:12:00+00:00,/CaseData/Work/case06.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),25,48,m,2026-08-12 07:12:00+00:00,/CaseData/Work/case06.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),20,48,a,2026-08-12 07:13:00+00:00,/CaseData/Work/case01.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),21,48,a,2026-08-12 07:14:00+00:00,/CaseData/Work/case02.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),22,48,a,2026-08-12 07:15:00+00:00,/CaseData/Work/case03.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),23,48,a,2026-08-12 07:16:00+00:00,/CaseData/Work/case04.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),24,48,a,2026-08-12 07:17:00+00:00,/CaseData/Work/case05.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),25,48,a,2026-08-12 07:18:00+00:00,/CaseData/Work/case06.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),26,128,m,2026-08-12 07:19:00+00:00,/CaseData/Archive/case01_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),26,128,a,2026-08-12 07:19:00+00:00,/CaseData/Archive/case01_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),26,128,c,2026-08-12 07:19:00+00:00,/CaseData/Archive/case01_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),26,128,b,2026-08-12 07:19:00+00:00,/CaseData/Archive/case01_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),26,48,m,2026-08-12 07:19:00+00:00,/CaseData/Archive/case01_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),26,48,a,2026-08-12 07:19:00+00:00,/CaseData/Archive/case01_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),26,48,c,2026-08-12 07:19:00+00:00,/CaseData/Archive/case01_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),26,48,b,2026-08-12 07:19:00+00:00,/CaseData/Archive/case01_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),27,128,m,2026-08-12 07:20:00+00:00,/CaseData/Archive/case02_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),27,128,a,2026-08-12 07:20:00+00:00,/CaseData/Archive/case02_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),27,128,c,2026-08-12 07:20:00+00:00,/CaseData/Archive/case02_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),27,128,b,2026-08-12 07:20:00+00:00,/CaseData/Archive/case02_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),27,48,m,2026-08-12 07:20:00+00:00,/CaseData/Archive/case02_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),27,48,a,2026-08-12 07:20:00+00:00,/CaseData/Archive/case02_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),27,48,c,2026-08-12 07:20:00+00:00,/CaseData/Archive/case02_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),27,48,b,2026-08-12 07:20:00+00:00,/CaseData/Archive/case02_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),28,128,m,2026-08-12 07:21:00+00:00,/CaseData/Archive/case03_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),28,128,a,2026-08-12 07:21:00+00:00,/CaseData/Archive/case03_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),28,128,c,2026-08-12 07:21:00+00:00,/CaseData/Archive/case03_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),28,128,b,2026-08-12 07:21:00+00:00,/CaseData/Archive/case03_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),28,48,m,2026-08-12 07:21:00+00:00,/CaseData/Archive/case03_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),28,48,a,2026-08-12 07:21:00+00:00,/CaseData/Archive/case03_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),28,48,c,2026-08-12 07:21:00+00:00,/CaseData/Archive/case03_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),28,48,b,2026-08-12 07:21:00+00:00,/CaseData/Archive/case03_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),29,128,m,2026-08-12 07:22:00+00:00,/CaseData/Archive/case04_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),29,128,a,2026-08-12 07:22:00+00:00,/CaseData/Archive/case04_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),29,128,c,2026-08-12 07:22:00+00:00,/CaseData/Archive/case04_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),29,128,b,2026-08-12 07:22:00+00:00,/CaseData/Archive/case04_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),29,48,m,2026-08-12 07:22:00+00:00,/CaseData/Archive/case04_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),29,48,a,2026-08-12 07:22:00+00:00,/CaseData/Archive/case04_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),29,48,c,2026-08-12 07:22:00+00:00,/CaseData/Archive/case04_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),29,48,b,2026-08-12 07:22:00+00:00,/CaseData/Archive/case04_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),30,128,m,2026-08-12 07:23:00+00:00,/CaseData/Archive/case05_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),30,128,a,2026-08-12 07:23:00+00:00,/CaseData/Archive/case05_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),30,128,c,2026-08-12 07:23:00+00:00,/CaseData/Archive/case05_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),30,128,b,2026-08-12 07:23:00+00:00,/CaseData/Archive/case05_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),30,48,m,2026-08-12 07:23:00+00:00,/CaseData/Archive/case05_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),30,48,a,2026-08-12 07:23:00+00:00,/CaseData/Archive/case05_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),30,48,c,2026-08-12 07:23:00+00:00,/CaseData/Archive/case05_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),30,48,b,2026-08-12 07:23:00+00:00,/CaseData/Archive/case05_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),31,128,m,2026-08-12 07:24:00+00:00,/CaseData/Archive/case06_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),31,128,a,2026-08-12 07:24:00+00:00,/CaseData/Archive/case06_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),31,128,c,2026-08-12 07:24:00+00:00,/CaseData/Archive/case06_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),31,128,b,2026-08-12 07:24:00+00:00,/CaseData/Archive/case06_copy.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),31,48,m,2026-08-12 07:24:00+00:00,/CaseData/Archive/case06_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),31,48,a,2026-08-12 07:24:00+00:00,/CaseData/Archive/case06_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),31,48,c,2026-08-12 07:24:00+00:00,/CaseData/Archive/case06_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),31,48,b,2026-08-12 07:24:00+00:00,/CaseData/Archive/case06_copy.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),20,128,a,2026-08-12 07:25:00+00:00,/CaseData/Work/case01.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),20,48,c,2026-08-12 07:25:00+00:00,/CaseData/Work/case01.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),21,128,a,2026-08-12 07:26:00+00:00,/CaseData/Work/case02.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),21,48,c,2026-08-12 07:26:00+00:00,/CaseData/Work/case02.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),22,128,a,2026-08-12 07:27:00+00:00,/CaseData/Work/case03.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),22,48,c,2026-08-12 07:27:00+00:00,/CaseData/Work/case03.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),23,128,a,2026-08-12 07:28:00+00:00,/CaseData/Work/case04.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),23,48,c,2026-08-12 07:28:00+00:00,/CaseData/Work/case04.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),24,128,a,2026-08-12 07:29:00+00:00,/CaseData/Work/case05.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),24,48,c,2026-08-12 07:29:00+00:00,/CaseData/Work/case05.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),25,128,a,2026-08-12 07:30:00+00:00,/CaseData/Work/case06.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),25,48,c,2026-08-12 07:30:00+00:00,/CaseData/Work/case06.txt,$FN
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),20,128,c,2026-08-12 07:31:00+00:00,/CaseData/Work/case01.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),21,128,c,2026-08-12 07:32:00+00:00,/CaseData/Work/case02.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),22,128,c,2026-08-12 07:33:00+00:00,/CaseData/Work/case03.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),23,128,c,2026-08-12 07:34:00+00:00,/CaseData/Work/case04.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),24,128,c,2026-08-12 07:35:00+00:00,/CaseData/Work/case05.txt,$SI/data
+TSK 4.12.1 fls+mactime + per-inode (diagnostik),25,128,c,2026-08-12 07:36:00+00:00,/CaseData/Work/case06.txt,$SI/data
